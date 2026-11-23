@@ -1,206 +1,197 @@
-# 信源日报 2026-11-22
+# 信源日报 2026-11-23
 
-68 源 · 储备 909 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 903 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. 防范对抗性蒸馏**
+**1. 困惑度与智能**
 `OpenAI News` · — · **昨天**
-<sub>Combatting adversarial distillation</sub>
-> OpenAI 防范对抗性蒸馏的分层方法结合模型训练、防护措施、检测和执行，以防止能力被提取。
-https://openai.com/index/combatting-adversarial-distillation
+<sub>Perplexity and Intelligence</sub>
+> 困惑度如何衡量 AI 模型的进展，以及为何它有助于开发者建立评估新兴能力的共同方法。
+https://openai.com/index/perplexity-and-intelligence
 
-**2. Anthropic万亿IPO冲击波：智谱、MiniMax大跌，市场或重估大模型定价逻辑**
-`36氪 热榜` · AI/商业认知 · **18小时前**
-https://www.36kr.com/p/4079074198705280
+**2. Anthropic开出2.7亿天价疯抢CS本科生！OpenAI迎史上最惨一周**
+`36氪 热榜` · AI · **16小时前**
+https://www.36kr.com/p/4080641504875396
 
-**3. Show HN：WorldFoundry——AI 智能体需要经验，而不仅是训练数据**
-`HN Show HN` · AI · **42分钟前**
-<sub>Show HN: WorldFoundry – AI agents need experience, not just training data</sub>
-> 文章 URL：https://worldfoundry-demo.vercel.app/ 评论 URL：https://news.ycombinator.com/item?id=50594826 点数：1 # 评论：0
-https://worldfoundry-demo.vercel.app/
+**3. Show HN：TheGitAI CLI/桌面代理，支持 Linux 计算机控制（Wayland+X11）**
+`HN Show HN` · AI · **3小时前**
+<sub>Show HN: TheGitAI CLI/Desktop Agent with Computer Control on Linux (Wayland+X11)</sub>
+> 文章链接：https://thegit.ai/tour 评论链接：https://news.ycombinator.com/item?id=50604040 点数：1 # 评论：1
+https://thegit.ai/tour
 
-**4. 美联储理事会发布对银行高级财务官的调查结果，内容涉及他们管理准备金余额的策略和做法**
-`美联储 新闻稿` · AI/资本市场 · **昨天**
-<sub>Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances</sub>
-> 美联储理事会发布对银行高级财务官的调查结果，内容涉及他们管理准备金余额的策略和做法
-<![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm]]>
-
-**5. Anthropic 的 7 位创始人在创纪录 IPO 中套现近 20 亿美元**
-`TechCrunch` · AI/商业认知 · **昨天**
-<sub>Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO</sub>
-> 在每股 83 美元的上调后 IPO 价格下，Anthropic 的七位创始人每人套现 2.8 亿美元，而公司获得近 1050 亿美元。
-https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/
-
-**6. 苹果开发 AI 智能体，以对标 Meta 和 OpenAI**
-`The Information` · AI · **5小时前**
+**4. 苹果开发 AI 智能体，以对标 Meta 和 OpenAI**
+`The Information` · AI · **3小时前**
 <sub>Apple Developing AI Agent to Rival Meta and OpenAI</sub>
 https://www.theinformation.com/briefings/apple-developing-ai-agent-rival-meta-openai
 
-**7. 宝玉 (@dotey)**
-`SoPilot 推特起爆帖` · — · **1小时前**
-https://sopilot.net/hot-tweets?tweetId=2124282462343967111
-
-**8. 本轮金价急跌类似历史3次**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%E6%9C%AC%E8%BD%AE%E9%87%91%E4%BB%B7%E6%80%A5%E8%B7%8C%E7%B1%BB%E4%BC%BC%E5%8E%86%E5%8F%B23%E6%AC%A1&t=31&band_rank=9&Refer=top
-
-**9. 美股遭遇恐慌性抛售 多家华尔街机构认为或只是牛市调整**
-`财联社` · 资本市场 · **刚刚**
-https://www.cls.cn/detail/2540864
-
-**10. 本周 10 大融资轮：神经科技公司 4 亿美元领跑，AI、金融科技、生物科技等大额交易紧随其后**
-`Crunchbase 融资板块` · — · **昨天**
-<sub>The Week’s 10 Biggest Funding Rounds: $400M For Neurotech Leads, Followed By Big Deals For AI, Fintech, Biotech And More</sub>
-> 美国初创公司继续获得大规模融资，其中脑机接口公司 Science 新获 4 亿美元领跑。
-https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/
-
-**11. 深夜，美股AI血崩，英伟达市值已跌去2.7万亿美元**
-`36氪 热榜` · AI/资本市场 · **20小时前**
-https://www.36kr.com/p/4078935983182722
-
-**12. Show HN：面向 AI 代码的 Git blame，精确到智能体会话**
-`HN Show HN` · AI · **1小时前**
-<sub>Show HN: Git blame for AI code, down to the agent session</sub>
-> 文章 URL：https://keepplain.com/blame 评论 URL：https://news.ycombinator.com/item?id=50594433 点数：1 # 评论：0
-https://keepplain.com/blame
-
-**13. 美联储宣布 College Fed Challenge 获奖者**
-`美联储 新闻稿` · 资本市场 · **昨天**
-<sub>Federal Reserve announces College Fed Challenge winners</sub>
-> 美联储宣布 College Fed Challenge 获奖者
-<![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm]]>
-
-**14. 两个 Nvidia 的故事**
+**5. OpenAI 首席科学家谈如何限制 AI 发展**
 `TechCrunch` · AI · **3小时前**
-<sub>A tale of two Nvidias</sub>
-> 我们看到了 Nvidia 两幅截然不同的图景——公司最新财报，与科技高管大声呼吁 Jensen Huang 回归。
-https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/
+<sub>OpenAI’s chief scientist has thoughts on how to limit AI development</sub>
+> 要给 AI 发展设定速度上限，必须先就如何衡量速度达成一致。
+https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/
 
-**15. Anthropic 首个交易日收于每股 97 美元，较 IPO 价格高 17%**
-`The Information` · AI/商业认知 · **5小时前**
-<sub>Anthropic Closes First Trading Day at $97 a Share, 17% Above IPO Price</sub>
-https://www.theinformation.com/briefings/anthropic-closes-first-trading-day-97-share-17-ipo-price
-
-**16. KC（@ScarletKc）**
-`SoPilot 推特起爆帖` · — · **2小时前**
-<sub>KC (@ScarletKc)</sub>
-https://sopilot.net/hot-tweets?tweetId=2124266910141587673
-
-**17. AI剧里的太监都像太子**
+**6. 青稚直播30万人**
 `热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=AI%E5%89%A7%E9%87%8C%E7%9A%84%E5%A4%AA%E7%9B%91%E9%83%BD%E5%83%8F%E5%A4%AA%E5%AD%90&t=31&band_rank=17&Refer=top
+https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%9B%B4%E6%92%AD30%E4%B8%87%E4%BA%BA%23&t=31&band_rank=4&Refer=top
 
-**18. OpenAI 突发 GPT-6.2：Sol 提速 8 倍跑分追平旗舰，但这 1 处暗改会让缓存直接失效！**
-`掘金` · AI · **刚刚**
-https://juejin.cn/post/7709389619519160354
+**7. 财联社11月23日电，美股股指期货涨幅扩大，其中纳指期货涨幅扩大至3%，标普500指数期货涨超2%。**
+`财联社` · 资本市场 · **刚刚**
+https://www.cls.cn/detail/2541123
 
-**19. 你可能错过的 5 笔有趣初创交易：从太空反射阳光、更好的呼吸和更智能的垃圾车**
-`Crunchbase 融资板块` · — · **昨天**
-<sub>5 Interesting Startup Deals You May Have Missed: Reflecting Sunlight From Space, Better Breathing And Smarter Garbage Trucks</sub>
-> 如果太阳能农场能在日落后借助环绕地球的镜面继续发电呢？或者研究人员能以低于一辆汽车的价格将实验送入太空？我们最新一期汇总还包括：一家将 AI 引入传统垃圾运输业务的公司、另一家重新思考工厂编程方式的公司，以及一个押注更好呼吸体验的消费品牌
-https://news.crunchbase.com/venture/interesting-startup-deals-ai-solar-healthcare-space-tech/
+**8. 6万亿美元市值灰飞烟灭！特朗普发声：美股下跌100%怪民主党。美国总统特朗普将美股近期下跌归咎于民主党在全国中期选举中获胜；②他指出，自民主党11月3日获胜以...**
+`虎嗅` · 资本市场 · **32分钟前**
+https://www.huxiu.com/moment/1299050.html
 
-**20. 9点1氪丨黄仁勋或将创办新公司；水贝金价一度跌破800元/克；纳指100进入技术性熊市**
-`36氪 热榜` · 资本市场 · **23小时前**
-https://www.36kr.com/p/4078827757310856
+**9. Show HN：Taskless，将 AGENTS.md 和 PR 评论转化为可运行检查**
+`HN Show HN` · AI · **4小时前**
+<sub>Show HN: Taskless, turn AGENTS.md and PR comments into runnable checks</sub>
+https://www.taskless.io/
 
-**21. Show HN：AGI: Robots Awake——一款浏览器迷宫射击游戏**
-`HN Show HN` · AI · **2小时前**
-<sub>Show HN: AGI: Robots Awake – a browser maze shooter</sub>
-> 《AGI: Robots Awake》是一款 8 位机风格的俯视迷宫射击游戏。每一关都是实验室的新区域。某个地方有一个机器人携带钥匙卡。拿到它，找到出口，深入下一层。评论 URL：https://news.ycombinator.com/item?id=50594311 点数：3 # 评论：1
-https://marcvscouto.itch.io/agi-robots-awake
+**10. Anthropic 的 IPO 胜利**
+`The Information` · AI/商业认知 · **5小时前**
+<sub>Anthropic’s IPO Triumph</sub>
+https://www.theinformation.com/articles/anthropics-ipo-triumph
 
-**22. 以下是最出色的、能住进你短信里的 AI 智能体**
-`TechCrunch` · AI · **7小时前**
+**11. 以下是最出色的、能住进你短信里的 AI 智能体**
+`TechCrunch` · AI · **昨天**
 <sub>Here are the top AI agents that can live in your text messages</sub>
 > 我们整理了一份最值得关注的、能住进你短信里的 AI agent 名单，从通用助手到面向家庭、旅行和工作的专用 agent。
 https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/
 
-**23. Anthropic 如何在通往重磅 IPO 的道路上抢了 OpenAI 的风头**
-`The Information` · AI/商业认知 · **昨天**
-<sub>How Anthropic Upstaged OpenAI on Road to Blockbuster IPO</sub>
-https://www.theinformation.com/articles/anthropic-upstaged-openai-road-blockbuster-ipo
-
-**24. Richard V. (@MrWanBlog)**
-`SoPilot 推特起爆帖` · — · **3小时前**
-<sub>Richard V. (@MrWanBlog)</sub>
-https://sopilot.net/hot-tweets?tweetId=2124245600606597195
-
-**25. PEL选手直播买圈言论**
+**12. 主播私闯果园带货系找错地点**
 `热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=PEL%E9%80%89%E6%89%8B%E7%9B%B4%E6%92%AD%E4%B9%B0%E5%9C%88%E8%A8%80%E8%AE%BA&t=31&band_rank=18&Refer=top
+https://s.weibo.com/weibo?q=%23%E4%B8%BB%E6%92%AD%E7%A7%81%E9%97%AF%E6%9E%9C%E5%9B%AD%E5%B8%A6%E8%B4%A7%E7%B3%BB%E6%89%BE%E9%94%99%E5%9C%B0%E7%82%B9%23&t=31&band_rank=5&Refer=top
 
-**26. IT早报 1122：曝其他厂商也考虑推出阔直板形态手机；Anthropic 研究员预测 2027 年底 AI 比肩顶尖专家；华为星芒 O1 Pro 定价 5499 元起引争议...**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/030/518.htm
+**13. 财联社11月23日电，美股股指期货涨幅扩大，其中纳指期货涨幅扩大至2.5%，标普500指数期货涨超1.5%，道琼指期货涨1%。**
+`财联社` · 资本市场 · **刚刚**
+https://www.cls.cn/detail/2541096
 
-**27. 电信泡沫给 AI 债务繁荣的启示**
-`Crunchbase 融资板块` · — · **昨天**
-<sub>What The Telecom Bust Taught Me About AI’s Debt Boom</sub>
-> AI 建设日益依赖债务，这与电信泡沫相呼应，提高了基础设施支出超出偿债所需收入的风险。客座作者、Runway Growth Capital 的 David Spreng 认为，即使 AI 兑现其技术承诺，借款方的存亡仍将取决于现实的需求预测，以及与可靠现金流挂钩的债务，w
-https://news.crunchbase.com/venture/telecom-bust-ai-startup-debt-boom-spreng-runway-growth/
-
-**28. Anthropic研究员宣称已用AI证明黎曼猜想 国际数学界回应**
-`财新` · AI · **21分钟前**
+**14. Anthropic研究员宣称已用AI证明黎曼猜想 国际数学界回应(含视频)**
+`财新` · AI · **47分钟前**
 https://science.caixin.com/2026-11-21/102507591.html
 
-**29. Show HN：为智能体定制 SQLite（远程 MCP）**
-`HN Show HN` · AI · **3小时前**
-<sub>Show HN: Custom SQLites for agents (a remote MCP)</sub>
-https://databasedmcp.com/
+**15. 无网页智能体**
+`Product Hunt` · AI · **7分钟前**
+<sub>Webless Agents</sub>
+https://www.producthunt.com/products/webless
 
-**30. 苹果可能正在开发自己的 AI 智能体，用来运行你的 Mac**
+**16. OpenAI 呼吁领先 AI 公司就 AI 发展限制达成一致**
+`The Information` · AI · **2小时前**
+<sub>OpenAI Calls For Leading AI Firms to Agree on AI Development Limits</sub>
+https://www.theinformation.com/briefings/openai-calls-leading-ai-firms-agree-ai-development-limits
+
+**17. 两个 Nvidia 的故事**
 `TechCrunch` · AI · **昨天**
-<sub>Apple may be developing its own AI agent that runs your Mac</sub>
-> 这家 iPhone 制造商似乎正在构建能与 Meta Muse、Instinct、Claude 和 OpenAI Dots 等竞争的智能体。
-https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/
+<sub>A tale of two Nvidias</sub>
+> 我们看到了 Nvidia 两幅截然不同的图景——公司最新财报，与科技高管大声呼吁 Jensen Huang 回归。
+https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/
 
-**31. 市政债市场疲软，Alphabet 能源交易推迟**
-`The Information` · 资本市场 · **5小时前**
-<sub>Alphabet Energy Deals Delayed Amid Weak Muni Market</sub>
-https://www.theinformation.com/briefings/alphabet-energy-deals-delayed-amid-weak-muni-market
+**18. 孩子用AI写小说被说不是自己写**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%E5%AD%A9%E5%AD%90%E7%94%A8AI%E5%86%99%E5%B0%8F%E8%AF%B4%E8%A2%AB%E8%AF%B4%E4%B8%8D%E6%98%AF%E8%87%AA%E5%B7%B1%E5%86%99&t=31&band_rank=9&Refer=top
 
-**32. Dongxi 东锡 NLP (@dongxi_nlp)**
-`SoPilot 推特起爆帖` · — · **3小时前**
-<sub>Dongxi 东锡 NLP (@dongxi_nlp)</sub>
-https://sopilot.net/hot-tweets?tweetId=2124242987869757508
+**19. 财联社11月23日电，美股股指期货高开，纳指期货涨幅扩大至2%。**
+`财联社` · 资本市场 · **刚刚**
+https://www.cls.cn/detail/2541077
 
-**33. 国际金价为何持续下跌**
-`热搜-抖音` · — · **刚刚**
-https://www.douyin.com/hot/2758173
+**20. 数字技术发展催生新职业，相关人才缺口超100万。随着数字技术加快发展、应用场景不断拓展，一批数字新职业为求职者提供了更多就业选择。结合今年9月人力资源和社...**
+`虎嗅` · 个人成长 · **4分钟前**
+https://www.huxiu.com/moment/1299054.html
 
-**34. 段永平：不碰非上市公司，字节估值在6000亿美元会有兴趣的潜台词是上市后**
-`华尔街见闻快讯` · 商业认知/资本市场 · **刚刚**
-https://wallstreetcn.com/livenews/3203651
+**21. Show HN：Trix——一个终端工作区，显示哪个编码代理需要你**
+`HN Show HN` · AI · **1小时前**
+<sub>Show HN:Trix - A terminal workspace that shows which coding agent needs you</sub>
+> 文章链接：https://trixapp.ai/ 评论链接：https://news.ycombinator.com/item?id=50605218 点数：1 # 评论：0
+https://trixapp.ai/
 
-**35. 2026.47：华盛顿遇挫**
-`Stratechery` · — · **昨天**
-<sub>2026.47: Down in DC</sub>
-> Stratechery 2026年11月16日当周最佳内容，包括讣告与例外主义、关于智能体的争论，以及 Ben 拿到一台 Duo。
-https://stratechery.com/2026/down-in-dc/
+**22. Oracle 称已完成融资，以履行与 OpenAI 的协议**
+`The Information` · AI · **3小时前**
+<sub>Oracle Says It Has Completed Funding to Fulfil OpenAI Deal</sub>
+https://www.theinformation.com/briefings/oracle-says-completed-funding-fulfil-openai-deal
 
-**36. 英伟达据悉被SEC调查；多家品牌宣布：下调金饰克价。特朗普批美联储利率太高②英伟达据悉被SEC调查③多家品牌宣布：下调金饰克价④沐曦股份曦云C系列GPU率先完成...**
-`虎嗅` · AI · **57分钟前**
-https://www.huxiu.com/moment/1298856.html
+**23. 《You Can See Everything》全球收入已超 1 亿美元**
+`TechCrunch` · — · **2小时前**
+<sub>‘You Can See Everything’ has made more than $100M worldwide</sub>
+> 这部新的 Elizabeth Holmes 纪录片刚开始在国际上发行。
+https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/
 
-**37. Show HN：跨设备共享智能体和上下文**
-`HN Show HN` · AI · **3小时前**
-<sub>Show HN: Share agents and context across devices</sub>
-> 文章 URL：https://smatt989.github.io/agentremote-site/ 评论 URL：https://news.ycombinator.com/item?id=50593473 得分：1 # 评论：1
-https://smatt989.github.io/agentremote-site/
+**24. 青稚夺冠后直播热度**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%A4%BA%E5%86%A0%E5%90%8E%E7%9B%B4%E6%92%AD%E7%83%AD%E5%BA%A6%23&t=31&band_rank=12&Refer=top
 
-**38. 加州总检察长向 Nvidia 发出传票，担忧黄仁勋与中国的关系**
-`TechCrunch` · AI · **昨天**
-<sub>California AG subpoenas Nvidia over worries about Huang’s ties with China</sub>
-> “Nvidia 及其前 CEO 的行为拉响了明显的危险信号，包括该公司可能如何误导投资者，”加州总检察长 Rob Bonta 说。
-https://techcrunch.com/2026/11/20/california-ag-subpoenas-nvidia-over-worries-about-huangs-ties-with-china/
+**25. OpenAI 首席科学家警告：AI 最早可能在 2027 年加速自身发展，奥尔特曼赞同为 AI 开发设限**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/030/720.htm
 
-**39. Anthropic 数学家称他证明了黎曼猜想**
-`The Information` · AI · **5小时前**
+**26. 达里奥·阿莫代如何通过文章、Slack备忘录和“愿景探索”演讲建立了Anthropic紧密团结的文化，同时Anthropic通过意见领袖传播他的理念。**
+`虎嗅` · AI · **1小时前**
+https://www.huxiu.com/moment/1299041.html
+
+**27. Show HN：Prompt Studio——面向 LLM 的免费客户端结构化提示词生成器**
+`HN Show HN` · AI · **1小时前**
+<sub>Show HN: Prompt Studio – Free, client-side structured prompt generator for LLMs</sub>
+> 文章链接：https://freeaipromptgen.com/ 评论链接：https://news.ycombinator.com/item?id=50604980 点数：1 # 评论：0
+https://freeaipromptgen.com/
+
+**28. Anthropic 数学家称他证明了黎曼猜想**
+`The Information` · AI · **3小时前**
 <sub>Anthropic Mathematician Says He Proved Riemann Hypothesis</sub>
 https://www.theinformation.com/briefings/anthropic-mathematician-says-proved-riemann-hypothesis
 
-**40. 卡卡 (@xKaka1456)**
-`SoPilot 推特起爆帖` · — · **4小时前**
-https://sopilot.net/hot-tweets?tweetId=2124235616531738654
+**29. 当下最适合结交新朋友的 App**
+`TechCrunch` · — · **3小时前**
+<sub>The best apps to make new friends right now</sub>
+> 我们整理了一份交友 App 清单，从 BFF 这类好友发现平台到 Timeleft 这类活动导向应用。
+https://techcrunch.com/2026/11/22/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/
+
+**30. 汇天A868飞行汽车试飞成功**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%E6%B1%87%E5%A4%A9A868%E9%A3%9E%E8%A1%8C%E6%B1%BD%E8%BD%A6%E8%AF%95%E9%A3%9E%E6%88%90%E5%8A%9F&t=31&band_rank=19&Refer=top
+
+**31. Oracle：已确保履行与 OpenAI 合同全部所需资金**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/030/715.htm
+
+**32. 中大型PLC国产替代“小巨人”，今日申购。今日有1只新股申购，为科创板的傲拓科技；②有1只新股上市，为北交所的华晟智能。**
+`虎嗅` · 商业认知 · **1小时前**
+https://www.huxiu.com/moment/1299039.html
+
+**33. Show HN：Aaf-gate——为现有代理运行时提供策略闸门和急停开关**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: Aaf-gate – policy gate and kill switch for existing agent runtimes</sub>
+> 文章链接：https://github.com/buberlo/aaf-gate 评论链接：https://news.ycombinator.com/item?id=50604524 点数：2 # 评论：0
+https://github.com/buberlo/aaf-gate
+
+**34. 银行行使“绿鞋”后 Anthropic 股价下滑**
+`The Information` · AI · **3小时前**
+<sub>Anthropic Shares Slide After Banks Exercise ‘Greenshoe’</sub>
+https://www.theinformation.com/briefings/anthropic-shares-slide-banks-exercise-greenshoe
+
+**35. TechCrunch Mobility：机器人 vs. 人类的 A/B 测试**
+`TechCrunch` · — · **7小时前**
+<sub>TechCrunch Mobility: A/B testing robots vs. humans</sub>
+> 欢迎回到 TechCrunch Mobility，这里是了解交通未来的枢纽，而如今 AI 在其中扮演的角色比以往任何时候都更受关注。
+https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/
+
+**36. 沪深北交易所 融资保证金**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%E6%B2%AA%E6%B7%B1%E5%8C%97%E4%BA%A4%E6%98%93%E6%89%80%20%E8%9E%8D%E8%B5%84%E4%BF%9D%E8%AF%81%E9%87%91&t=31&band_rank=30&Refer=top
+
+**37. 机构积极调研北交所上市公司，订单兑现与盈利质量受关注**
+`华尔街见闻快讯` · 商业认知 · **刚刚**
+https://wallstreetcn.com/livenews/3203797
+
+**38. Show HN：Stock News API——为 1 万只美股提供免费的新闻标题及情绪分析**
+`HN Show HN` · 资本市场 · **3小时前**
+<sub>Show HN: Stock News API – free headlines with sentiment for 10k US stocks</sub>
+> 文章链接：https://www.quotelinks.com/api/stock-news/ 评论链接：https://news.ycombinator.com/item?id=50603754 得分：1 # 评论数：0
+https://www.quotelinks.com/api/stock-news/
+
+**39. 国内成品油价将迎调整**
+`热搜-抖音` · — · **刚刚**
+https://www.douyin.com/hot/2758968
+
+**40. OpenAI科学家提议将行业AI限制与模型智能指标挂钩**
+`华尔街见闻快讯` · AI · **刚刚**
+https://wallstreetcn.com/livenews/3203789
