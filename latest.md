@@ -1,208 +1,205 @@
-# 信源日报 2026-11-24
+# 信源日报 2026-11-27
 
-68 源 · 储备 991 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 1007 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. OpenAI 和 Cisco 推出 Shirudo**
-`OpenAI News` · AI · **3小时前**
-<sub>OpenAI and Cisco introduce Shirudo</sub>
-> OpenAI 和 Cisco 推出 Shirudo，一个面向 Linux 的开源运行时。它帮助团队在部署补丁期间保护正在运行的系统。
-https://openai.com/index/introducing-shirudo
-
-**2. Max For AI (@MaxForAI)**
-`SoPilot 推特起爆帖` · AI · **1小时前**
-<sub>Max For AI (@MaxForAI)</sub>
-https://sopilot.net/hot-tweets?tweetId=2125004043391283252
-
-**3. 黄仁勋回归英伟达，OpenAI首席执行官发声。当地时间11月23日，英伟达宣布恢复黄仁勋总裁兼CEO及董事会成员职务后，OpenAI首席执行官山姆·奥尔特曼在社媒平台发...**
-`虎嗅` · AI · **21分钟前**
-https://www.huxiu.com/moment/1299356.html
-
-**4. Supertake 融资 2000 万美元，让 AI 智能体将你的市场预测转化为股票投资组合**
-`TechCrunch` · AI/资本市场 · **2小时前**
-<sub>Supertake raises $20M to let AI agents turn your market predictions into stock portfolios</sub>
-> 你认为自己知道市场走向？一家名为 Supertake 的初创公司让你无需自己选股，就能为你的想法投入资金。
-https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/
-
-**5. 大模型经过医考测试不实**
-`热搜-头条` · AI · **刚刚**
-https://www.toutiao.com/trending/7710656106531569700/
-
-**6. Show HN：Truce——一个 AI 智能体可调用来解决争议的中立调解员**
-`HN Show HN` · AI · **3小时前**
-<sub>Show HN: Truce – a neutral mediator that AI agents can call to settle disputes</sub>
-> 大家好 HN，我是 Frank，Truce 创始人。Truce 是一个中立的 AI 调解员。双方私下向它陈述各自立场，Truce 提出一个具体结果，除非双方都签字，否则什么都不会发生。可能让你感兴趣的是智能体这一侧。Truce 是一个远程 MCP 服务器（https://trucehq.com/mcp），带有 12 个工具，因此助手可以为其用户发起 Truce，或替另一方回应……
-https://trucehq.com/agents
-
-**7. Crunchbase 估计，大多数独角兽价值高于其上一轮融资估值**
-`Crunchbase 融资板块` · 资本市场 · **12小时前**
-<sub>Most Unicorns Are Worth More Than Their Last Funding-Round Valuations, Crunchbase Estimates</sub>
-> Crunchbase Unicorn Board 上的 1900 多家初创公司，按最近报告的估值合计约 9 万亿美元。但 Crunchbase 新的 Current Valuation Model 估计了自上一轮融资以来私营公司价值的变化，将该数字提高到接近 11 万亿美元。据估计，大多数独角兽……
-https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase/
-
-**8. 在 AI 辅助模型验证中区分自动化收益与智能体贡献**
-`arXiv cs.CL` · AI · **19小时前**
-<sub>Separating Automation Gains from Agent Contributions in AI-Assisted Model Validation</sub>
-> arXiv:2611.27094v1 公告类型：新论文 摘要：LLM 智能体正被提议用于银行模型验证，但将智能体辅助工作与人工实践进行比较的评估，把来自数字化证据和确定性测试的收益归功于智能体。我们提出一种分阶段架构，其中无 LLM 的受控工作流（P1）既作为后备方案，也作为个体……的对照。
-https://arxiv.org/abs/2611.27094
-
-**9. OpenAI 呼吁领先 AI 公司就 AI 发展限制达成一致**
-`The Information` · AI · **3小时前**
-<sub>OpenAI Calls For Leading AI Firms to Agree on AI Development Limits</sub>
-https://www.theinformation.com/briefings/openai-calls-leading-ai-firms-agree-ai-development-limits
-
-**10. 财联社11月24日电，美股股指期货高开，其中纳指期货涨0.15%。**
-`财联社` · 资本市场 · **刚刚**
-https://www.cls.cn/detail/2542400
-
-**11. Richpanel 帮助公司在 30 天内自动化 50% 的客服支持**
-`OpenAI News` · AI · **16小时前**
-<sub>Richpanel helps companies automate 50% of support in 30 days</sub>
-> Richpanel 使用 GPT-6 Astra 和 GPT-6.1 Sol 为其 AI 客服智能体配备工具和流程，并使用 GPT-6 Luna 进行对话。
-https://openai.com/business/customer-stories/richpanel-ai-customer-support
-
-**12. SuSu_酥酥👅 (@NFT_Chen)**
+**1. 美研芒格君 (@Kay2289123)**
 `SoPilot 推特起爆帖` · AI · **5小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2124939402321494016
+https://sopilot.net/hot-tweets?tweetId=2126197474440458699
 
-**13. 黄仁勋复职，英伟达暴涨超31%。特朗普称只想向中国出售相对落后的芯片，外交部回应②英伟达：恢复黄仁勋CEO职务③美三大股指大幅收涨④工信部：推动传统电子信息...**
-`虎嗅` · AI/资本市场 · **1小时前**
-https://www.huxiu.com/moment/1299341.html
+**2. 四个AI大模型修BUG谁最快**
+`热搜-B站` · AI · **刚刚**
+https://search.bilibili.com/all?keyword=%E5%9B%9B%E4%B8%AAAI%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BF%AEBUG%E8%B0%81%E6%9C%80%E5%BF%AB
 
-**14. Notable Capital、GIC 和 Baillie Gifford 如何在 Anthropic IPO 前大举押注**
-`TechCrunch` · AI/商业认知 · **23小时前**
-<sub>How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO</sub>
-> 三位重要投资方分享了是什么让他们有信心向 Anthropic 押注数十亿美元。
-https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/
+**3. 欧盟委员会宣布浏览器竞争为 DMA 优先事项**
+`Hacker News 前页` · 商业认知/资本市场 · **3小时前**
+<sub>European Commission Declares Browser Competition a Digital Markets Act Priority</sub>
+> 文章链接：https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/ 评论链接：https://news.ycombinator.com/item?id=50664191 点数：64 # 评论数：35
+https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/
 
-**15. 黄仁勋恢复英伟达CEO职务**
-`热搜-微博` · AI · **刚刚**
-https://s.weibo.com/weibo?q=%E9%BB%84%E4%BB%81%E5%8B%8B%E6%81%A2%E5%A4%8D%E8%8B%B1%E4%BC%9F%E8%BE%BECEO%E8%81%8C%E5%8A%A1&t=31&band_rank=16&Refer=top
+**4. 破发不算最疼，Claude Code核心班底被OpenAI疯狂收割才是：Anthropic的编程王座悬了？**
+`InfoQ 中文` · AI · **20小时前**
+https://www.infoq.cn/article/z9IwzAY8hP15oDa2VKi6?utm_source=rss&amp;utm_medium=article
 
-**16. Gauth 个人学习智能体**
-`Product Hunt` · AI · **4分钟前**
-<sub>Gauth Personal Study Agent</sub>
-https://www.producthunt.com/products/gauth-ai-course
+**5. Polyrating：一种经济高效且感知偏差的 LLM 评估评分系统**
+`arXiv cs.CL` · AI/资本市场 · **6小时前**
+<sub>Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation</sub>
+> arXiv:2409.00696v5 公告类型：替换 摘要：基于评分的人工评估已成为准确评估大语言模型（LLM）出色性能的重要工具。然而，当前评分系统存在若干重要局限：第一，它们未能考虑显著影响评估结果的偏差；第二，它们需要大量且昂贵的……
+https://arxiv.org/abs/2409.00696
 
-**17. Amazon 财报、芯片问题、关于智能体**
-`Stratechery` · AI/资本市场 · **13小时前**
-<sub>Amazon Earnings, The Chip Question, About Agents</sub>
-> Amazon 论证自己不同于其他算力提供商，尽管其暗示愿意为服务前沿而放弃利润率。
-https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/
+**6. Anthropic 在科技股普遍低迷中跌破 IPO 价格**
+`The Information` · AI/商业认知 · **1小时前**
+<sub>Anthropic Falls Below IPO Price Amid Broader Tech Slump</sub>
+https://www.theinformation.com/briefings/anthropic-falls-ipo-price-amid-broader-tech-slump
 
-**18. 高级智能体是否尽职？衡量 LLM 智能体使用下属材料时的角色完整性**
-`arXiv cs.CL` · AI · **19小时前**
-<sub>Do Senior Agents Do Their Job? Measuring Role Integrity in How LLM Agents Use Subordinate Material</sub>
-> arXiv:2611.27139v1 公告类型：新论文 摘要：多智能体 LLM 系统越来越多地将长任务分配给子智能体，再由高级智能体将其报告转化为最终答案。这种分工只有在每个智能体、尤其是高级智能体履行其角色职责时才有回报。然而，当前评估大多只给最终答案打分，而一个流畅、引用充分的答案并不能……
-https://arxiv.org/abs/2611.27139
+**7. Nvidia 暂停向东南亚发运芯片**
+`TechCrunch` · AI · **15小时前**
+<sub>Nvidia hits pause on chip shipments to Southeast Asia</sub>
+> Nvidia 已告知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器，因美国加大力度阻止 AI 芯片流入中国。
+https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
 
-**19. Trump 如何让 Jensen Huang 重新执掌 Nvidia**
-`The Information` · AI · **1小时前**
-<sub>How Trump Put Jensen Huang Back in Charge of Nvidia</sub>
-https://www.theinformation.com/articles/trump-put-jensen-huang-back-charge-nvidia
+**8. AI 时代的玩耍艺术**
+`GitHub Blog` · — · **昨天**
+<sub>Art of play in the age of AI</sub>
+> 如今代码发布比以往任何时候都快，你有更多时间花在纯粹为了乐趣的项目上。以下是我们作为开发者可以从这一过程中学到的东西。文章《AI 时代的玩耍艺术》首发于 The GitHub Blog。
+https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/
 
-**20. 港股IPO料稳中有进，商业化落地能力被看重**
-`华尔街见闻快讯` · 企业落地/商业认知/资本市场 · **刚刚**
-https://wallstreetcn.com/livenews/3204549
+**9. 你 AI 初创公司的退出正被今天签署的交易塑造**
+`Crunchbase 融资板块` · — · **昨天**
+<sub>Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today</sub>
+> 当一切发展得如此之快，融资条款以及算力、数据和分销合同条款会早早且匆忙地确定下来。其中一些条款日后会拖慢出售、增加成本并侵蚀价值。
+https://news.crunchbase.com/ma/your-ai-startups-exit-is-being-shaped-by-the-deals-you-sign-today/
 
-**21. 面向企业内部法务的互联智能**
-`OpenAI News` · — · **16小时前**
-<sub>Connected intelligence for in-house legal</sub>
-> 观看 OpenAI 的 Stacey Wang 和 Craig Bruney、LECG 的 Mary O’Carroll 以及 Cooley 的 Richard Segal 探讨 AI 如何帮助企业法务团队连接业务背景、构建可复用工作流，并从外部律师那里获得更多价值。
-https://openai.com/business/learn/connected-intelligence-for-in-house-legal
+**10. 字节火山引擎：豆包大模型已服务八成国内头部电视厂商，创维、长虹、海信、TCL 等推出量产电视**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/033/718.htm
 
-**22. BBC News 中文（@bbcchinese）**
-`SoPilot 推特起爆帖` · AI · **1小时前**
-<sub>BBC News 中文 (@bbcchinese)</sub>
-https://sopilot.net/hot-tweets?tweetId=2125001488191688880
+**11. 机构宣布消费信贷和租赁交易适用《诚实借贷法》与消费者租赁规则的美元门槛**
+`美联储 新闻稿` · — · **昨天**
+<sub>Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions</sub>
+> 机构宣布消费信贷和租赁交易适用《诚实借贷法》与消费者租赁规则的美元门槛
+<![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm]]>
 
-**23. 当你的下一位客户是 AI Agent：企业营销与销售的 AI 发展前景**
-`InfoQ 中文` · AI/企业落地 · **5小时前**
-https://www.infoq.cn/video/cw3OFxCPlVBE625COukc?utm_source=rss&amp;utm_medium=article
+**12. lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） (@lidangzzz)**
+`SoPilot 推特起爆帖` · AI · **7小时前**
+https://sopilot.net/hot-tweets?tweetId=2126173779734708363
 
-**24. “离谱”、“鲁莽”、“哇”：政界人士这样评价 Jensen Huang 重返 Nvidia**
-`TechCrunch` · AI · **5小时前**
-<sub>‘Outrageous,’ ‘reckless,’ ‘wow’: Here’s what politicians are saying about Jensen Huang’s return to Nvidia</sub>
-> 两党政界人士似乎对 Jensen Huang 在被罢免不到两周后重返 Nvidia 领导层感到愤怒、不安和困惑。
-https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/
+**13. 美联储12月加息及利率走高可能性上升**
+`热搜-头条` · 资本市场 · **刚刚**
+https://www.toutiao.com/trending/7712778839583116838/
 
-**25. 英伟达空头单日预亏122亿美元**
-`热搜-微博` · AI · **刚刚**
-https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%A9%BA%E5%A4%B4%E5%8D%95%E6%97%A5%E9%A2%84%E4%BA%8F122%E4%BA%BF%E7%BE%8E%E5%85%83&t=31&band_rank=24&Refer=top
+**14. Kagi Mail**
+`Product Hunt` · AI · **1小时前**
+<sub>Kagi Mail</sub>
+https://www.producthunt.com/products/kagi
 
-**26. 移动 Agent 测试人员**
-`Product Hunt` · AI · **14分钟前**
-<sub>Mobile Agent Testers</sub>
-https://www.producthunt.com/products/mobile-agent-testers
+**15. 大一统最后一块拼图，GPT-6 Astra啃了4亿token**
+`36氪 热榜` · AI · **11小时前**
+https://www.36kr.com/p/4087271122876801
 
-**27. 增加一个 Agent：AI 团队规模与构成如何影响人-AI 头脑风暴团队的生产力与多样性**
-`arXiv cs.CL` · AI/个人成长 · **19小时前**
-<sub>Adding One More Agent: How AI Team Size and Formation Shape Productivity and Diversity in Human-AI Brainstorming Teams</sub>
-> arXiv:2611.26663v1 公告类型：cross 摘要：生成式 AI 提升了个人生产力，但增加多个 AI 伙伴究竟有益还是有害仍无定论。我们在以人类双人组为参照的头脑风暴实验（$N$=168）中，将 AI 伙伴数量（一个对两个）与行为构成（校准至人类平均行为 vs. 由参与者定制）进行了交叉组合。T
-https://arxiv.org/abs/2611.26663
+**16. 从不可靠的人工客服参考中学习：面向客服代理的声明级奖励**
+`arXiv cs.CL` · AI/个人成长 · **6小时前**
+<sub>Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents</sub>
+> arXiv:2611.34341v1 公告类型：新 摘要：即使正确的人工客服回复，也可能成为客服代理不可靠的训练目标。这些回复中约四分之一的事实性声明在代理的知识库和工具记录中缺乏充分支持。我们将人工客服回复视为需要核验的声明，而非要模仿的答案。未经验证的声明会指导对知识库的修订
+https://arxiv.org/abs/2611.34341
 
-**28. 特朗普政府将关联 Nvidia 的 Megaspeed 列入贸易黑名单**
-`The Information` · AI · **3小时前**
-<sub>Trump Administration Adds Nvidia-linked Megaspeed to Trade Blacklist</sub>
-https://www.theinformation.com/briefings/trump-administration-will-add-nvidia-linked-megaspeed-trade-blacklist
+**17. OpenAI 准备推出“Athena”数据工具，让其代理更准确**
+`The Information` · AI/资本市场 · **昨天**
+<sub>OpenAI Preps ‘Athena’ Data Tool to Make its Agents More Accurate</sub>
+https://www.theinformation.com/articles/openai-preps-athena-data-tool-make-agents-accurate
 
-**29. Anthropic CEO 达里奥 · 阿莫代伊出售 337.8 万股股票，IPO 当天套现约 2.8 亿美元**
-`IT之家` · AI/商业认知 · **刚刚**
-https://www.ithome.com/1/031/253.htm
+**18. OpenAI 表示，随着其合并 Chat 和 Work，重度 ChatGPT 用户可能更早触及限制**
+`TechCrunch` · AI · **昨天**
+<sub>OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work</sub>
+> OpenAI 将在整合 Chat 与 Work 体验时，为 ChatGPT 引入统一使用量计量
+https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
 
-**30. 2.1.331**
-`Claude Code 更新日志` · — · **昨天**
-> 新增：在 Amazon Bedrock、Google Cloud 的 Agent Platform、Microsoft Foundry 和 AWS 上的 Claude Platform 的终端会话中支持 Code Mode；为 Claude apps gateway 新增 oidc.groups_jsonpath，以使用 JSONPath（RFC 9535）的一小部分子集从对象列表的匹配条目中读取
-> <sub>Added Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud’s Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.gro</sub>
-https://code.claude.com/docs/en/changelog#2-1-331
+**19. 如何选择应用现代化中的下一个安全步骤**
+`GitHub Blog` · — · **昨天**
+<sub>How to choose the next safe step in application modernization</sub>
+> 了解如何评估遗留应用、选择有边界的现代化步骤，并通过 GitHub Copilot 代理技能复用该方法。文章《如何选择应用现代化中的下一个安全步骤》首发于 The GitHub Blog。
+https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/
 
-**31. Babybus（@BabybusFL）**
-`SoPilot 推特起爆帖` · AI · **6小时前**
-<sub>Babybus (@BabybusFL)</sub>
-https://sopilot.net/hot-tweets?tweetId=2124927449578291300
+**20. 糟糕创业公司命名的艺术**
+`Crunchbase News` · — · **昨天**
+<sub>The Art of The Terrible Startup Name</sub>
+> 什么造就了一个真正糟糕的创业公司名称？
+https://news.crunchbase.com/startups/bad-startup-name-examples-advice-grok/
 
-**32. Anthropic 创纪录 IPO 未能扭转 AI 市场悲观情绪，Claude 上市当天突发性能降级！靠失业焦虑撑起的万亿估值，该踩刹车了**
-`InfoQ 中文` · AI/商业认知/资本市场 · **15小时前**
-https://www.infoq.cn/article/OPbZhT0OHL4IbZz8exvA?utm_source=rss&amp;utm_medium=article
+**21. Spring AI 还是 LangChain4j？2026 年 Java 接入大模型，我把这笔「架构赌注」的账算清楚了**
+`掘金` · AI · **刚刚**
+https://juejin.cn/post/7712084377979093033
 
-**33. Google 替代品 Kagi 推出电子邮件服务**
-`The Verge` · AI · **33分钟前**
-<sub>Google alternative Kagi launches an email service</sub>
-> Kagi 已提供 Google 搜索的付费替代品，以及对标 Chrome 的自有 Orion 浏览器，现在又进军另一项 Google 服务：Gmail。今天，Kagi 宣布 Kagi Mail 公测，这是一项新邮件服务，主打“无监控、无广告、开放标准、无锁定”。使用 Kagi Mail，你 […]
-https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative
+**22. 机构宣布高价抵押贷款中较小贷款豁免评估要求的美元门槛**
+`美联储 新闻稿` · — · **昨天**
+<sub>Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans</sub>
+> 机构宣布高价抵押贷款中较小贷款豁免评估要求的美元门槛
+<![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm]]>
 
-**34. 英伟达暴涨超31%创纪录**
-`热搜-抖音` · AI · **刚刚**
-https://www.douyin.com/hot/2760812
+**23. 雷霆⚡️ (@mom_loves_)**
+`SoPilot 推特起爆帖` · 资本市场 · **4小时前**
+https://sopilot.net/hot-tweets?tweetId=2126217630306664852
 
-**35. 无网页智能体**
-`Product Hunt` · AI · **56分钟前**
-<sub>Webless Agents</sub>
-https://www.producthunt.com/products/webless
+**24. DeepSeek开始“打表计费”了**
+`热搜-百度` · AI · **刚刚**
+https://www.baidu.com/s?wd=DeepSeek%E5%BC%80%E5%A7%8B%E2%80%9C%E6%89%93%E8%A1%A8%E8%AE%A1%E8%B4%B9%E2%80%9D%E4%BA%86
 
-**36. SLICR：策略逻辑引导的多 Agent 强化学习**
-`arXiv cs.AI` · AI/商业认知/资本市场 · **19小时前**
-<sub>SLICR: Strategy Logic-Guided Multi-Agent Reinforcement Learning</sub>
-> arXiv:2611.27865v1 公告类型：new 摘要：规范引导的强化学习（RL）将 Agent 期望行为的形式化规范转化为塑形奖励。本文提出 SLICR，这是一次重大范式转变，将最先进水平推进到部分可观测下对抗环境中的规范引导 RL。我们采用策略逻辑（SL），它允许 ex
-https://arxiv.org/abs/2611.27865
+**25. Show HN：Piton 锁文件及面向 MCP/编码代理的静态供应链扫描器**
+`HN Show HN` · AI · **3小时前**
+<sub>Show HN: Piton Lockfile and static supply-chain scanner for MCP/coding agent</sub>
+> 文章链接：https://github.com/tony-stark2025/piton 评论链接：https://news.ycombinator.com/item?id=50664409 点数：1 # 评论数：1
+https://github.com/tony-stark2025/piton
 
-**37. 科技股全线走高**
-`The Information` · 资本市场 · **3小时前**
+**26. 字节腾讯阿里AI人才大迁徙：超百起核心岗流动，顶薪2000万**
+`36氪 热榜` · AI · **11小时前**
+https://www.36kr.com/p/4087191926929793
+
+**27. CypherMAS：基准测试基于 LLM 的多智能体系统的路由可靠性**
+`arXiv cs.CL` · AI · **6小时前**
+<sub>CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems</sub>
+> arXiv:2611.33242v1 公告类型：cross 摘要：基于大语言模型（LLM）构建的多智能体系统（MAS）将推理分散到多个专用智能体，它们必须可靠地交换消息并调用工具。现有评估通常将通信与开放域任务耦合，因而难以判断失败究竟源于推理、工具调用格式错误、消息丢失，
+https://arxiv.org/abs/2611.33242
+
+**28. 科技股全线走高**
+`The Information` · 资本市场 · **1小时前**
 <sub>Tech Stocks Rally Across the Board</sub>
 https://www.theinformation.com/briefings/tech-stocks-rally-across-board
 
-**38. Anthropic 推出 Claude Ship 测试版：AI 可自动审查、修复及批准代码**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/031/257.htm
+**29. Anthropic 的 Dario Amodei 称“向 AI 让渡人类控制权”的指控“荒谬”**
+`TechCrunch` · AI · **昨天**
+<sub>Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’</sub>
+> Anthropic CEO Dario Amodei 反驳竞争对手的指控，即他主张将人类能动性让渡给 AI，尽管领先 AI 公司正日益自动化自身研究和模型开发。
+https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/
 
-**39. 更贴合你、独一无二的 Google 搜索**
-`Google AI 博客` · — · **7小时前**
-<sub>A more tailored Google Search that’s uniquely yours</sub>
-> 在 AI Mode 中安全选择将 Google Wallet、Drive 和 Gemini 应用连接到 Personal Intelligence，即可获得更有帮助的搜索回答。
-https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
+**30. 🧠2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景**
+`掘金` · AI/企业落地 · **刚刚**
+https://juejin.cn/post/7712561672912896027
 
-**40. 宝玉 (@dotey)**
-`SoPilot 推特起爆帖` · — · **1小时前**
-https://sopilot.net/hot-tweets?tweetId=2124998487221694583
+**31. Max For AI (@MaxForAI)**
+`SoPilot 推特起爆帖` · AI · **13小时前**
+<sub>Max For AI (@MaxForAI)</sub>
+https://sopilot.net/hot-tweets?tweetId=2126086780281888895
+
+**32. 医保局工作人员直播间辱骂咨询者**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%23%E5%8C%BB%E4%BF%9D%E5%B1%80%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E7%9B%B4%E6%92%AD%E9%97%B4%E8%BE%B1%E9%AA%82%E5%92%A8%E8%AF%A2%E8%80%85%23&t=31&band_rank=1&Refer=top
+
+**33. FocusHaze**
+`Product Hunt` · 个人成长 · **1小时前**
+<sub>FocusHaze</sub>
+https://www.producthunt.com/products/focushaze
+
+**34. 瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力**
+`InfoQ 中文` · AI · **1分钟前**
+https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN?utm_source=rss&amp;utm_medium=article
+
+**35. 面向不同团队规模的策略跟随多智能体深度强化学习的训练后策略复现**
+`arXiv cs.AI` · AI/商业认知/资本市场 · **6小时前**
+<sub>Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes</sub>
+> arXiv:2611.34035v1 公告类型：cross 摘要：尽管多智能体深度强化学习能够实现协调行为，但由于智能体交互复杂，使其与管理意图对齐仍然困难。尽管策略跟随的分布式注意力 actor 架构（sfDA7-X）通过区域指令提升了可控性，但指令组合呈指数级扩展，w
+https://arxiv.org/abs/2611.34035
+
+**36. 在让黄仁勋重返 Nvidia 后，特朗普将主持 TSMC 亚利桑那工厂奠基仪式**
+`The Information` · AI · **1小时前**
+<sub>Trump to Lead TSMC Arizona Groundbreaking Ceremony After Bringing Huang Back to Nvidia</sub>
+https://www.theinformation.com/briefings/trump-lead-tsmc-arizona-groundbreaking-ceremony-bringing-huang-back-nvidia
+
+**37. S&P 考虑因治理和“关键人物”风险下调 Nvidia 信用评级**
+`TechCrunch` · AI · **昨天**
+<sub>S&P considers Nvidia credit downgrade over governance and ‘key man’ risks</sub>
+> 该信用评级机构可能将 Nvidia 的信用评级下调至 AA-，即第四高评级。
+https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/
+
+**38. 《全球6G发展理念宣言》发布：推动全球统一标准，探索可落地、可盈利的业务模式**
+`华尔街见闻快讯` · 企业落地/商业认知 · **刚刚**
+https://wallstreetcn.com/livenews/3204695
+
+**39. 王剑 Wong Kim (@wongkim728)**
+`SoPilot 推特起爆帖` · AI · **14小时前**
+<sub>王剑 Wong Kim (@wongkim728)</sub>
+https://sopilot.net/hot-tweets?tweetId=2126062334774747425
+
+**40. A股史诗级暴涨原因**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%23A%E8%82%A1%E5%8F%B2%E8%AF%97%E7%BA%A7%E6%9A%B4%E6%B6%A8%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=5&Refer=top
