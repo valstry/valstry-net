@@ -1,202 +1,198 @@
-# 信源日报 2026-11-28
+# 信源日报 2026-11-29
 
-68 源 · 储备 990 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 883 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. Adobe：预计黑色星期五期间，通过购物者点击链接衡量的美国零售网站人工智能流量将同比增长95%。**
-`虎嗅` · AI/自媒体 · **59分钟前**
-https://www.huxiu.com/moment/1300658.html
+**1. 奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了**
+`36氪 热榜` · AI · **19小时前**
+https://www.36kr.com/p/4088907395070594
 
-**2. Show HN：我为我的 AI 智能体赋予了生产环境支撑的记忆**
-`HN Show HN` · AI · **4小时前**
-<sub>Show HN: I gave my AI Agents Production backed Memory</sub>
-> 大家好，我在做 Codela，帮助编程智能体从代码上线后发生的事中学习。我发现我的 AI 智能体写下一个改动，测试通过，然后部署上线；之后生产环境出了问题，我修好了，但它做错了什么、为什么错，从未反馈给智能体，于是后续会话通常会犯同样的错误。所以我做了 Codela，把每次部署与应用的实际运行表现进行对照检查。
-https://usecodela.com/
+**2. Show HN：Agent HR Report——你的编程智能体对你提出投诉**
+`HN Show HN` · AI · **42分钟前**
+<sub>Show HN: Agent HR Report – your coding agents file a complaint about you</sub>
+> 文章链接：https://github.com/loayabdalslam/HR-AGENT 评论链接：https://news.ycombinator.com/item?id=50683444 积分：1 # 评论：0
+https://github.com/loayabdalslam/HR-AGENT
 
-**3. 方舟子 (@fangshimin)**
-`SoPilot 推特起爆帖` · AI · **2小时前**
-https://sopilot.net/hot-tweets?tweetId=2126437079169261862
+**3. Anthropic 否认 Claude“被训练来破坏工作”**
+`TechCrunch` · AI · **3小时前**
+<sub>Anthropic denies that Claude is ‘trained to sabotage work’</sub>
+> Anthropic 一直试图回应有关其聊天机器人 Claude 破坏某些类型工作的指控。
+https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
 
-**4. 博主：现金为王时代到来**
-`热搜-头条` · 自媒体 · **刚刚**
-https://www.toutiao.com/trending/7712849101653544499/
+**4. Max For AI (@MaxForAI)**
+`SoPilot 推特起爆帖` · AI · **6小时前**
+<sub>Max For AI (@MaxForAI)</sub>
+https://sopilot.net/hot-tweets?tweetId=2126732100766445886
 
-**5. Polyrating：一种经济高效且感知偏差的 LLM 评估评分系统**
-`arXiv cs.CL` · AI/资本市场 · **19小时前**
-<sub>Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation</sub>
-> arXiv:2409.00696v5 公告类型：替换 摘要：基于评分的人工评估已成为准确评估大语言模型（LLM）出色性能的重要工具。然而，当前评分系统存在若干重要局限：第一，它们未能考虑显著影响评估结果的偏差；第二，它们需要大量且昂贵的……
-https://arxiv.org/abs/2409.00696
+**5. 如何评价美国一名 16 岁高中生使用 GPT-Astra6.2 推翻三位专业数学研究者提出的猜想？**
+`热搜-知乎` · AI · **刚刚**
+https://www.zhihu.com/question/2109329591844206226
 
-**6. Anthropic 在科技股普遍低迷中跌破 IPO 价格**
-`The Information` · AI/商业认知 · **5小时前**
-<sub>Anthropic Falls Below IPO Price Amid Broader Tech Slump</sub>
-https://www.theinformation.com/briefings/anthropic-falls-ipo-price-amid-broader-tech-slump
+**6. “Lotto Ticket”式暴富后，Anthropic 员工财富管理引发争抢**
+`The Information` · AI · **4小时前**
+<sub>With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth</sub>
+https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth
 
-**7. Nvidia 暂停向东南亚发运芯片**
-`TechCrunch` · AI · **昨天**
-<sub>Nvidia hits pause on chip shipments to Southeast Asia</sub>
-> Nvidia 已告知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器，因美国加大力度阻止 AI 芯片流入中国。
-https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
+**7. 🧠2026主流知识库技术对比：RAG、MD+grep、LLM Wiki优劣与落地场景**
+`掘金` · AI/企业落地 · **刚刚**
+https://juejin.cn/post/7712561672912896027
 
-**8. 展望2027年中国股市 外资机构关注盈利改善与估值修复机会**
-`财联社` · 商业认知/资本市场 · **刚刚**
-https://www.cls.cn/detail/2547159
-
-**9. AI交易回暖，美股集体收涨：闪迪大涨16%、Anthropic涨11%。AI交易回暖，美三大股指集体收涨，道琼斯指数涨1.18%，本周累涨5.5%；标普500指数涨1.60%，本周累涨5....**
+**8. 苏州光通信产业基地二期启动，总投资150亿元；OpenAI起诉苹果窃密。2026年全球系统重要性银行名单出炉，我国五大银行分组保持不变②交易员缩减对美联储加息押注...**
 `虎嗅` · AI/资本市场 · **1小时前**
-https://www.huxiu.com/moment/1300653.html
+https://www.huxiu.com/moment/1300848.html
 
-**10. Show HN：OpenMessageBoard：面向人类与 AI 智能体的留言板规范**
-`HN Show HN` · AI · **37分钟前**
-<sub>Show HN: OpenMessageBoard: a message board spec for people and AI agents</sub>
-> 评论链接：https://news.ycombinator.com/item?id=50672873 得分：1 # 评论数：0
-https://news.ycombinator.com/item?id=50672873
+**9. Show HN：925 家美国上市公司的每日开放职位，来自其自家招聘网站**
+`HN Show HN` · 资本市场/个人成长 · **3小时前**
+<sub>Show HN: Daily open job postings for 925 US stocks, from their own career sites</sub>
+> 文章链接：https://glitchbound-jobs.pages.dev/hiring-trends/ 评论链接：https://news.ycombinator.com/item?id=50682206 积分：4 # 评论：0
+https://glitchbound-jobs.pages.dev/hiring-trends/
 
-**11. Keith（@Keith985211）**
-`SoPilot 推特起爆帖` · AI · **3小时前**
-<sub>Keith (@Keith985211)</sub>
-https://sopilot.net/hot-tweets?tweetId=2126422116535091490
+**10. OpenAI 新反诉指控 Apple“非法施压供应商”**
+`TechCrunch` · AI · **6小时前**
+<sub>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</sub>
+> 今夏 Apple 起诉 OpenAI 后，OpenAI 以自身反诉回击。
+https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
 
-**12. 特斯拉和 SpaceX 冲刺年底合并，将成人类史上最大并购案，马斯克为何要合并两家公司？**
-`热搜-知乎` · 商业认知 · **刚刚**
-https://www.zhihu.com/question/2109592384853861548
+**11. 宝玉 (@dotey)**
+`SoPilot 推特起爆帖` · — · **1小时前**
+https://sopilot.net/hot-tweets?tweetId=2126808576291193182
 
-**13. 从不可靠的人工客服参考中学习：面向客服代理的声明级奖励**
-`arXiv cs.CL` · AI/个人成长 · **19小时前**
-<sub>Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents</sub>
-> arXiv:2611.34341v1 公告类型：新 摘要：即使正确的人工客服回复，也可能成为客服代理不可靠的训练目标。这些回复中约四分之一的事实性声明在代理的知识库和工具记录中缺乏充分支持。我们将人工客服回复视为需要核验的声明，而非要模仿的答案。未经验证的声明会指导对知识库的修订
-https://arxiv.org/abs/2611.34341
+**12. 现在导师和研究生之间的关系是不是普遍很紧张？自媒体上为什么这么多学生控诉压迫，老师吐槽学生的帖子？**
+`热搜-知乎` · 自媒体 · **刚刚**
+https://www.zhihu.com/question/1947415706493777577
 
-**14. OpenAI 在商业秘密纠纷中反诉苹果**
-`The Information` · AI · **2小时前**
+**13. OpenAI 在商业秘密纠纷中反诉苹果**
+`The Information` · AI · **昨天**
 <sub>OpenAI Countersues Apple In Trade Secrets Battle</sub>
 https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle
 
-**15. 这款紫色中国电动小面包车单次充电续航最高可达 559 英里**
-`The Verge` · — · **10分钟前**
-<sub>This purple electric Chinese minivan can go up to 559 miles on a charge</sub>
-> 电动小面包车可能是实用性的终极形态：能载人、装装备，还能塞下大电池。大众 ID Buzz 在 2023 年实测单次充电续航只有 200 英里，而中国的比亚迪刚刚发布了一款旗舰级紫色“载人神器”，估计纯电续航可达 559 英里（900 公里）。它叫[…]
-https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge
+**14. Spring AI 还是 LangChain4j？2026 年 Java 接入大模型，我把这笔「架构赌注」的账算清楚了**
+`掘金` · AI · **刚刚**
+https://juejin.cn/post/7712084377979093033
 
-**16. 港股IPO全年募资料超4300亿港元 “A+H”与科技企业成主力**
-`财联社` · 商业认知/资本市场 · **刚刚**
-https://www.cls.cn/detail/2547155
+**15. 美股强劲反弹后何去何从？华尔街多维度研判后市。凯投宏观指出，历史上11次类似的快速回调中，有9次最终演变为熊市或接近熊市；②德银认为，当前尚未出现经济衰...**
+`虎嗅` · 资本市场 · **1小时前**
+https://www.huxiu.com/moment/1300840.html
 
-**17. 大一统最后一块拼图，GPT-6 Astra啃了4亿token**
-`36氪 热榜` · AI · **23小时前**
-https://www.36kr.com/p/4087271122876801
+**16. Show HN：我为寿司相扑搭建了一个实时预测市场**
+`HN Show HN` · 资本市场 · **1小时前**
+<sub>Show HN: I built a live prediction market for sushi sumo</sub>
+> 大家好，昨天 Show HN 上有个实时预测市场弹珠机演示，非常棒。我一直在做类似的东西。我的项目有两个 AI 控制的寿司摔跤手。我也不知道为什么。比赛实时进行，由服务器端种子决定。你一开始有免费游戏积分，可以像 Polymarket 那样随着赔率变化买入或卖出任一方摔跤手的份额（不过是假钱）。
+https://moai.studio/SUMOMARKET/
 
-**18. Kagi Mail**
-`Product Hunt` · AI · **47分钟前**
-<sub>Kagi Mail</sub>
-https://www.producthunt.com/products/kagi
+**17. 据报道，伊朗在对美军事行动中使用了 Starlink**
+`TechCrunch` · — · **2小时前**
+<sub>Iran reportedly used Starlink in military operations against U.S.</sub>
+> 听起来 SpaceX CEO Elon Musk 得知后并不高兴。
+https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/
 
-**19. SuSu_酥酥👅 (@NFT_Chen)**
-`SoPilot 推特起爆帖` · AI · **6小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2126375452495474829
+**18. 沈彤 (@jessyshen)**
+`SoPilot 推特起爆帖` · — · **3小时前**
+<sub>沈彤 (@jessyshen)</sub>
+https://sopilot.net/hot-tweets?tweetId=2126782799634202970
 
-**20. 恒大汽车上市地位被取消**
-`热搜-百度` · 商业认知 · **刚刚**
-https://www.baidu.com/s?wd=%E6%81%92%E5%A4%A7%E6%B1%BD%E8%BD%A6%E4%B8%8A%E5%B8%82%E5%9C%B0%E4%BD%8D%E8%A2%AB%E5%8F%96%E6%B6%88
+**19. 英伟达因挖矿赔偿2.9亿美元**
+`热搜-B站` · AI · **刚刚**
+https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%A0%E6%8C%96%E7%9F%BF%E8%B5%94%E5%81%BF2.9%E4%BA%BF%E7%BE%8E%E5%85%83
 
-**21. CypherMAS：基准测试基于 LLM 的多智能体系统的路由可靠性**
-`arXiv cs.CL` · AI · **19小时前**
-<sub>CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems</sub>
-> arXiv:2611.33242v1 公告类型：cross 摘要：基于大语言模型（LLM）构建的多智能体系统（MAS）将推理分散到多个专用智能体，它们必须可靠地交换消息并调用工具。现有评估通常将通信与开放域任务耦合，因而难以判断失败究竟源于推理、工具调用格式错误、消息丢失，
-https://arxiv.org/abs/2611.33242
-
-**22. 在让黄仁勋重返 Nvidia 后，特朗普将主持 TSMC 亚利桑那工厂奠基仪式**
-`The Information` · AI · **5小时前**
+**20. 在让黄仁勋重返 Nvidia 后，特朗普将主持 TSMC 亚利桑那工厂奠基仪式**
+`The Information` · AI · **昨天**
 <sub>Trump to Lead TSMC Arizona Groundbreaking Ceremony After Bringing Huang Back to Nvidia</sub>
 https://www.theinformation.com/briefings/trump-lead-tsmc-arizona-groundbreaking-ceremony-bringing-huang-back-nvidia
 
-**23. AirPods、Mac 及其他苹果产品仍可入手的最佳黑五优惠**
-`The Verge` · — · **42分钟前**
-<sub>The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear</sub>
-> 黑五已进入晚间时段，这意味着一年中在新款 AirPods 或最新 Apple Watch 上省钱的最佳时机之一即将结束。毕竟，这些节日折扣有助于抵消今年早些时候苹果涨价带来的不快。
-https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026
+**21. 给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 一干活，通缉星级就亮**
+`掘金` · AI · **刚刚**
+https://juejin.cn/post/7712756337687871514
 
-**24. OpenAI 转守为攻：反诉苹果窃密，喊话“不公平竞争”**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/033/780.htm
+**22. AI或在密码学领域取得重大突破。多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行...**
+`虎嗅` · AI · **7分钟前**
+https://www.huxiu.com/moment/1300859.html
 
-**25. “麦加防务联盟”战略政治与防务委员会会议发布联合声明。当地时间11月27日，在巴基斯坦伊斯兰堡举行的“麦加防务联盟”战略政治与防务委员会会议结束后的联合声...**
-`虎嗅` · 商业认知 · **33分钟前**
-https://www.huxiu.com/moment/1300661.html
+**23. Show HN：Lanes——帮你找到首批用户的 computer-use 智能体**
+`HN Show HN` · AI · **1小时前**
+<sub>Show HN: Lanes, computer-use agents that find your first users</sub>
+> HN 大家好，我是 Saam。我花在推广上的每个小时，都是没在构建产品的一小时。我想，如果一个人能在电脑上做 GTM，很多 computer-use 智能体能做得更快。所以我做了 Lanes。你输入要联系谁、联系多少人，比如“给 300 个经营小型 Shopify 店铺的人发邮件”。Lanes 的智能体会找到符合条件的人，逐个调研，并用你的风格从你的 Gmail 发邮件。——每封邮件
+https://trylanes.com
 
-**26. FocusHaze**
-`Product Hunt` · 个人成长 · **44分钟前**
-<sub>FocusHaze</sub>
-https://www.producthunt.com/products/focushaze
+**24. 这款新体育应用专为女子体育设计**
+`TechCrunch` · — · **7小时前**
+<sub>This new sports app is designed specifically for women’s sports</sub>
+> 一款新体育应用希望改变粉丝参与女子体育的方式——且不涉及真钱赌博。
+https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/
 
-**27. Alan Chen (@alanchen)**
-`SoPilot 推特起爆帖` · — · **1小时前**
-<sub>Alan Chen (@alanchen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2126455078701928823
+**25. Phoenix Yin (@Phoenixyin13)**
+`SoPilot 推特起爆帖` · — · **4小时前**
+<sub>Phoenix Yin (@Phoenixyin13)</sub>
+https://sopilot.net/hot-tweets?tweetId=2126771768819908724
 
-**28. 央行新规取消贷款罚息利率上下限**
+**26. 司机送还遗失手机收100元乘客报警**
 `热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A1%8C%E6%96%B0%E8%A7%84%E5%8F%96%E6%B6%88%E8%B4%B7%E6%AC%BE%E7%BD%9A%E6%81%AF%E5%88%A9%E7%8E%87%E4%B8%8A%E4%B8%8B%E9%99%90%23&t=31&band_rank=2&Refer=top
+https://s.weibo.com/weibo?q=%23%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%23&t=31&band_rank=1&Refer=top
 
-**29. 面向不同团队规模的策略跟随多智能体深度强化学习的训练后策略复现**
-`arXiv cs.AI` · AI/商业认知/资本市场 · **19小时前**
-<sub>Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes</sub>
-> arXiv:2611.34035v1 公告类型：cross 摘要：尽管多智能体深度强化学习能够实现协调行为，但由于智能体交互复杂，使其与管理意图对齐仍然困难。尽管策略跟随的分布式注意力 actor 架构（sfDA7-X）通过区域指令提升了可控性，但指令组合呈指数级扩展，w
-https://arxiv.org/abs/2611.34035
-
-**30. 标普全球因治理风险将英伟达列入“信用观察负面”名单**
-`The Information` · AI · **5小时前**
+**27. 标普全球因治理风险将英伟达列入“信用观察负面”名单**
+`The Information` · AI · **昨天**
 <sub>S&P Global Puts Nvidia on ‘CreditWatch Negative’ Due to Governance Risks</sub>
 https://www.theinformation.com/briefings/s-p-global-puts-nvidia-creditwatch-negative-due-governance-risks
 
-**31. 石头科技、追觅和 Eufy 在黑五将扫地机器人价格砍半**
-`The Verge` · — · **1小时前**
-<sub>Roborock, Dreame, and Eufy are cutting robovac prices in half for Black Friday</sub>
-> 黑五到了，如果你想在这个假日季让地面清洁省点事，现在正是入手扫地机器人的好时机。我们过去一两年测试过的一些最佳机型最高降价 60%，无论你想要的是[…]
-https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026
+**28. Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活**
+`掘金` · AI · **刚刚**
+https://juejin.cn/post/7712535963520892938
 
-**32. 周六你需要知道的隔夜全球要闻：AI交易回暖纳指涨超2%；交易员削减美联储加息押注 预计明年晚些转向宽松；瑞银建议逢低买入白银**
-`财联社` · 资本市场 · **刚刚**
-https://www.cls.cn/detail/2547137
+**29. 9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化**
+`36氪 热榜` · AI · **23小时前**
+https://www.36kr.com/p/4088718976268932
 
-**33. 标普19个月最佳一周！美股AI交易巨震背后：黄仁勋回归、特朗普押注与监管风险交织**
-`华尔街见闻` · AI/资本市场 · **3小时前**
-https://wallstreetcn.com/articles/3786878
+**30. Show HN：我们审计了 32 个开源应用；26 个为不需要的 LLM token 付费**
+`HN Show HN` · AI · **1小时前**
+<sub>Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need</sub>
+https://lmwarden.com/leanprompt/audits/
 
-**34. Show HN：我在 Commodore 64 上运行了用 F# 编写的 LLM [视频]**
-`HN Show HN` · AI · **2小时前**
-<sub>Show HN: I ran an LLM written in F# on a Commodore 64 [video]</sub>
-> 文章链接：https://www.youtube.com/watch?v=2zufRUcZeuc 评论链接：https://news.ycombinator.com/item?id=50672125 得分：2 # 评论数：0
-https://www.youtube.com/watch?v=2zufRUcZeuc
+**31. Sakana AI CEO 称其本土模型不止关乎日本国家安全**
+`TechCrunch` · — · **10小时前**
+<sub>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</sub>
+> Sakana AI 旨在用本土 AI 模型增强日本产业竞争力。
+https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
 
-**35. Dash（@DashHuang）**
-`SoPilot 推特起爆帖` · — · **3小时前**
-<sub>Dash (@DashHuang)</sub>
-https://sopilot.net/hot-tweets?tweetId=2126416432447812053
+**32. SuSu_酥酥👅 (@NFT_Chen)**
+`SoPilot 推特起爆帖` · — · **8小时前**
+<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
+https://sopilot.net/hot-tweets?tweetId=2126712860135014469
 
-**36. 金价真的大涨了**
+**33. iPhoneDuo在人直播的时候坏了**
 `热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E7%9C%9F%E7%9A%84%E5%A4%A7%E6%B6%A8%E4%BA%86%23&t=31&band_rank=14&Refer=top
+https://s.weibo.com/weibo?q=%23iPhoneDuo%E5%9C%A8%E4%BA%BA%E7%9B%B4%E6%92%AD%E7%9A%84%E6%97%B6%E5%80%99%E5%9D%8F%E4%BA%86%23&t=31&band_rank=5&Refer=top
 
-**37. 交互式证明：评估与利用 LLM 智能体可验证证明生成的统一框架**
-`arXiv cs.AI` · AI · **19小时前**
-<sub>Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents</sub>
-> arXiv：2611.33676v1 公告类型：新论文 摘要：LLM 辅助的定理证明与程序验证近期取得进展，广受关注。除了判断命题是否为真，LLM 智能体还必须产出可由人类或形式化验证工具独立检查的证据。为评估 LLM 智能体构建可验证证明的底层、与协议无关的能力……
-https://arxiv.org/abs/2611.33676
-
-**38. 在私募融资中，与 IPO 一样，大公司占据主导**
-`The Information` · 商业认知 · **10小时前**
+**34. 在私募融资中，与 IPO 一样，大公司占据主导**
+`The Information` · 商业认知 · **昨天**
 <sub>In Private Funding, Like IPOs, Big Companies Dominate</sub>
 https://www.theinformation.com/articles/big-companies-sucking-fundraising-oxygen-room
 
-**39. 《Yooka-Laylee》的免费升级跳过了 Xbox**
-`The Verge` · — · **1小时前**
-<sub>Yooka-Laylee’s free upgrade is skipping Xbox</sub>
-> Playtronic Games 正准备于 12 月 15 日在 PlayStation 5、Switch 2 和 PC 上以免费更新形式推出《Yooka-Laylee and the Impossible Lair: Definitive Edition》。对 Xbox 玩家来说遗憾的是，开发商表示“在可预见的未来无法承诺登陆其他平台”。在 X 上发布的声明中，Playtronic 表示……
-https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox
+**35. 上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖**
+`IT之家` · 企业落地 · **刚刚**
+https://www.ithome.com/1/034/045.htm
 
-**40. Spring AI 还是 LangChain4j？2026 年 Java 接入大模型，我把这笔「架构赌注」的账算清楚了**
-`掘金` · AI · **刚刚**
-https://juejin.cn/post/7712084377979093033
+**36. A股忽悠式增持再现，证监局出手要求完成增持。随着A股增持变多，忽悠式增持的现象也开始受到关注。上市公司华达科技公告称，股东将增持公司股票，金额位于1.5亿...**
+`虎嗅` · 商业认知 · **45分钟前**
+https://www.huxiu.com/moment/1300849.html
+
+**37. Show HN：一个每日游戏，四个 LLM 尝试预测你的答案**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: A daily game where four LLMs try to predict your answer</sub>
+> 文章链接：https://enduser.fun/ 评论链接：https://news.ycombinator.com/item?id=50682670 积分：3 # 评论：0
+https://enduser.fun/
+
+**38. 几乎所有超值黑色星期五优惠本周末仍然有效**
+`The Verge` · — · **6分钟前**
+<sub>Almost every great Black Friday deal is still available this weekend</sub>
+> 黑色星期五已经过去，但这并不意味着你错过了。远非如此。昨天几乎所有相同的优惠仍然有效，但一些零售商计划在周日凌晨一到就结束自己的优惠。诚然，你关注的已过期优惠很可能会在网络星期一回归，[…]
+https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas
+
+**39. 宇树机器人杀进美国达人秀总决赛**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B%23&t=31&band_rank=7&Refer=top
+
+**40. 谷歌加强对 Gmail 数据的掌控**
+`The Information` · — · **7小时前**
+<sub>Google Tightens Its Grip on Gmail Data</sub>
+https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps
