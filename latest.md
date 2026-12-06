@@ -1,212 +1,211 @@
-# 信源日报 2026-12-05
+# 信源日报 2026-12-06
 
-68 源 · 储备 936 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 1033 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. Intuit 与 OpenAI 打造 NightFalcon，保障复杂工作流安全**
-`OpenAI News` · AI · **昨天**
-<sub>Intuit and OpenAI build NightFalcon to secure complex workflows</sub>
-> NightFalcon 结合 Intuit 的业务上下文与 OpenAI 的网络能力，实现调查自动化并指导修复。
-https://openai.com/business/customer-stories/intuit
+**1. OpenAI 与 Anthropic 关于近期密码学进展的联合声明 https://openai.com/index/joint-statement-recent-advances-cryptography/**
+`X-OpenAI` · AI · **7小时前**
+<sub>Joint statement from OpenAI and Anthropic on recent advances in cryptography https://openai.com/index/joint-statement-recent-advances-cryptography/</sub>
+> OpenAI 与 Anthropic 关于近期密码学进展的联合声明 https://openai.com/index/joint-statement-recent-advances-cryptography/
+https://x.com/OpenAI/status/2129265016436334731
 
-**2. 美股三大指数收跌 英伟达大幅下挫**
-`热搜-头条` · AI/资本市场 · **刚刚**
-https://www.toutiao.com/trending/7715590867746033190/
+**2. Anthropic和OpenAI罕见联合声明**
+`热搜-微博` · AI · **刚刚**
+https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23&t=31&band_rank=9&Refer=top
 
-**3. 据报道，OpenAI 的年化收入徘徊在 500 亿美元左右**
-`TechCrunch` · AI/企业落地 · **2小时前**
-<sub>OpenAI’s annualized revenue reportedly hovers at $50B</sub>
-> 据报道，该公司本季度收入停滞不前，但公司表示，其两款新前沿模型出现了计费问题，同时广告收入可能正在改善。
-https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+**3. 英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了**
+`36氪 热榜` · AI/商业认知 · **16小时前**
+https://www.36kr.com/p/4098800733078793
 
-**4. Show HN：在 12 月 15 日截止日期前转换你的 OpenAI 微调文件**
-`HN Show HN` · AI · **3小时前**
-<sub>Show HN: Convert your OpenAI fine-tuning file before the Dec 15 cutoff</sub>
-> 文章链接：https://attempts.ai/openai-fine-tuning-migration/ 评论链接：https://news.ycombinator.com/item?id=50767931 得分：1 评论数：0
-https://attempts.ai/openai-fine-tuning-migration/
-
-**5. 英伟达、谷歌轮番祭出生物模型：AI制药浪潮正盛，湿实验仍是硬门槛。当地时间12月2日，英伟达官方博客正式披露CodonFM-5B的技术细节；②几乎同一天，谷歌推出全...**
-`虎嗅` · AI · **17分钟前**
-https://www.huxiu.com/moment/1302812.html
-
-**6. Bojie Li（@bojie_li）**
+**4. qinbafrank (@qinbafrank)**
 `SoPilot 推特起爆帖` · AI · **1小时前**
-<sub>Bojie Li (@bojie_li)</sub>
-https://sopilot.net/hot-tweets?tweetId=2129020742583128099
+<sub>qinbafrank (@qinbafrank)</sub>
+https://sopilot.net/hot-tweets?tweetId=2129356529715523969
 
-**7. Anthropic 公布关键指标，回应 OpenAI 的节奏提案**
-`The Information` · AI · **4小时前**
-<sub>Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal</sub>
-https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal
+**5. OpenAI 和 Anthropic 称新发现的密码学漏洞“并非迫在眉睫的威胁”**
+`TechCrunch` · AI · **4小时前**
+<sub>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</sub>
+> OpenAI 和 Anthropic 发布联合声明，讨论近期一项显然惊动联邦安全机构的研究。
+https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
 
-**8. MuddleBench：跨表层歧义与信息完整性的 LLM 智能体基准测试**
-`arXiv cs.CL` · AI · **21小时前**
-<sub>MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness</sub>
-https://arxiv.org/abs/2612.05041
+**6. Show HN：Status Pane——通过终端窗格实时引导你的 AI 代理计划**
+`HN Show HN` · AI · **4小时前**
+<sub>Show HN: Status Pane – steer your AI agent's plan in real-time via terminal pane</sub>
+> 我厌倦了总是忘记我的编码代理现在在做什么、之后要做什么，于是把这点提取成独立的简单规划与状态窗格。与 Rex 开箱即用，iTerm 等即将支持。评论 URL：https://news.ycombinator.com/item?id=50777205 点数：1 # 评论数：0
+https://github.com/naorlov/status-pane
+
+**7. Anthropic、OpenAI 就密码学发表罕见联合声明**
+`The Information` · AI · **5小时前**
+<sub>Anthropic, OpenAI Issue Rare Joint Statement on Cryptography</sub>
+https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography
+
+**8. Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/037/562.htm
 
 **9. 美联储理事会宣布批准 First Bancorp 的申请**
-`美联储 新闻稿` · 资本市场 · **4小时前**
+`美联储 新闻稿` · 资本市场 · **昨天**
 <sub>Federal Reserve Board announces approval of application by First Bancorp</sub>
 > 美联储理事会宣布批准 First Bancorp 的申请
 <![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm]]>
 
-**10. 因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/037/345.htm
-
-**11. 本周十大融资：两笔 30 亿美元 AI 巨额交易领衔繁忙榜单**
-`Crunchbase 融资板块` · — · **7小时前**
+**10. 本周十大融资：两笔 30 亿美元 AI 巨额交易领衔繁忙榜单**
+`Crunchbase 融资板块` · — · **昨天**
 <sub>The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup</sub>
 > 本周出现了大量超大规模融资，主要面向具有 AI 属性的初创公司。
 https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/
 
-**12. 扩大加州公务员对 AI 的使用权限**
-`OpenAI News` · — · **10小时前**
-<sub>Expanding AI access for California’s public servants</sub>
-> 符合条件的加州州级和地方机构可获得 ChatGPT Enterprise，无需按用户支付月度平台费，且使用费五折。了解如何申请报价。
-https://openai.com/index/expanding-ai-access-california-government
+**11. Anthropic 与 OpenAI 关于近期密码学进展的联合声明 https://www.anthropic.com/news/joint-statement-cryptography**
+`X-Anthropic` · AI · **7小时前**
+<sub>Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography</sub>
+> Anthropic 与 OpenAI 关于近期密码学进展的联合声明 https://www.anthropic.com/news/joint-statement-cryptography
+https://x.com/AnthropicAI/status/2129264898932899987
 
-**13. DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？**
-`热搜-知乎` · AI/企业落地 · **刚刚**
-https://www.zhihu.com/question/2112152076054688842
+**12. 英伟达推迟提交 10‑Q 季报，称内控存在重大缺陷，股价下跌近 8%，影响有多大？英伟达可能会做哪些调整？**
+`热搜-知乎` · AI · **刚刚**
+https://www.zhihu.com/question/2112321945593181625
 
-**14. Apollo Research 高管称 OpenAI 正在限制其独立评估方**
-`TechCrunch` · AI · **5小时前**
-<sub>OpenAI is restricting its independent evaluators, Apollo Research exec says</sub>
-> OpenAI 在其实验室接待独立评估方的试点项目已引发抱怨。
-https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+**13. Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！**
+`36氪 热榜` · AI · **20小时前**
+https://www.36kr.com/p/4098562168521729
 
-**15. Show HN：ArsGuard——面向 AI 智能体的开源提示注入检测器**
-`HN Show HN` · AI · **3小时前**
-<sub>Show HN: ArsGuard – open-source prompt-injection detector for AI agents</sub>
-> 文章链接：https://github.com/arsentev-ai/arsguard 评论链接：https://news.ycombinator.com/item?id=50767881 得分：1 评论数：0
-https://github.com/arsentev-ai/arsguard
+**14. OpenAI 和 Anthropic 发现互联网密码学中的“弱点”**
+`The Verge` · AI · **4小时前**
+<sub>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</sub>
+> OpenAI 和 Anthropic 发布联合声明称，他们分别发现了支撑互联网安全的密码学中的弱点。这些缺陷根植于当前密码系统的数学基础。两家公司表示，他们立即向美国政府披露了这些弱点，并承认他们就是被提及的“前沿 SI 公司” […]
+https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
 
-**16. AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题**
-`量子位` · AI/企业落地 · **22小时前**
-https://www.qbitai.com/2026/12/514926.html
+**15. Show HN：Kapelle——为你的代理打造的终端聊天室**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: Kapelle – Terminal chat room for your agents</sub>
+https://github.com/EdwardLiuyc/kapelle
 
-**17. BlockBeats｜我们正在招聘！（@BlockBeatsAsia）**
-`SoPilot 推特起爆帖` · AI · **2小时前**
-<sub>BlockBeats｜We're hiring! (@BlockBeatsAsia)</sub>
-https://sopilot.net/hot-tweets?tweetId=2129001015899001212
+**16. OpenAI 和 Anthropic 加速全面改造加密系统的计划**
+`Financial Times` · AI/资本市场 · **4小时前**
+<sub>OpenAI and Anthropic accelerate plans to overhaul encryption systems</sub>
+> 在 ChatGPT 和 Claude 的创造者警告现有系统存在弱点后，计划在“2027 年上半年”之前切换至后量子密码学
+https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1
 
-**18. 报道称，OpenAI、Anthropic 的私下发现引发 NSA 的密码学警报**
-`The Information` · AI · **18小时前**
-<sub>Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says</sub>
-https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says
+**17. Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年**
+`财联社` · AI · **刚刚**
+https://www.cls.cn/detail/2553945
 
-**19. LLM 智能体的风险感知决策：评估弃答、验证与证据时效性**
-`arXiv cs.CL` · AI · **21小时前**
-<sub>Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness</sub>
-> arXiv:2612.05236v1 公告类型：新论文 摘要：使用工具的大语言模型（LLM）智能体在采取任何行动前必须做出关键决策：是立即行动、先验证信息、向用户请求澄清，还是弃答。当先前已验证的证据不再有效时，这一决策会变得更加复杂，智能体需要判断其有效
-https://arxiv.org/abs/2612.05236
-
-**20. Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/037/338.htm
-
-**21. 生物科技初创公司融资创四年新高**
-`Crunchbase 融资板块` · — · **14小时前**
+**18. 生物科技初创公司融资创四年新高**
+`Crunchbase 融资板块` · — · **昨天**
 <sub>Biotech Startup Funding Hits Highest Level In Four Years</sub>
 > 处于生物科技与 AI 交叉领域的公司今年已筹集约 150 亿美元。这超过去年总额的两倍，并且是有记录以来的最高水平，且遥遥领先。
 https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/
 
-**22. Sierra 借助 Codex 在 2 天内完成 3 个月的工作**
-`OpenAI News` · — · **昨天**
-<sub>Sierra completes 3 months of work in 2 days with Codex</sub>
-> Sierra 使用 Codex 构建并扩展一个内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。
-https://openai.com/business/customer-stories/sierra-internal-ai-codex
+**19. OpenAI 的 @merettm 最近分享了其模型的预训练损失趋势。现在，我们的首席科学官 Jared Kaplan 分享我们的。Jared 还……**
+`X-Anthropic` · AI · **昨天**
+<sub>OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared al...</sub>
+> OpenAI 的 @merettm 最近分享了其模型的预训练损失趋势。现在，我们的首席科学官 Jared Kaplan 分享我们的。Jared 还讨论了用损失作为衡量前沿进展指标的优缺点：https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+https://x.com/AnthropicAI/status/2128932614069444731
 
-**23. AI交易遭重创 英伟达甲骨文暴跌**
-`热搜-百度` · AI/资本市场 · **刚刚**
-https://www.baidu.com/s?wd=AI%E4%BA%A4%E6%98%93%E9%81%AD%E9%87%8D%E5%88%9B+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%94%B2%E9%AA%A8%E6%96%87%E6%9A%B4%E8%B7%8C
+**20. 南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？**
+`热搜-知乎` · 企业落地 · **刚刚**
+https://www.zhihu.com/question/2111909321026151920
 
-**24. 推理初创公司 Baseten 以 300 亿美元估值融资 30 亿美元**
-`TechCrunch` · AI/资本市场 · **昨天**
-<sub>Inference startup Baseten raises $3B at $30B valuation</sub>
-> 这轮最新融资距其上轮巨额融资仅六个月，估值涨幅超过一倍。
-https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
+**21. Anthropic与OpenAI将后量子密码迁移提前至2027年上半年。Anthropic与OpenAI计划将向后量子密码迁移工作提前至2027年上半年完成；②两家公司在测试AI模型时发现部...**
+`虎嗅` · AI · **43分钟前**
+https://www.huxiu.com/moment/1302953.html
 
-**25. OpenAI：光滑四维庞加莱猜想被证伪 [pdf]**
-`Hacker News 前页` · AI · **32分钟前**
-<sub>OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</sub>
-> 文章链接：https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf 评论链接：https://news.ycombinator.com/item?id=50769342 点数：11 评论数：1
-https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+**22. 据报道，OpenAI 的年化收入徘徊在 500 亿美元左右**
+`TechCrunch` · AI/企业落地 · **昨天**
+<sub>OpenAI’s annualized revenue reportedly hovers at $50B</sub>
+> 据报道，该公司本季度收入停滞不前，但公司表示，其两款新前沿模型出现了计费问题，同时广告收入可能正在改善。
+https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
 
-**26. 9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售**
-`36氪 热榜` · AI · **1小时前**
-https://www.36kr.com/p/4098629352489990
+**23. @jose755811：好吧好吧，看看两种代理之一：AI 代理还是圣经代理。它们会很乐意帮你。别让他知道我就是靠这个赚到 ca……**
+`Threads-AI讨论` · AI · **34分钟前**
+<sub>@jose755811: Okay okay See one of two agents An AI agent or a Biblical agent They will gladly help you out Don't let him know that's how I made the ca...</sub>
+> @jose755811：好吧好吧，看看两种代理之一：AI 代理还是圣经代理。它们会很乐意帮你。别让他知道我就是这样赚到钱的。
+https://www.threads.com/t/DglguKFmCyN
 
-**27. SuSu_酥酥👅 (@NFT_Chen)**
-`SoPilot 推特起爆帖` · AI · **9小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2128896450939724082
+**24. Anthropic 公布关键指标，回应 OpenAI 的节奏提案**
+`The Information` · AI · **20小时前**
+<sub>Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal</sub>
+https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal
 
-**28. Nvidia 推迟季度申报，称内部控制存在“重大缺陷”**
-`The Information` · AI · **3小时前**
-<sub>Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls</sub>
-https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls
+**25. 马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/037/580.htm
 
-**29. E2Mem：通过在语义边界内推理，学习高效演化智能体记忆**
-`arXiv cs.CL` · AI/个人成长 · **21小时前**
-<sub>E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries</sub>
-> arXiv:2612.05645v1 公告类型：新论文 摘要：具备记忆增强能力的 LLM 智能体利用历史经验和上下文知识，支持稳健的长程推理与交互。然而，现有基于 RL 的记忆智能体面临关键瓶颈：记忆构建通常基于预定义结构，以及孤立句子或固定长度片段，忽略了跨轮次的语义依……
-https://arxiv.org/abs/2612.05645
+**26. 2026.49：代理问题**
+`Stratechery` · AI · **昨天**
+<sub>2026.49: Agent Questions</sub>
+> 2026 年 11 月 30 日当周 Stratechery 最佳内容，包括商业与定义、Amazon 的全栈方案，以及清洗与政治。
+https://stratechery.com/2026/agent-questions/
 
-**30. Anthropic 和 OpenAI 同时宣布：放慢下一代模型的训练**
-`掘金` · AI · **刚刚**
-https://juejin.cn/post/7714488902112182323
+**27. 感谢 @vllm_project 出色的首日支持！试试看吧！😎**
+`X-Qwen` · AI · **昨天**
+<sub>Appreciate the awesome day-0 support from @vllm_project! Give it a try! 😎</sub>
+> 感谢 @vllm_project 出色的首日支持！试试看吧！😎 vLLM：🎉 @vllm_project 首日支持 Qwen4-35B-A3B！@Alibaba_Qwen 为拥有 3B 激活参数的 MoE 带来图像和视频理解、工具使用以及原生 1M token 上下文窗口。用 vLLM 在单 GPU 上部署它。
+https://x.com/Alibaba_Qwen/status/2128692155116143073
 
-**31. 独家：巴西 Fly Media 融资 1000 万美元，将其动画角色引入美国市场**
-`Crunchbase 融资板块` · — · **昨天**
-<sub>Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.</sub>
-> 据 Fly Media 联合创始人兼 CEO Victor “Eagle” Trindade 介绍，Malu Sinistra 成为巴西最大网红的尝试始于一系列短视频。她的动画肥皂剧目前每周在 YouTube 上线半小时或更长时间，粉丝会询问她的服装和生活。Malu 是几个……之一。
-https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/
+**28. CDPR 称《巫师 4》的技术飞跃可媲美《GTA6》，实际落地难度有多大？**
+`热搜-知乎` · 企业落地 · **刚刚**
+https://www.zhihu.com/question/2109081942255851293
 
-**32. 我们如何衡量对齐**
-`OpenAI News` · — · **昨天**
-<sub>How we measure alignment</sub>
-> 我们通过静态评估、训练和部署期间的监控，以及对抗性审计来衡量对齐。我们解释每种方法能揭示什么，以及在哪里存在不足。
-https://openai.com/index/how-we-measure-alignment
+**29. OpenAI被困在增长里**
+`36氪 热榜` · AI · **17小时前**
+https://www.36kr.com/p/4098980176074629
 
-**33. AI算力为何开始向光行业转移**
-`热搜-头条` · AI · **刚刚**
-https://www.toutiao.com/trending/7715261218017198089/
+**30. Pebble 售价 75 美元的戒指让 AI 代理触手可及**
+`TechCrunch` · AI · **8小时前**
+<sub>Pebble’s $75 ring puts AI agents at your fingertips</sub>
+> Pebble 的 Index 01 能做好笔记和提醒，即使你不使用 AI。
+https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/
 
-**34. 在提交给 SEC 的新文件中，Nvidia 将问题归咎于自身管理层，黄仁勋调查仍在进行**
-`TechCrunch` · AI · **59分钟前**
-<sub>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</sub>
-> 在解释季度报告为何延迟时，公司指出了“高层基调”方面的问题。
-https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
+**31. Show HN：D20 Bench——面向作为 5E 游戏主持人的 LLM 的代码评分基准**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</sub>
+> 文章 URL：https://d20bench.com 评论 URL：https://news.ycombinator.com/item?id=50778122 点数：11 # 评论数：1
+https://d20bench.com
 
-**35. OpenAI 数学论文：异域四球面、光滑庞加莱猜想为假**
-`Hacker News 前页` · AI · **1小时前**
-<sub>OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false</sub>
-> 文章链接：https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 评论链接：https://news.ycombinator.com/item?id=50769076 点数：18 评论数：1
-https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026
+**32. 报道称，OpenAI、Anthropic 的私下发现引发 NSA 的密码学警报**
+`The Information` · AI · **20小时前**
+<sub>Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says</sub>
+https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says
 
-**36. AI、量子计算发展速度超预期，渣打将2027至2030年比特币价格预期砍半。渣打银行下调2027至2030年比特币价格预期，称人工智能与量子计算的发展速度超出预期，会对...**
-`虎嗅` · AI · **1小时前**
-https://www.huxiu.com/moment/1302799.html
+**33. Anthropic和OpenAI发现部分保护互联网安全的加密技术存在漏洞**
+`华尔街见闻快讯` · AI · **刚刚**
+https://wallstreetcn.com/livenews/3211043
 
-**37. AB Kuai.Dong（@_FORAB）**
-`SoPilot 推特起爆帖` · — · **1小时前**
-<sub>AB Kuai.Dong (@_FORAB)</sub>
-https://sopilot.net/hot-tweets?tweetId=2129020000178765835
+**34. Amazon 开放权重模型的发布对 AI 模型开发者和买家意味着什么**
+`CB Insights 研究` · — · **昨天**
+<sub>What Amazon’s open-weight release means for AI model developers and buyers</sub>
+> Amazon 刚刚免费放出了一个万亿参数模型。本周发布的 Ergo 是 Amazon 首个前沿开放权重模型，意味着任何人都可以下载并在自己的硬件上运行。一项独立排名将 Ergo 列为美国开放模型第一…… 文章《Amazon 开放权重模型的发布对 AI 模型开发者和买家意味着什么》首发于 CB Insights Research。
+https://www.cbinsights.com/research/amazon-ergo-open-weight-model-release/
 
-**38. DeepSeek 为未来开放权重模型发布设定基于风险的条件**
-`The Information` · AI · **18小时前**
-<sub>DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases</sub>
-https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases
+**35. 今天我们推出容器 📦 把 OCI 和 Docker 镜像直接放到你的模型、数据集和 Spaces 旁边，共用同一套组织权限、令牌和存储，……**
+`X-HuggingFace` · AI · **昨天**
+<sub>Today we launch containers 📦 Bring OCI & Docker images right next to your models, datasets, and Spaces, same org permissions, tokens, and storage, ...</sub>
+https://x.com/huggingface/status/2128879369602867696
 
-**39. LongMemOS：面向企业 AI 智能体的零 LLM 写入确定性长期记忆**
-`arXiv cs.AI` · AI/企业落地 · **21小时前**
-<sub>LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents</sub>
-> arXiv:2612.04831v1 公告类型：新论文 摘要：长程企业 AI 智能体必须在跨多会话的长期历史中保留不断变化的事实、隐式偏好和政策修订。现有智能体记忆流水线通常在写入时调用 LLM 和稠密嵌入来提取事实或重写摘要，增加了每轮推理成本、端点耦合以及溯源信息丢失。我们提……
-https://arxiv.org/abs/2612.04831
+**36. 特朗普顺走台积电金铲**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E9%A1%BA%E8%B5%B0%E5%8F%B0%E7%A7%AF%E7%94%B5%E9%87%91%E9%93%B2&t=31&band_rank=27&Refer=top
 
-**40. AI Coding Agent评测01 - 基础代码都会写，但效率和Token消耗差距巨大**
-`掘金` · AI/个人成长 · **刚刚**
-https://juejin.cn/post/7714534179580837922
+**37. OpenAI与马斯克官宣复合！从放话断供到上架最强GPT，只用了96天**
+`36氪 热榜` · AI · **21小时前**
+https://www.36kr.com/p/4098562313454597
+
+**38. Apollo Research 高管称 OpenAI 正在限制其独立评估方**
+`TechCrunch` · AI · **昨天**
+<sub>OpenAI is restricting its independent evaluators, Apollo Research exec says</sub>
+> OpenAI 在其实验室接待独立评估方的试点项目已引发抱怨。
+https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+
+**39. Agent 记忆的苦涩教训**
+`Hacker News 前页` · AI · **25分钟前**
+<sub>The bitter lesson for agent memory</sub>
+> 文章链接：https://hatchery.build/blog/the-bitter-lesson-for-agent-memory 评论链接：https://news.ycombinator.com/item?id=50779419 点数：3 # 评论：0
+https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+
+**40. Anthropic、OpenAI 承诺就网络风险加快加密迁移**
+`Bloomberg Technology` · AI · **6小时前**
+<sub>Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk</sub>
+> Anthropic PBC 与 OpenAI 周六表示，针对现有互联网安全标准中新发现的漏洞，将在 2027 年上半年末之前加快其系统向后量子密码标准的迁移。
+https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027
