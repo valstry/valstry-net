@@ -1,203 +1,212 @@
-# 信源日报 2026-12-07
+# 信源日报 2026-12-08
 
-68 源 · 储备 1030 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 1116 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. OpenAI 与 Anthropic 关于近期密码学进展的联合声明 https://openai.com/index/joint-statement-recent-advances-cryptography/**
-`X-OpenAI` · AI · **昨天**
-<sub>Joint statement from OpenAI and Anthropic on recent advances in cryptography https://openai.com/index/joint-statement-recent-advances-cryptography/</sub>
-> OpenAI 与 Anthropic 关于近期密码学进展的联合声明 https://openai.com/index/joint-statement-recent-advances-cryptography/
-https://x.com/OpenAI/status/2129265016436334731
+**1. 美股三大股指收盘集体下跌**
+`热搜-抖音` · 资本市场 · **刚刚**
+https://www.douyin.com/hot/2787374
 
-**2. lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） (@lidangzzz)**
-`SoPilot 推特起爆帖` · AI · **8小时前**
-https://sopilot.net/hot-tweets?tweetId=2129608456621453505
+**2. Show HN：Tellgan OpenAI 和 Anthropic Token/成本追踪器**
+`HN Show HN` · AI · **55分钟前**
+<sub>Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker</sub>
+> 大家好，我是 Jake。我独自开发了 Tellgan（https://www.tellgan.com），因为我总是直到账单出现才知道我们 OpenAI 和 Anthropic API 用量的费用。我看过的大多数工具都是通过代理转发每个请求或添加 SDK 来工作。我想要相反的做法：读取服务商已发布的用量和成本报告，并且不介入请求路径。Tellgan 连接...
+https://news.ycombinator.com/item?id=50802231
 
-**3. OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷**
-`36氪 热榜` · AI · **22小时前**
-https://www.36kr.com/p/4100074339714049
+**3. 加入 Google 和 Kaggle 新推出的 AI 评估强化课程**
+`Google AI 博客` · 资本市场 · **6小时前**
+<sub>Join Google and Kaggle’s new AI Evaluation Intensive</sub>
+> Google 正与 Kaggle 推出新的为期 5 天的 AI 评估强化课程，现已开放注册。
+https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
 
-**4. 运行 LLM 蜜罐网络的经验教训**
-`Hacker News 前页` · AI/资本市场/个人成长 · **4小时前**
-<sub>Learnings from running an LLM honeypot network</sub>
-> 文章 URL：https://vectoral.com/blog/llm-honeypot-network 评论 URL：https://news.ycombinator.com/item?id=50787125 点数：60 # 评论数：11
-https://vectoral.com/blog/llm-honeypot-network
+**4. GPT-6.3大量灰测流出，OpenAI回来了**
+`36氪 热榜` · AI · **11小时前**
+https://www.36kr.com/p/4101852503737600
 
-**5. 雷军系2026年IPO大丰收**
-`热搜-百度` · 商业认知 · **刚刚**
-https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%B3%BB2026%E5%B9%B4IPO%E5%A4%A7%E4%B8%B0%E6%94%B6
+**5. Nvidia 与北京监管机构的秘密协议帮助中国 AI 实验室追赶**
+`TechCrunch` · AI · **3小时前**
+<sub>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</sub>
+> DeepSeek 表示，其在 2024 年训练一个前沿 LLM 时使用了受 Nvidia 与中国政府秘密协议约束的技术。
+https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
 
-**6. Google 的新 AI 模型正推动其重返 Anthropic 和 OpenAI 竞争对手之列**
-`The Information` · AI · **5小时前**
-<sub>Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI</sub>
-https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai
-
-**7. OpenAI 和 Anthropic 称新发现的密码学漏洞“并非迫在眉睫的威胁”**
-`TechCrunch` · AI · **昨天**
-<sub>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</sub>
-> OpenAI 和 Anthropic 发布联合声明，讨论近期一项显然惊动联邦安全机构的研究。
-https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
-
-**8. 消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/037/798.htm
-
-**9. Anthropic 与 OpenAI 关于近期密码学进展的联合声明 https://www.anthropic.com/news/joint-statement-cryptography**
-`X-Anthropic` · AI · **昨天**
-<sub>Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography</sub>
-> Anthropic 与 OpenAI 关于近期密码学进展的联合声明 https://www.anthropic.com/news/joint-statement-cryptography
-https://x.com/AnthropicAI/status/2129264898932899987
-
-**10. SuSu_酥酥👅 (@NFT_Chen)**
-`SoPilot 推特起爆帖` · AI · **3小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2129690058886385832
-
-**11. 证监会发声，事关上市公司分红、收购监管。证监会：已将加强对上市公司分红监管、收购的监管等工作纳入专项行动②字节Seed：国产卡未来会为大规模训练提供关键支...**
-`虎嗅` · AI/商业认知 · **1小时前**
-https://www.huxiu.com/moment/1303145.html
-
-**12. OpenAI 首席财务官透露“30 亿美元广告收入运行率”是按单日年化计算的**
-`Hacker News 最佳` · AI/资本市场 · **9小时前**
-<sub>OpenAI's CFO reveals "$3B ad run rate" was annualized off one day</sub>
-> 文章 URL：https://twitter.com/ns123abc/status/2128911006709457268 评论 URL：https://news.ycombinator.com/item?id=50784182 点数：334 # 评论数：191
-https://twitter.com/ns123abc/status/2128911006709457268
-
-**13. 美股交易将与A股重合3.5小时**
-`热搜-微博` · 资本市场 · **刚刚**
-https://s.weibo.com/weibo?q=%23%E7%BE%8E%E8%82%A1%E4%BA%A4%E6%98%93%E5%B0%86%E4%B8%8EA%E8%82%A1%E9%87%8D%E5%90%883.5%E5%B0%8F%E6%97%B6%23&t=31&band_rank=4&Refer=top
-
-**14. 随着日元进一步走软，日本股市将因 AI 上涨：市场脉搏**
-`Bloomberg Technology` · 资本市场 · **53分钟前**
-<sub>Japan Stocks to Rally on AI as Yen Slips More: Markets Pulse</sub>
-> 最新 Markets Pulse 调查显示，尽管市场对 AI 热潮存在担忧且日元面临进一步走弱，日本股市未来六个月仍将延续涨势，但投资者对债券收益率前景仍存在分歧。
-https://www.bloomberg.com/news/articles/2026-12-06/japan-stocks-to-rally-on-ai-as-yen-slips-more-markets-pulse
-
-**15. 氛围编程初创公司 Anything 在达到 1 亿美元估值一年后关停其 AI 应用构建器**
-`TechCrunch` · 资本市场 · **2小时前**
-<sub>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</sub>
-> Anything 建议其应用构建客户迁移至竞争对手 Replit。
-https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
-
-**16. 财联社12月7日电，美股股指期货扩大涨幅，其中纳指期货涨0.5%，标普500指数期货涨0.2%。**
-`财联社` · 资本市场 · **刚刚**
-https://www.cls.cn/detail/2554230
-
-**17. yetone（@yetone）**
-`SoPilot 推特起爆帖` · AI · **8小时前**
-<sub>yetone (@yetone)</sub>
-https://sopilot.net/hot-tweets?tweetId=2129612798951076109
-
-**18. 半年估值暴涨355%，虞仁荣又出手了**
-`36氪 热榜` · 资本市场 · **21小时前**
-https://www.36kr.com/p/4100081313006601
-
-**19. Show HN：NTXM Browser——一个可供智能体接入的浏览器**
-`HN Show HN` · AI · **1小时前**
-<sub>Show HN: NTXM Browser – a browser an agent attaches to</sub>
-> 文章 URL：https://www.ntxm.org/products/techxcelerate/browser-mini/ 评论 URL：https://news.ycombinator.com/item?id=50788709 点数：1 # 评论数：0
-https://www.ntxm.org/products/techxcelerate/browser-mini/
-
-**20. 黑人博主哭诉美国到底怎么了**
-`热搜-微博` · 自媒体 · **刚刚**
-https://s.weibo.com/weibo?q=%23%E9%BB%91%E4%BA%BA%E5%8D%9A%E4%B8%BB%E5%93%AD%E8%AF%89%E7%BE%8E%E5%9B%BD%E5%88%B0%E5%BA%95%E6%80%8E%E4%B9%88%E4%BA%86%23&t=31&band_rank=15&Refer=top
-
-**21. Anthropic、OpenAI 就密码学发表罕见联合声明**
-`The Information` · AI · **昨天**
+**6. Anthropic、OpenAI 就密码学发表罕见联合声明**
+`The Information` · AI · **3小时前**
 <sub>Anthropic, OpenAI Issue Rare Joint Statement on Cryptography</sub>
 https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography
 
-**22. 司法部长 Todd Blanche 认为 Nvidia 没有犯任何罪行**
-`TechCrunch` · AI · **4小时前**
-<sub>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</sub>
-> 美国司法部长在多个周日新闻节目中为 Nvidia 辩护。
-https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+**7. 迈向英语学习者词典例句的更新标准：面向 ChatGPT 生成示例句的评估框架**
+`arXiv cs.CL` · AI/资本市场 · **19小时前**
+<sub>Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences</sub>
+> arXiv:2612.06930v1 公告类型：新论文 摘要：ChatGPT 等生成式 AI 系统的发展为支持语言教育开辟了新可能，包括自动为学习者生成示例句。一个有前景的应用是生成词典风格例句，但目前尚不清楚 ChatGPT 生成的英语句子在多大程度上能够...
+https://arxiv.org/abs/2612.06930
 
-**23. 财联社12月7日电，美股股指期货高开，其中纳指期货涨0.18%。**
-`财联社` · 资本市场 · **刚刚**
-https://www.cls.cn/detail/2554218
+**8. 微软承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/038/321.htm
 
-**24. Phoenix Yin (@Phoenixyin13)**
-`SoPilot 推特起爆帖` · — · **2小时前**
-<sub>Phoenix Yin (@Phoenixyin13)</sub>
-https://sopilot.net/hot-tweets?tweetId=2129693996523962477
+**9. 加密与 AI、椭圆曲线密码学、NSA 国有化**
+`Stratechery` · — · **13小时前**
+<sub>Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization</sub>
+> 一份密码学入门，涵盖我们对近期突破已知与未知的内容，以及 NSA 的特权地位正如何发生根本性变化。
+https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/
 
-**25. AI倒逼全球换锁潮，没“售后”的币圈怎么办？**
-`36氪 热榜` · AI · **21小时前**
-https://www.36kr.com/p/4099223600727049
+**10. 英伟达阴霾不散拖累美股集体收跌**
+`热搜-头条` · AI/资本市场 · **刚刚**
+https://www.toutiao.com/trending/7716701586667343369/
 
-**26. @_jerry_allen：没错。骗子和 AI 生成的 Photoshop 机器人太多了**
-`Threads-AI讨论` · 资本市场 · **37分钟前**
-<sub>@_jerry_allen: Yup. Too many scammers and AI generated photoshop bots</sub>
-> @_jerry_allen ↩️：没错。骗子和 AI 生成的 Photoshop 机器人太多了
-https://www.threads.com/t/DgoFUQclYIL
+**11. Show HN：Kavanah —— 你的 AI 代理可操作的项目管理**
+`HN Show HN` · AI/资本市场 · **3小时前**
+<sub>Show HN: Kavanah – project management your AI agents can operate</sub>
+> 文章 URL：https://kavanah.ai 评论 URL：https://news.ycombinator.com/item?id=50800597 点数：1 # 评论：0
+https://kavanah.ai
 
-**27. 字节腾讯等算力饥渴**
-`热搜-微博` · AI · **刚刚**
-https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E8%85%BE%E8%AE%AF%E7%AD%89%E7%AE%97%E5%8A%9B%E9%A5%A5%E6%B8%B4&t=31&band_rank=20&Refer=top
+**12. 2.1.339**
+`Claude Code 更新日志` · — · **昨天**
+> 在 Bedrock、Vertex 和 Foundry 的 /model 中新增了 Haiku 5.5。当对话要在与开始时不同的账户或组织上继续时，在终端中新增提示，提供退出、更改登录或在副本中继续的选项。为“此会话属于另一账户”对话框新增“不再询问”选项，并可通过 CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 关闭该对话框（ant
+> <sub>Added Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organiza</sub>
+https://code.claude.com/docs/en/changelog#2-1-339
 
-**28. Anthropic 公布关键指标，回应 OpenAI 的节奏提案**
-`The Information` · AI · **昨天**
+**13. 特斯拉，市值一夜蒸发1.13万亿元。美股三大指数集体收跌，纳指跌1.49%，标普500指数跌1.02%，道指跌0.67%。费城半导体指数跌3.96%。英伟达跌超5%，连跌4个交易日...**
+`虎嗅` · AI/资本市场 · **17分钟前**
+https://www.huxiu.com/moment/1303485.html
+
+**14. Nvidia、Microsoft 和 OpenAI 联手连接 AI 代理**
+`The Verge` · AI · **3小时前**
+<sub>Nvidia, Microsoft, and OpenAI team up to connect AI agents</sub>
+> 据 Bloomberg 早前报道，OpenAI、Nvidia、Microsoft 和 Notion 正支持一项旨在跨平台连接 AI 代理的新倡议。在周一的公告中，这些公司承诺采用新的和现有的“可互操作上下文”标准，使不同 AI 代理之间能够共享技能、插件和指令：未来，[…]
+https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+
+**15. Anthropic 公布关键指标，回应 OpenAI 的节奏提案**
+`The Information` · AI · **3小时前**
 <sub>Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal</sub>
 https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal
 
-**29. Apple 可能为 AI 智能体打造一个 App Store**
-`The Verge` · AI · **5小时前**
-<sub>Apple could build an App Store for AI agents</sub>
-> 我们知道 Apple 正竞相将 Siri 打造成完全智能体化的 AI 聊天机器人，并正努力将其与第三方服务集成。此前有猜测称，这些第三方扩展可能会在 App Store 中拥有自己的专区。但彭博社 Mark Gurman 的最新消息表明，该公司可能走得更远，实际上将 […] 打包
-https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+**16. CompactSkills：从文本技能到 LLM 代理的潜在引导**
+`arXiv cs.CL` · AI · **19小时前**
+<sub>CompactSkills: From Textual Skills to Latent Steering for LLM Agents</sub>
+> arXiv:2612.07134v1 公告类型：新论文 摘要：自然语言技能为与外部环境交互的大语言模型（LLM）代理提供可复用的程序性知识，但将完整技能描述保留在输入上下文中会显著增加跨轮次处理成本。降低这一开销需要紧凑表示，以高效保留程序性知识...
+https://arxiv.org/abs/2612.07134
 
-**30. 下修超70% 多家公募下调港股停牌股估值**
-`财联社` · 资本市场 · **刚刚**
-https://www.cls.cn/detail/2554260
+**17. 【点金互动易】AI算力+机器视觉，国产算力服务器新建产线已正式签约，自研行业大模型融入端边云设备，这家公司旗下视觉机器人业务从物流场景延伸至半导体与新能源电池制造**
+`财联社` · AI · **刚刚**
+https://www.cls.cn/detail/2555397
 
-**31. 郭宇 guoyu.eth（@turingou）**
-`SoPilot 推特起爆帖` · — · **7小时前**
-<sub>郭宇 guoyu.eth (@turingou)</sub>
-https://sopilot.net/hot-tweets?tweetId=2129616895494263019
+**18. 美股收盘：英伟达连跌4天收跌5.72%**
+`热搜-百度` · AI/资本市场 · **刚刚**
+https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%BF%9E%E8%B7%8C4%E5%A4%A9%E6%94%B6%E8%B7%8C5.72%25
 
-**32. 东北全面振兴十年，累计进出口近12万亿元。加快东北老工业基地全面振兴是完善我国对外开放战略布局的重要部署。全面深化改革、扩大开放是振兴东北老工业基地的治...**
-`虎嗅` · 商业认知 · **53分钟前**
-https://www.huxiu.com/moment/1303147.html
+**19. Show HN：Agent-librarian —— 找出 Claude Code 记忆中的过时笔记**
+`HN Show HN` · AI · **3小时前**
+<sub>Show HN: Agent-librarian – find the stale notes in Claude Code's memory</sub>
+> 文章 URL：https://github.com/gesposito/agent-librarian 评论 URL：https://news.ycombinator.com/item?id=50800707 点数：1 # 评论：0
+https://github.com/gesposito/agent-librarian
 
-**33. 卢特尼克对 Nvidia 调查干预过多，以致其副手去找 FBI**
-`Hacker News 最佳` · AI · **4小时前**
-<sub>Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI</sub>
-> 文章 URL：https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi 评论 URL：https://news.ycombinator.com/item?id=50787332 点数：372 # 评论数：225
-https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi
+**20. Copilot Fusion：在编码代理中排名第一，成本仅为三分之一**
+`GitHub Blog` · AI · **7小时前**
+<sub>Copilot Fusion: #1 among coding agents, at one-third the cost</sub>
+> Copilot Fusion 会为智能体编码任务的每一轮选择模型、工作流和推理强度。以下是我们如何构建它，以及它如何在 Artificial Analysis Coding Agent Index 上排名第一。文章《Copilot Fusion：在编码代理中排名第一，成本仅为三分之一》首先发表于 The GitHub Blog。
+https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
 
-**34. 美股12月7日启动23小时交易**
-`热搜-抖音` · 资本市场 · **刚刚**
-https://www.douyin.com/hot/2784851
+**21. 微软称自家AI落后是有意为之。据《商业内幕》报道，微软AI部门CEO穆斯塔法·苏莱曼表示，微软有意让自家AI模型落后于OpenAI和Anthropic的顶尖模型两到三个月，因...**
+`虎嗅` · AI · **42分钟前**
+https://www.huxiu.com/moment/1303476.html
 
-**35. 报道称，OpenAI、Anthropic 的私下发现引发 NSA 的密码学警报**
+**22. Bezos 的 Blue Origin 从硅谷和华尔街众多知名投资者处融资 100 亿美元**
+`TechCrunch` · AI · **5小时前**
+<sub>Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street</sub>
+> 这是 Blue Origin 的首轮外部融资，领投方包括 Jeff Bezos 和 Coatue，参与方包括 Nvidia、OpenAI 以及主要投资银行和风投机构。
+https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
+
+**23. JPMorgan 与 AI 公司洽谈，以整合由个人代理完成的信用卡支付**
+`The Information` · AI/资本市场 · **3小时前**
+<sub>JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents</sub>
+https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents
+
+**24. 将学习行为视为环境权限：限制自演化 LLM 代理中的跨上下文披露漂移**
+`arXiv cs.CL` · AI · **19小时前**
+<sub>Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents</sub>
+> arXiv:2612.07857v1 公告类型：cross 摘要：自进化 LLM 智能体从自身交互中编写流程和记忆笔记，并在后续请求中复用。没有任何机制限制在某一授权情境下学到的经验只用于该情境，因此学到的行为便成为一种环境权限。我们测量了在无人攻击智能体的情况下这带来的代价。反馈奖励任务完成……
+https://arxiv.org/abs/2612.07857
+
+**25. 英伟达、微软、OpenAI 宣布结盟，打破 AI 智能体数据壁垒**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/038/330.htm
+
+**26. 字节腾讯阿里等公司陷入算力饥渴，背后的原因是什么？国产算力生态还需要突破哪些技术瓶颈？**
+`热搜-知乎` · AI · **刚刚**
+https://www.zhihu.com/question/2113195573767698063
+
+**27. OpenAI 首席财务官透露“30 亿美元广告收入运行率”是按单日年化计算的**
+`Hacker News 最佳` · AI/资本市场 · **昨天**
+<sub>OpenAI's CFO reveals "$3B ad run rate" was annualized off one day</sub>
+> 文章 URL：https://twitter.com/ns123abc/status/2128911006709457268 评论 URL：https://news.ycombinator.com/item?id=50784182 点数：358 # 评论：199
+https://twitter.com/ns123abc/status/2128911006709457268
+
+**28. Mistral 多模态嵌入模型，又名 Clipstral，是我们新的 Forged 视觉搜索模型，正用于作物诊断。哪些植物生病了？查看照片……**
+`X-Mistral` · — · **8小时前**
+<sub>Mistral Multimodal Embed, aka Clipstral, our new Forged model for visual search, in action for crop diagnosis. Which plants are sick? Checking photos ...</sub>
+> Mistral 多模态嵌入模型，又名 Clipstral，是我们新的 Forged 视觉搜索模型，正用于作物诊断。哪些植物生病了？靠肉眼检查照片很慢。描述它：“一株患晚疫病的番茄：叶片和茎上有深褐色斑块。”在 75 张照片中，Clipstral 的前 3 名全是晚疫病。第一株健康番茄排在第 27 位。Forged 模型是领域专用模型，构建……
+https://x.com/MistralAI/status/2129962768455389488
+
+**29. 国产头部eVTOL齐聚珠海航展，赛道进入适航取证与商业化落地决胜阶段。第十六届中国国际航空航天博览会（珠海航展）12月7日在珠海开幕，国内多数头部eVTOL（电动...**
+`虎嗅` · 企业落地 · **55分钟前**
+https://www.huxiu.com/moment/1303474.html
+
+**30. OpenAI 请求驳回校园枪击案诉讼，此前法官驳回其封存 ChatGPT 对话的申请**
+`TechCrunch` · AI · **8小时前**
+<sub>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</sub>
+> OpenAI 请求驳回 Tumbler Ridge 校园枪击案诉讼，在联邦法官驳回其封存 ChatGPT 对话摘录的申请数日后否认法律责任。
+https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+
+**31. Google 的新 AI 模型正推动其重返 Anthropic 和 OpenAI 竞争对手之列**
 `The Information` · AI · **昨天**
-<sub>Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says</sub>
-https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says
+<sub>Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI</sub>
+https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai
 
-**36. OpenAI 和 Anthropic 发现互联网密码学中的“弱点”**
-`The Verge` · AI · **昨天**
-<sub>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</sub>
-> OpenAI 和 Anthropic 发布联合声明称，他们分别发现了支撑互联网安全的密码学中的弱点。这些缺陷根植于当前密码系统的数学基础。两家公司表示，他们立即向美国政府披露了这些弱点，并承认他们就是被提及的“前沿 SI 公司” […]
-https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+**32. FedRACE-P：面向异构银行组合下信用风险的风险校准个性化联邦学习**
+`arXiv cs.AI` · 资本市场/个人成长 · **19小时前**
+<sub>FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios</sub>
+> arXiv:2612.06331v1 公告类型：cross 摘要：跨机构信用建模是联邦学习（FL）的自然问题：借款人记录涉及隐私，而各机构组合在违约率、敞口规模和风险构成上差异显著。然而标准 FL 优化平均预测损失，而贷款机构使用违约概率（PD）估计来做决策，其中……
+https://arxiv.org/abs/2612.06331
 
-**37. unslothai / unsloth**
-`GitHub Trending` · AI · **刚刚**
-<sub>unslothai /      unsloth</sub>
-> 用于运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。
-https://github.com/unslothai/unsloth
+**33. 财联社12月8日电，美股股指期货高开，其中纳指期货涨0.3%，标普500指数期货涨0.1%。**
+`财联社` · 资本市场 · **刚刚**
+https://www.cls.cn/detail/2555528
 
-**38. 宝玉 (@dotey)**
-`SoPilot 推特起爆帖` · — · **8小时前**
-https://sopilot.net/hot-tweets?tweetId=2129614288151290064
+**34. 美股开启23小时交易 如何影响A股**
+`热搜-百度` · 资本市场 · **刚刚**
+https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%BC%80%E5%90%AF23%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93+%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8DA%E8%82%A1
 
-**39. 大模型后训练：AReno 训推一体架构设计｜AICon北京**
-`InfoQ 中文` · AI · **14小时前**
-https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&amp;utm_medium=article
+**35. @watcher.guru：快讯：Nvidia $NVDA 董事会因让 Jensen Huang 重新出任 CEO 被起诉。**
+`Threads-AI讨论` · AI · **6小时前**
+<sub>@watcher.guru: JUST IN: Nvidia $NVDA board sued for reinstating Jensen Huang as CEO.</sub>
+> @watcher.guru：快讯：Nvidia $NVDA 董事会因让 Jensen Huang 重新出任 CEO 被起诉。
+https://www.threads.com/t/DgqDrGSmx3L
 
-**40. @reubenoliver_writer：对于喜欢听有声书的人……如果旁白是 AI 生成的（用 AI 复刻真人声音并朗读）……**
-`Threads-AI讨论` · 资本市场 · **5小时前**
-<sub>@reubenoliver_writer: For people who like listening to audiobooks... if the narrator is AI generated (a real persons voice repliacted and read by AI) ...</sub>
-> @reubenoliver_writer：对于喜欢听有声书的人……如果旁白是 AI 生成的（用 AI 复刻真人声音并朗读），你会听吗？我听过一些样本，觉得听起来不错，但想听听大家的意见。
-https://www.threads.com/t/Dgnhswlkf5u
+**36. 人人可用的 Harness 适配器，现已推出！**
+`HuggingFace Blog` · — · **昨天**
+<sub>Harness Adapters for All, Now!</sub>
+https://huggingface.co/blog/harness-adapters-for-all
+
+**37. 国产大模型，出了一口恶气**
+`36氪 热榜` · AI · **15小时前**
+https://www.36kr.com/p/4101677184402697
+
+**38. Instinct 与 DoorDash 合作开展智能体主导的配送**
+`TechCrunch` · AI · **1小时前**
+<sub>Instinct and DoorDash team up for agent-led deliveries</sub>
+> 想让 AI 替你点墨西哥卷饼？Instinct 与 DoorDash 的新合作可能将食品配送自动化提升到新水平。
+https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/
+
+**39. OpenAI 称加拿大校园枪手使用了 Grok 及其他 AI 聊天机器人**
+`Bloomberg Technology` · AI · **1小时前**
+<sub>OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots</sub>
+> OpenAI 表示，这名被控在加拿大一所学校实施致命枪击的青少年，在今年发动袭击、造成五名学生和一名教师死亡之前，除 ChatGPT 外可能还使用了其他 AI 聊天机器人——包括 Grok。
+https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots
+
+**40. CM-FTL：面向路网跨度量轨迹相似度计算的联邦迁移学习**
+`arXiv cs.AI` · 资本市场/个人成长 · **19小时前**
+<sub>CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks</sub>
+> arXiv:2612.07453v1 公告类型：cross 摘要：轨迹相似度学习是轨迹数据挖掘的基础，随着边缘设备和无人机系统生成海量轨迹数据而日益重要。现实世界的轨迹应用通常需要支持多种相似度度量。在分布式现实环境中满足这一需求面临两个关键……
+https://arxiv.org/abs/2612.07453
