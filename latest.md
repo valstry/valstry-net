@@ -1,207 +1,198 @@
-# 信源日报 2026-12-13
+# 信源日报 2026-12-14
 
-68 源 · 储备 1047 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 1064 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. 我们发布2026年8月Risk Report的两项更新。这些更新反映了我们最新的内部模型如何改变了我们对两项风险的评估……**
-`X-Anthropic` · — · **昨天**
-<sub>We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two ...</sub>
-> 我们发布2026年8月Risk Report的两项更新。这些更新反映了我们最新的内部模型如何改变了我们对两项风险的评估：自动化AI研究和失准（misalignment）。本文中我们概述这些更新，并介绍我们降低这些风险的方法：https://www.anthropic.com/news/risk-report-updates
-https://x.com/AnthropicAI/status/2131186019987063040
+**1. 中信建投：国模迭代持续，国芯与网安响应需求扩容。中信建投指出，OpenAI与Anthropic预训练损失下降提速，叠加强化学习投入扩大及模型辅助研发能力提升，前沿模...**
+`虎嗅` · AI · **12分钟前**
+https://www.huxiu.com/moment/1304905.html
 
-**2. 如何看待华为昇腾 UBL128 与某竞品（疑似为英伟达 NVL72）的推理效率差距？**
-`热搜-知乎` · AI/个人成长 · **刚刚**
-https://www.zhihu.com/question/2111198110630295372
+**2. 如何看待 DeepSeek 出手机器人公司？**
+`热搜-知乎` · AI · **刚刚**
+https://www.zhihu.com/question/2113651093221724474
 
-**3. Show HN：ScrapMCP——用智能体整理你的书签**
-`HN Show HN` · AI/资本市场 · **3小时前**
-<sub>Show HN: ScrapMCP – curate your bookmarks with agents</sub>
-> 我使用 Twitter 的时间有 50% 是在研究设计。我有一套工作流，让我的书签进入一个个人目录，我的智能体可以访问它。https://scrapmcp.com 它有点像社交网络，所以你可以看到别人的内容，但如果你愿意，它也是开源的。https://github.com/backnotprop/scrapmcp 评论链接：https://news.ycombinator.com/item?id=
-https://twitter.com/backnotprop/status/2131854235465912698
+**3. Show HN：Superglass——面向软件工厂的 2D/3D 智能体友好绘图工具**
+`HN Show HN` · AI · **1小时前**
+<sub>Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories</sub>
+> 大家好，HN。我做了自己一直想要的绘图工具。你肯定听过类似说法。所以我认为它的独特之处在于：- 为智能体使用而设计，提供 CLI、MCP 和 skill。- 作为网站在你本机本地运行。- 支持 2D 和 3D 图层，因此可以分层绘制架构并在层间移动形状（类似 Blender 做架构）。- 支持嵌套的“爆炸视图”
+https://superglass.dev/
 
-**4. lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） (@lidangzzz)**
-`SoPilot 推特起爆帖` · AI · **55分钟前**
-https://sopilot.net/hot-tweets?tweetId=2131896058024448484
+**4. 鸟哥 | 蓝鸟会🕊️ (@NFTCPS)**
+`SoPilot 推特起爆帖` · AI · **7小时前**
+https://sopilot.net/hot-tweets?tweetId=2132153228456542394
 
-**5. 环球下周看点：多家央行料宣布加息，甲骨文、美光财报考验AI行情。①G20领导人峰会将在美国迈阿密举行；②多国央行将在下周公布利率决议，美国通胀、消费数据牵...**
-`虎嗅` · 资本市场 · **55分钟前**
-https://www.huxiu.com/moment/1304755.html
-
-**6. OpenAI 与 Anthropic 前安全团队成员求助立法者，以约束前雇主**
-`TechCrunch` · AI · **6小时前**
+**5. OpenAI 与 Anthropic 前安全团队成员求助立法者，以约束前雇主**
+`TechCrunch` · AI · **昨天**
 <sub>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</sub>
 > OpenAI 和 Anthropic 的前安全员工正推动立法，以放缓前沿 AI 发展，理由是实验室内部的竞争压力削弱了确保 AI 安全的努力。
 https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
 
-**7. Nvidia 提议重大商业模式变革以遏制芯片走私**
-`The Information` · AI/商业认知 · **18小时前**
+**6. Nvidia 提议重大商业模式变革以遏制芯片走私**
+`The Information` · AI/商业认知 · **昨天**
 <sub>Nvidia Proposes Major Business Model Change to Keep Lid on Chip Smuggling</sub>
 https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling
 
-**8. 美联储理事会针对BancFirst前员工、Bank of Hawaii前员工和Frost Bank前员工发布执法行动**
-`美联储 新闻稿` · 资本市场 · **昨天**
-<sub>Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank</sub>
-> 美联储理事会针对BancFirst前员工、Bank of Hawaii前员工和Frost Bank前员工发布执法行动
-<![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm]]>
+**7. 【九点特供】OpenAI发布新的AstraAI模型GPT-6.3Astra，模型在长程任务自主执行和纠错能力上明显增强，将加速机器人端侧落地；Kimi、Minimax等多家大模型厂商和昇腾合作**
+`财联社` · AI/企业落地 · **刚刚**
+https://www.cls.cn/detail/2560775
 
-**9. OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/041/079.htm
+**8. 200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究**
+`36氪 热榜` · AI · **16小时前**
+https://www.36kr.com/p/4110345211397635
 
-**10. 本周10大融资轮次：AI、太空与国防科技领跑**
-`Crunchbase 融资板块` · — · **昨天**
-<sub>The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup</sub>
-> 本周，初创企业投资者满怀高支出的假日热情，支持了数量高于平均水平的数亿美元级融资轮，以及Jeff Bezos旗下太空企业Blue Origin的100亿美元融资。
-https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/
+**9. 2027年中国经济这样干**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BF%99%E6%A0%B7%E5%B9%B2%23&t=31&band_rank=9&Refer=top
 
-**11. 认识CANOS-PST和CANOS-Switch：两个基于物理原理构建的AI模型，可在毫秒内缓解电网拥塞。它们利用电网已有的硬件……**
-`X-GoogleDeepMind` · — · **昨天**
-<sub>Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds. They use hardware the grid alread...</sub>
-> 认识CANOS-PST和CANOS-Switch：两个基于物理原理构建的AI模型，可在毫秒内缓解电网拥塞。它们利用电网已有的硬件，比传统工具更快地让电力绕开瓶颈重新调度。了解更多→https://goo.gle/3Y3LjTb
-https://x.com/GoogleDeepMind/status/2131403865073274908
+**10. Show HN：ShipSite——智能体化、无头网页托管**
+`HN Show HN` · AI · **4小时前**
+<sub>Show HN: ShipSite – agentic, headless web hosting</sub>
+> ShipSite 是面向智能体、以智能体为主要用户界面打造的静态网站托管服务。我们与其他网站托管商（甚至类似我们的）不同之处在于，我们真正专注于成为企业首次上线的一站式商店。因此用户可以通过我们购买域名、托管内容，甚至获得电子邮箱。这个项目最初是为了探索不同的 p…
+https://shipsite.sh/
 
-**12. Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？**
-`热搜-知乎` · AI · **刚刚**
-https://www.zhihu.com/question/2114682158409447398
+**11. 数字生命卡兹克 (@Khazix0918)**
+`SoPilot 推特起爆帖` · — · **42分钟前**
+https://sopilot.net/hot-tweets?tweetId=2132261867829821913
 
-**13. Show HN：Substrate——为你和你的智能体打造的工作空间**
-`HN Show HN` · AI/资本市场 · **3小时前**
-<sub>Show HN: Substrate – A Workspace for You and Your Agents</sub>
-> Hi Hacker News。想介绍一下 Substrate。这是我最近一直在做的东西。它是一个完全集成的新应用，替你完成所有工作，这样你就不必应付多个不同产品。我们用你的订阅来驱动一切。一切尽可能私密，而且完全开源。希望你们试用一下并告诉我们 h
-https://substrateco.xyz/
-
-**14. SuSu_酥酥👅 (@NFT_Chen)**
-`SoPilot 推特起爆帖` · AI · **5小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2131827280330846506
-
-**15. OpenAI称内部模型解决多个数学难题。当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜...**
-`虎嗅` · AI · **1小时前**
-https://www.huxiu.com/moment/1304752.html
-
-**16. Anthropic联合创始人Tom Brown让孩子们也能分得AI繁荣的一杯羹**
-`TechCrunch` · AI · **昨天**
-<sub>Anthropic co-founder Tom Brown is giving kids a piece of the AI boom</sub>
-> 2022年至2026年出生的每个美国孩子，都将因Anthropic一位创始人的安排而获得该公司的一部分股份。
-https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
-
-**17. Nvidia 商业模式面临重大调整**
-`Bloomberg Technology` · AI/商业认知 · **11小时前**
-<sub>Nvidia’s Business Model Faces Major Overhaul</sub>
-> Bloomberg News 科技与战略产业高级编辑 Mike Shepard 做客 Bloomberg This Weekend，与主持人 David Gura 和 Lisa Mateo 讨论 Nvidia 计划保留对供应给区域云提供商的芯片的所有权，以防止非法转运至中国，以及这对其商业模式的潜在影响。Shepard 还分析了 Nvidia CEO Jensen Huang 与 Ant 之间的分
-https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video
-
-**18. Anthropic 公开企业 Agent 落地 13 步，原型做完后还要过哪些关？**
-`掘金` · AI/企业落地 · **刚刚**
-https://juejin.cn/post/7717213995717754922
-
-**19. Crunchbase预测：金融科技融资急剧下滑后，投资者2027年将押注何处？**
-`Crunchbase 融资板块` · — · **昨天**
-<sub>Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?</sub>
-> 我们的数据显示，第三季度全球金融科技融资同比下降21%，交易数量下降近31%。展望2027年，风险投资者认为AI有望降低放贷及其他金融服务的成本，但对于这些机会能否转化为更多初创企业的融资，他们看法不一。
-https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/
-
-**20. 缓解电网拥堵**
-`Google DeepMind` · — · **昨天**
-<sub>Easing power grid congestion</sub>
-> CANOS-PST 和 CANOS-Switch 帮助电网运营商在毫秒级缓解电网拥堵。
-https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
-
-**21. 最近为什么很多博主开始考古《还珠格格》和《情深深雨蒙蒙》了？**
-`热搜-知乎` · 自媒体 · **刚刚**
-https://www.zhihu.com/question/2113298382139700492
-
-**22. 据报道 OpenAI 收入大幅放缓**
-`Hacker News 前页` · AI/企业落地 · **3小时前**
+**12. 据报道 OpenAI 收入大幅放缓**
+`TechCrunch` · AI/企业落地 · **昨天**
 <sub>OpenAI reportedly sees major revenue slowdown</sub>
-> 文章链接：https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98 评论链接：https://news.ycombinator.com/item?id=50869544 积分：85 # 评论：55
-https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98
+> 据报道，OpenAI 11 月未达成大部分营收目标。
+https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
 
-**23. 郭宇 guoyu.eth（@turingou）**
-`SoPilot 推特起爆帖` · — · **44分钟前**
-<sub>郭宇 guoyu.eth (@turingou)</sub>
-https://sopilot.net/hot-tweets?tweetId=2131898800461816154
+**13. Nvidia 转向出租芯片，可能放缓 Neocloud 洗牌**
+`The Information` · AI · **6小时前**
+<sub>Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout</sub>
+https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout
 
-**24. 9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈**
-`36氪 热榜` · AI/商业认知 · **23小时前**
-https://www.36kr.com/p/4108550207473416
-
-**25. AI 智能体 Instinct 在 WhatsApp 下架前推出自有应用**
-`TechCrunch` · AI · **昨天**
-<sub>AI agent Instinct rolls out its own app ahead of WhatsApp removal</sub>
-> Instinct 并非唯一被赶出 WhatsApp 的 AI 智能体；Twin 等初创公司也是如此。
-https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
-
-**26. Vercel、Plaid 迈出 IPO 步伐；Anthropic 的“文化契合”并购流程**
-`The Information` · AI/商业认知 · **昨天**
-<sub>Vercel, Plaid Take IPO Steps; Anthropic’s ‘Culture-Fit’ M&A Process</sub>
-https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process
-
-**27. OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明**
+**14. IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国内手机出货量同比降三成；日本相机对华出货量同比腰斩；曝魅族手机用 Flyme 一直需交钱...**
 `IT之家` · AI · **刚刚**
-https://www.ithome.com/1/041/063.htm
+https://www.ithome.com/1/041/277.htm
 
-**28. 视频版 Sharp Tech：苹果的 AI 难题、智能体将如何改变手机？芯片管制与中国担忧**
-`Stratechery` · AI · **昨天**
-<sub>Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns</sub>
-> Sharp Tech 现已推出视频版，可在 YouTube 或 Spotify 观看。
-https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/
+**15. 穆迪对SpaceX440亿美元GPU租赁交易给出投资级，假设芯片三年几乎无残值。高盛与阿波罗牵头完成最新一笔巨型交易：融资440亿美元采购英伟达处理器，由阿波罗旗下...**
+`虎嗅` · AI · **22分钟前**
+https://www.huxiu.com/moment/1304902.html
 
-**29. 如何评价 OpenAI 刚刚发布证明拓展黎曼、 ABC 、 Schanuel 猜想，以及算术张量几何新分支？**
-`热搜-知乎` · AI · **刚刚**
-https://www.zhihu.com/question/2115273409206694942
+**16. 第一个反对苹果糖的是天使吧**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E6%98%AF%E5%A4%A9%E4%BD%BF%E5%90%A7&t=31&band_rank=23&Refer=top
 
-**30. Show HN：做了 15 年 FSM 软件后，AI 改变了我们的整个战略**
-`HN Show HN` · 商业认知/资本市场 · **2小时前**
-<sub>Show HN: After 15 years building FSM software, AI changed our whole strategy</sub>
-> 文章链接：https://toolberry.app/ 评论链接：https://news.ycombinator.com/item?id=50870239 积分：1 # 评论：1
-https://toolberry.app/
+**17. GPT-6.3 Astra**
+`Product Hunt` · AI · **13分钟前**
+<sub>GPT-6.3 Astra</sub>
+https://www.producthunt.com/products/openai
 
-**31. 佐仔 (@huangjinbo)**
-`SoPilot 推特起爆帖` · — · **2小时前**
-<sub>佐仔 (@huangjinbo)</sub>
-https://sopilot.net/hot-tweets?tweetId=2131866008805900751
+**18. SuSu_酥酥👅 (@NFT_Chen)**
+`SoPilot 推特起爆帖` · — · **3小时前**
+<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
+https://sopilot.net/hot-tweets?tweetId=2132214898482667786
 
-**32. OpenAI核心产品负责人：我们确实从未见过一款模型的采用速度如此迅猛；流量本该到峰值回落，却仍在持续走高。GPT‑6.3Astra 在各订阅方案的默认模式与高速模式下...**
-`虎嗅` · AI/自媒体 · **6小时前**
-https://www.huxiu.com/moment/1304747.html
-
-**33. OpenAI 新的用水和电力数据未反映全貌**
-`The Verge` · AI · **7小时前**
+**19. OpenAI 新的用水和电力数据未反映全貌**
+`The Verge` · AI · **昨天**
 <sub>OpenAI’s new water and power numbers are missing the big picture</sub>
 > OpenAI 正用芝麻籽和看电视的秒数来衡量其环境影响，而不是数据中心对社区实际造成的负担。在本周发布的新技术报告和博客文章中，OpenAI 披露，单次 ChatGPT 查询的能耗中位数为 0.33 瓦时——大约相当于看 15 秒电视 […]
 https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 
-**34. OpenAI 从 Uber 聘请新任 CMO**
-`The Information` · AI · **18小时前**
+**20. OpenAI 从 Uber 聘请新任 CMO**
+`The Information` · AI · **昨天**
 <sub>OpenAI Hires New CMO From Uber</sub>
 https://www.theinformation.com/briefings/openai-hires-new-cmo-uber
 
-**35. 不止DeepSeek 多家头部大模型厂商正与昇腾展开合作**
-`华尔街见闻快讯` · AI · **刚刚**
-https://wallstreetcn.com/livenews/3214396
+**21. 财联社12月14日电，美股股指期货开盘走高，其中纳指期货涨0.4%。**
+`财联社` · 资本市场 · **刚刚**
+https://www.cls.cn/detail/2560795
 
-**36. 2026.50：苹果、应用与 AI**
-`Stratechery` · — · **昨天**
-<sub>2026.50: Apple, Apps, and AI</sub>
-> 2026 年 12 月 7 日当周 Stratechery 最佳内容，包括与苹果的欢乐一周、完美芯片执法可能付出的代价，以及密码学问题与担忧。
-https://stratechery.com/2026/apple-apps-and-ai/
+**22. OpenAI震撼首发！AI开始创造人类读不懂的数学理论了**
+`36氪 热榜` · AI · **19小时前**
+https://www.36kr.com/p/4110135068083969
 
-**37. 如何看待一韩国用户因与 Claude 对话时扬言炸 Anthropic 总部，被 FBI 通知韩国警方出动？**
-`热搜-知乎` · AI · **刚刚**
-https://www.zhihu.com/question/2111778680821358829
+**23. 为什么婚后经济会更紧张**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A9%9A%E5%90%8E%E7%BB%8F%E6%B5%8E%E4%BC%9A%E6%9B%B4%E7%B4%A7%E5%BC%A0&t=31&band_rank=26&Refer=top
 
-**38. Show HN：LeseLang，一种可嵌入语言，让智能体像用 CLI 一样使用 GUI**
-`HN Show HN` · AI · **32分钟前**
-<sub>Show HN: LeseLang, an embeddable language for agents to use GUIs like CLIs</sub>
-https://github.com/Team-silvortex/leselang
+**24. Show HN：通过玩 PGSimCity Night Shift 了解 Postgres 19 的新特性**
+`HN Show HN` · 个人成长 · **4小时前**
+<sub>Show HN: Learning what's new in Postgres 19 by playing PGSimCity Night Shift</sub>
+https://nikolays.github.io/PGSimCity-NightShift/?pg19
 
-**39. Max For AI (@MaxForAI)**
+**25. Mike🚦 (@mikelee205)**
 `SoPilot 推特起爆帖` · — · **3小时前**
-<sub>Max For AI (@MaxForAI)</sub>
-https://sopilot.net/hot-tweets?tweetId=2131860477252935730
+<sub>Mike🚦 (@mikelee205)</sub>
+https://sopilot.net/hot-tweets?tweetId=2132213986422825183
 
-**40. 面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京**
-`InfoQ 中文` · AI/企业落地 · **12小时前**
-https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&amp;utm_medium=article
+**26. 2027 年，Apple 可能推出智能眼镜以及大量 iPhone**
+`TechCrunch` · — · **2小时前**
+<sub>In 2027, Apple could launch smart glasses and so many iPhones</sub>
+> Apple 将以一连串新产品纪念 iPhone 20 周年。
+https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/
+
+**27. 众议员 Quigley 寻求对 Nvidia 进行国家安全评估**
+`Bloomberg Technology` · AI · **8小时前**
+<sub>Rep Quigley Seeks Nvidia National Security Assessment</sub>
+> 伊利诺伊州民主党众议员 Mike Quigley 对 Bloomberg This Weekend 主持人 David Gura 和 Lisa Mateo 表示，在 Nvidia CEO Jensen Huang 国会作证后，他为何呼吁对所谓 Nvidia 芯片被转运至中国一事进行独立调查和情报评估。Quigley 还质疑特朗普政府对半导体出口管制的处理，并讨论…
+https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video
+
+**28. OpenAI 发布 GPT-6.3 As**
+`掘金` · AI · **刚刚**
+<sub>OpenAI 发布 GPT-6.3 As</sub>
+https://juejin.cn/post/7717880494365818943
+
+**29. AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活**
+`36氪 热榜` · AI · **19小时前**
+https://www.36kr.com/p/4110163670681093
+
+**30. 昇腾芯片发货突破百万**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%E6%98%87%E8%85%BE%E8%8A%AF%E7%89%87%E5%8F%91%E8%B4%A7%E7%AA%81%E7%A0%B4%E7%99%BE%E4%B8%87&t=31&band_rank=29&Refer=top
+
+**31. Tarrasmart 的 Agent+**
+`Product Hunt` · AI · **9小时前**
+<sub>Agent+ by Tarrasmart</sub>
+https://www.producthunt.com/products/agent-by-tarrasmart
+
+**32. foke梭哈是种艺术 (@foke919526)**
+`SoPilot 推特起爆帖` · — · **5小时前**
+https://sopilot.net/hot-tweets?tweetId=2132196898123481133
+
+**33. 当下最适合结交新朋友的 App**
+`TechCrunch` · — · **4小时前**
+<sub>The best apps to make new friends right now</sub>
+> 我们整理了一份交友 App 清单，从 BFF 这类好友发现平台到 Timeleft 这类活动导向应用。
+https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/
+
+**34. Oracle、Micron 本周登场**
+`The Information` · — · **1小时前**
+<sub>Oracle, Micron on Deck This Week</sub>
+https://www.theinformation.com/articles/oracle-micron-deck-week
+
+**35. NousResearch / hermes-agent**
+`GitHub Trending` · AI · **刚刚**
+<sub>NousResearch /      hermes-agent</sub>
+> 与你共同成长的智能体
+https://github.com/NousResearch/hermes-agent
+
+**36. 升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验**
+`36氪 热榜` · AI · **22小时前**
+https://www.36kr.com/p/4109996474893827
+
+**37. 我的冬日雪景已上线**
+`热搜-抖音` · — · **刚刚**
+https://www.douyin.com/hot/2801163
+
+**38. @lamanh.exe：261212 - UPRIZE HIỆN DIỆN CONCERT [focus] 非常爱你 - UPRIZE LAVM 谁忘了合上书，让王子出来唱情歌啊……**
+`Threads-AI讨论` · 个人成长 · **23小时前**
+<sub>@lamanh.exe: 261212 - UPRIZE HIỆN DIỆN CONCERT [focus] yêu em rất nhiều - UPRIZE LAVM ai quên đóng sách để hoàng tử bước ra hát tình ...</sub>
+> @lamanh.exe：261212 - UPRIZE HIỆN DIỆN CONCERT [focus] 非常爱你 - UPRIZE LAVM 谁忘了合上书，让王子出来唱情歌啊 😭
+https://www.threads.com/t/Dg3q3n0k7dQ
+
+**39. 奶昔🥤 (@realNyarime)**
+`SoPilot 推特起爆帖` · — · **8小时前**
+<sub>奶昔🥤 (@realNyarime)</sub>
+https://sopilot.net/hot-tweets?tweetId=2132143515216065022
+
+**40. Claude 用户最大的诉求是 AI 安全**
+`TechCrunch` · — · **4小时前**
+<sub>Claude users’ biggest request is AI safety</sub>
+> Anthropic 询问了 490,074 名 Claude 和 Claude Code 用户，了解 AI 如何影响他们的生活，以及他们希望公司做什么。
+https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
