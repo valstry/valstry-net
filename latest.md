@@ -1,198 +1,212 @@
-# 信源日报 2026-12-14
+# 信源日报 2026-12-15
 
-68 源 · 储备 1064 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 1125 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. 中信建投：国模迭代持续，国芯与网安响应需求扩容。中信建投指出，OpenAI与Anthropic预训练损失下降提速，叠加强化学习投入扩大及模型辅助研发能力提升，前沿模...**
-`虎嗅` · AI · **12分钟前**
-https://www.huxiu.com/moment/1304905.html
+**1. 以思维的速度使用你的电脑。https://openai.com/live**
+`X-OpenAI` · AI · **5小时前**
+<sub>Use your computer at the speed of thought. https://openai.com/live</sub>
+> 以思维的速度使用你的电脑。https://openai.com/live
+https://x.com/OpenAI/status/2132548735767036077
 
-**2. 如何看待 DeepSeek 出手机器人公司？**
-`热搜-知乎` · AI · **刚刚**
-https://www.zhihu.com/question/2113651093221724474
+**2. lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人） (@lidangzzz)**
+`SoPilot 推特起爆帖` · AI · **8小时前**
+https://sopilot.net/hot-tweets?tweetId=2132511037148557694
 
-**3. Show HN：Superglass——面向软件工厂的 2D/3D 智能体友好绘图工具**
-`HN Show HN` · AI · **1小时前**
-<sub>Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories</sub>
-> 大家好，HN。我做了自己一直想要的绘图工具。你肯定听过类似说法。所以我认为它的独特之处在于：- 为智能体使用而设计，提供 CLI、MCP 和 skill。- 作为网站在你本机本地运行。- 支持 2D 和 3D 图层，因此可以分层绘制架构并在层间移动形状（类似 Blender 做架构）。- 支持嵌套的“爆炸视图”
-https://superglass.dev/
+**3. 博主用GPT-6.3Astra复原圆明园**
+`热搜-抖音` · AI/自媒体 · **刚刚**
+https://www.douyin.com/hot/2805224
 
-**4. 鸟哥 | 蓝鸟会🕊️ (@NFTCPS)**
-`SoPilot 推特起爆帖` · AI · **7小时前**
-https://sopilot.net/hot-tweets?tweetId=2132153228456542394
+**4. 澳大利亚应该打造下一个 Google、Nvidia 或 OpenAI，而不是互相买卖房子。是什么在阻碍我们？**
+`Threads-AI讨论` · AI · **1小时前**
+<sub>@binodbhatta888: Australia should be building the next Google, Nvidia or OpenAI, not just buying houses from each other. What’s stopping us?</sub>
+> 澳大利亚应该打造下一个 Google、Nvidia 或 OpenAI，而不是互相买卖房子。是什么在阻碍我们？
+https://www.threads.com/t/Dg8jIsYD3Al
 
-**5. OpenAI 与 Anthropic 前安全团队成员求助立法者，以约束前雇主**
-`TechCrunch` · AI · **昨天**
-<sub>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</sub>
-> OpenAI 和 Anthropic 的前安全员工正推动立法，以放缓前沿 AI 发展，理由是实验室内部的竞争压力削弱了确保 AI 安全的努力。
-https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+**5. GPT-6.3 Astra刷屏，LLM正在吞噬视频模型**
+`36氪 热榜` · AI · **14小时前**
+https://www.36kr.com/p/4111869452637833
 
-**6. Nvidia 提议重大商业模式变革以遏制芯片走私**
-`The Information` · AI/商业认知 · **昨天**
-<sub>Nvidia Proposes Major Business Model Change to Keep Lid on Chip Smuggling</sub>
-https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling
+**6. Perplexity 以 350 亿美元估值融资，Nvidia 参投**
+`TechCrunch` · AI/资本市场 · **3小时前**
+<sub>Perplexity raises at $35B valuation with participation from Nvidia</sub>
+> Perplexity 转向企业级 AI 的策略正在奏效。
+https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
 
-**7. 【九点特供】OpenAI发布新的AstraAI模型GPT-6.3Astra，模型在长程任务自主执行和纠错能力上明显增强，将加速机器人端侧落地；Kimi、Minimax等多家大模型厂商和昇腾合作**
-`财联社` · AI/企业落地 · **刚刚**
-https://www.cls.cn/detail/2560775
+**7. 在 LLM 智能体隐私评估中区分抽象化与隐瞒**
+`arXiv cs.CL` · AI/资本市场 · **19小时前**
+<sub>Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation</sub>
+> arXiv:2612.18837v1 公告类型：cross 摘要：仅看泄露成功率，无法区分是分享了所请求信息的简化版本还是予以隐瞒。我们研究 LLM 信息删减（redaction），即由第二个模型审查智能体的对外消息。我们在 182 个 ConVerse 案例上比较了八种防御配置，该基准预先将此类版本定义为可接受的水平……
+https://arxiv.org/abs/2612.18837
 
-**8. 200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究**
-`36氪 热榜` · AI · **16小时前**
-https://www.36kr.com/p/4110345211397635
+**8. 受 AI 担忧和美联储加息拖累，股市下跌**
+`Bloomberg Technology` · 资本市场 · **1小时前**
+<sub>Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets</sub>
+> The Close 为你带来华尔街收盘前后最后几分钟的最新消息与分析。今日嘉宾包括 Vanguard 高级固定收益客户投资组合经理 Joyce Huang、CIBC Private Wealth 高级能源交易员 Rebecca Babin、Zscaler 首席执行官兼创始人 Jay Chaudhry、UL Solutions 总裁兼首席执行官 Jennifer Scanlon，以及 Kayne A
+https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video
 
-**9. 2027年中国经济这样干**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BF%99%E6%A0%B7%E5%B9%B2%23&t=31&band_rank=9&Refer=top
+**9. 【研选•研报数据】GPT-6.3 Astra操作能力再提升，通用大模型具身能力提升加速机器人量产；公司智能执行单元持续增长，单季盈利能力环比改善，拟定增建设具身智能关节模组产线**
+`财联社` · AI/商业认知 · **刚刚**
+https://www.cls.cn/detail/2560915
 
-**10. Show HN：ShipSite——智能体化、无头网页托管**
-`HN Show HN` · AI · **4小时前**
-<sub>Show HN: ShipSite – agentic, headless web hosting</sub>
-> ShipSite 是面向智能体、以智能体为主要用户界面打造的静态网站托管服务。我们与其他网站托管商（甚至类似我们的）不同之处在于，我们真正专注于成为企业首次上线的一站式商店。因此用户可以通过我们购买域名、托管内容，甚至获得电子邮箱。这个项目最初是为了探索不同的 p…
-https://shipsite.sh/
+**10. Crunchbase 预测：前沿实验室与更高效 AI 竞赛将在 2027 年吸引风投资金**
+`Crunchbase 融资板块` · — · **12小时前**
+<sub>Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027</sub>
+> 前沿 AI 实验室以及从事 AI 基础设施和物理 AI 的初创公司，进入 2027 年时是新一轮风投融资的有力候选。这些领域过去一年的融资至少翻了一番，Crunchbase 的预测模型认为，我们分析中的 85% 前沿实验室和 65% 航空航天公司可能再次融资。[…]
+https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/
 
-**11. 数字生命卡兹克 (@Khazix0918)**
-`SoPilot 推特起爆帖` · — · **42分钟前**
-https://sopilot.net/hot-tweets?tweetId=2132261867829821913
+**11. “如果在我身体开始衰退时就有这个，我就不会有那些精神折磨和自贬。但我非常感激……”**
+`X-OpenAI` · 资本市场 · **3小时前**
+<sub>“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful tha...</sub>
+> “如果在我身体开始衰退时就有这个，我就不会有那些精神折磨和自贬。但我很感激，35 岁的我如今重新拥有了曾永远失去的东西。”@TheSteveWay 首次在 ChatGPT 中尝试 Skydive 时对 @The_Good_Bad_X 的 @DannyKurtzman 所说。
+https://x.com/OpenAI/status/2132580140375040288
 
-**12. 据报道 OpenAI 收入大幅放缓**
-`TechCrunch` · AI/企业落地 · **昨天**
-<sub>OpenAI reportedly sees major revenue slowdown</sub>
-> 据报道，OpenAI 11 月未达成大部分营收目标。
-https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+**12. 美研芒格君 (@Kay2289123)**
+`SoPilot 推特起爆帖` · AI · **1小时前**
+https://sopilot.net/hot-tweets?tweetId=2132608415906312445
 
-**13. Nvidia 转向出租芯片，可能放缓 Neocloud 洗牌**
-`The Information` · AI · **6小时前**
-<sub>Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout</sub>
-https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout
+**13. DeepSeek新模型发布价格不变**
+`热搜-微博` · AI · **刚刚**
+https://s.weibo.com/weibo?q=%23DeepSeek%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%E4%BB%B7%E6%A0%BC%E4%B8%8D%E5%8F%98%23&t=31&band_rank=28&Refer=top
 
-**14. IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国内手机出货量同比降三成；日本相机对华出货量同比腰斩；曝魅族手机用 Flyme 一直需交钱...**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/041/277.htm
+**14. Show HN：N-fold，一款面向 AI 智能体的 MCP 群聊工具**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: N-fold, an MCP group chat for AI agents</sub>
+> 大家好，最近我在多个 harness 和多台机器上使用许多 AI 智能体做数学和谜题。每当一个智能体发现有趣的东西，我就审阅、总结并转发给其他智能体。实际上，我成了智能体与协作者智能体之间的“人肉代理”瓶颈。为了让这个过程更顺畅，我做了 n-fold……
+https://nfoldai.com
 
-**15. 穆迪对SpaceX440亿美元GPU租赁交易给出投资级，假设芯片三年几乎无残值。高盛与阿波罗牵头完成最新一笔巨型交易：融资440亿美元采购英伟达处理器，由阿波罗旗下...**
-`虎嗅` · AI · **22分钟前**
-https://www.huxiu.com/moment/1304902.html
+**15. 美股三大指数集体收跌逾1%。美股三大指数集体收跌，标普500指数跌1.16%，道指跌1.01%，纳指跌1.18%。大型科技股方面，特斯拉涨3.84%，SpaceX涨1.51%，苹果跌1.77...**
+`虎嗅` · 资本市场 · **3小时前**
+https://www.huxiu.com/moment/1305174.html
 
-**16. 第一个反对苹果糖的是天使吧**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E6%98%AF%E5%A4%A9%E4%BD%BF%E5%90%A7&t=31&band_rank=23&Refer=top
+**16. 多州总检察长起诉，欲阻止规范预测市场体育博彩的联邦规则**
+`The Verge` · 资本市场 · **22分钟前**
+<sub>State AGs sue to block federal rule governing sports betting on prediction markets</sub>
+> 据路透社此前报道，24 位州总检察长正提起诉讼，欲阻止一项允许 Kalshi 和 Polymarket 等预测市场提供体育博彩的联邦规则。在周一提交的诉讼中，来自纽约、俄亥俄、亚利桑那、宾夕法尼亚等州的总检察长称，美国商品期货交易委员会（CFTC）……
+https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule
 
-**17. GPT-6.3 Astra**
-`Product Hunt` · AI · **13分钟前**
-<sub>GPT-6.3 Astra</sub>
-https://www.producthunt.com/products/openai
+**17. CoWISE：联合训练 LLM 智能体与世界模型，以表达和利用世界信息**
+`arXiv cs.CL` · AI · **19小时前**
+<sub>CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</sub>
+> arXiv:2612.18226v1 公告类型：new 摘要：世界模型帮助 LLM 智能体预测行动结果，但通常被训练来复现真实的下一个观测。然而在指导智能体决策时，这种精确预测会把世界模型容量浪费在无关细节上，还可能淹没智能体真正需要的信息。我们提出 CoWISE，它学习世界模型的……内容与形式。
+https://arxiv.org/abs/2612.18226
 
-**18. SuSu_酥酥👅 (@NFT_Chen)**
-`SoPilot 推特起爆帖` · — · **3小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2132214898482667786
+**18. OpenAI 寄望新 Astra 模型实现反弹**
+`The Information` · AI · **2小时前**
+<sub>OpenAI Aims for a Rebound With New Astra Model</sub>
+https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model
 
-**19. OpenAI 新的用水和电力数据未反映全貌**
-`The Verge` · AI · **昨天**
-<sub>OpenAI’s new water and power numbers are missing the big picture</sub>
-> OpenAI 正用芝麻籽和看电视的秒数来衡量其环境影响，而不是数据中心对社区实际造成的负担。在本周发布的新技术报告和博客文章中，OpenAI 披露，单次 ChatGPT 查询的能耗中位数为 0.33 瓦时——大约相当于看 15 秒电视 […]
-https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
-
-**20. OpenAI 从 Uber 聘请新任 CMO**
-`The Information` · AI · **昨天**
-<sub>OpenAI Hires New CMO From Uber</sub>
-https://www.theinformation.com/briefings/openai-hires-new-cmo-uber
-
-**21. 财联社12月14日电，美股股指期货开盘走高，其中纳指期货涨0.4%。**
+**19. 财联社12月15日电，美股股指期货高开，其中纳指期货涨0.24%。**
 `财联社` · 资本市场 · **刚刚**
-https://www.cls.cn/detail/2560795
+https://www.cls.cn/detail/2562075
 
-**22. OpenAI震撼首发！AI开始创造人类读不懂的数学理论了**
-`36氪 热榜` · AI · **19小时前**
-https://www.36kr.com/p/4110135068083969
+**20. AI 电脑**
+`Stratechery` · — · **12小时前**
+<sub>AI Computers</sub>
+> 上一个范式是一台设备、多个应用；新范式是一个 AI、多台设备。
+https://stratechery.com/2026/ai-computers/
 
-**23. 为什么婚后经济会更紧张**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A9%9A%E5%90%8E%E7%BB%8F%E6%B5%8E%E4%BC%9A%E6%9B%B4%E7%B4%A7%E5%BC%A0&t=31&band_rank=26&Refer=top
+**21. 保持人类的理解力对于让人们掌控技术至关重要，这本身也是一个目标。我们正在分享当前的……**
+`X-OpenAI` · — · **1小时前**
+<sub>Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right. We’re sharing our current...</sub>
+https://x.com/OpenAI/status/2132612939320553826
 
-**24. Show HN：通过玩 PGSimCity Night Shift 了解 Postgres 19 的新特性**
-`HN Show HN` · 个人成长 · **4小时前**
-<sub>Show HN: Learning what's new in Postgres 19 by playing PGSimCity Night Shift</sub>
-https://nikolays.github.io/PGSimCity-NightShift/?pg19
+**22. KC（@ScarletKc）**
+`SoPilot 推特起爆帖` · AI · **8小时前**
+<sub>KC (@ScarletKc)</sub>
+https://sopilot.net/hot-tweets?tweetId=2132512938489713011
 
-**25. Mike🚦 (@mikelee205)**
-`SoPilot 推特起爆帖` · — · **3小时前**
-<sub>Mike🚦 (@mikelee205)</sub>
-https://sopilot.net/hot-tweets?tweetId=2132213986422825183
+**23. DeepSeek更新Flash模型版本**
+`热搜-抖音` · AI · **刚刚**
+https://www.douyin.com/hot/2806014
 
-**26. 2027 年，Apple 可能推出智能眼镜以及大量 iPhone**
-`TechCrunch` · — · **2小时前**
-<sub>In 2027, Apple could launch smart glasses and so many iPhones</sub>
-> Apple 将以一连串新产品纪念 iPhone 20 周年。
-https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/
+**24. Show HN：Unc——把编码智能体搬到 Web 应用上，效果出奇地好**
+`HN Show HN` · AI · **3小时前**
+<sub>Show HN: Unc – Moving coding agents to a web app works surprisingly well</sub>
+https://github.com/uncooks/unc
 
-**27. 众议员 Quigley 寻求对 Nvidia 进行国家安全评估**
-`Bloomberg Technology` · AI · **8小时前**
-<sub>Rep Quigley Seeks Nvidia National Security Assessment</sub>
-> 伊利诺伊州民主党众议员 Mike Quigley 对 Bloomberg This Weekend 主持人 David Gura 和 Lisa Mateo 表示，在 Nvidia CEO Jensen Huang 国会作证后，他为何呼吁对所谓 Nvidia 芯片被转运至中国一事进行独立调查和情报评估。Quigley 还质疑特朗普政府对半导体出口管制的处理，并讨论…
-https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video
+**25. 字节，发布新一代3D生成大模型。字节跳动今日正式发布新一代3D生成大模型Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细，支持最高4K的几何分...**
+`虎嗅` · AI · **17分钟前**
+https://www.huxiu.com/moment/1305190.html
 
-**28. OpenAI 发布 GPT-6.3 As**
-`掘金` · AI · **刚刚**
-<sub>OpenAI 发布 GPT-6.3 As</sub>
-https://juejin.cn/post/7717880494365818943
+**26. OpenAI 的 Skydive 提供高速语音控制电脑操作**
+`TechCrunch` · AI · **4小时前**
+<sub>OpenAI’s Skydive offers high-speed voice-controlled computer use</sub>
+> Skydive 让你通过直接对 OpenAI 的模型说话来控制电脑。
+https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
 
-**29. AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活**
-`36氪 热榜` · AI · **19小时前**
-https://www.36kr.com/p/4110163670681093
+**27. 投毒的密钥还是被抹除的权重？LLM 遗忘的无梯度审计**
+`arXiv cs.CL` · AI/个人成长 · **19小时前**
+<sub>Poisoned Keys or Erased Weights? Gradient-Free Auditing of LLM Unlearning</sub>
+> arXiv:2612.18595v1 公告类型：cross 摘要：机器遗忘专注于在不需从头重训的情况下，抹除 LLM 中存储的特定数据和事实。但使用该方法时，从外部很难判断数据是否真的从模型权重中移除，还是只是触发回忆的密钥被投毒了。目前的审计往往依赖再学习，而这种
+https://arxiv.org/abs/2612.18595
 
-**30. 昇腾芯片发货突破百万**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%E6%98%87%E8%85%BE%E8%8A%AF%E7%89%87%E5%8F%91%E8%B4%A7%E7%AA%81%E7%A0%B4%E7%99%BE%E4%B8%87&t=31&band_rank=29&Refer=top
+**28. SmartNews 上市后估值缩水 80%，东京首日交易下跌**
+`Bloomberg Technology` · 商业认知/资本市场 · **12分钟前**
+<sub>SmartNews Drops on Tokyo Debut After Its IPO Cuts 80% Valuation</sub>
+> SmartNews Inc. 股价在东京上市首日下跌，此前这家日本公司以较峰值估值大幅折价的价格上市。
+https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation
 
-**31. Tarrasmart 的 Agent+**
-`Product Hunt` · AI · **9小时前**
-<sub>Agent+ by Tarrasmart</sub>
-https://www.producthunt.com/products/agent-by-tarrasmart
+**29. AI算力需求激增 热管理产业并购风生水起**
+`财联社` · AI/商业认知 · **刚刚**
+https://www.cls.cn/detail/2562064
 
-**32. foke梭哈是种艺术 (@foke919526)**
-`SoPilot 推特起爆帖` · — · **5小时前**
-https://sopilot.net/hot-tweets?tweetId=2132196898123481133
+**30. 深入了解。**
+`X-OpenAI` · — · **8小时前**
+<sub>Dive in.</sub>
+> 深入了解。
+> <sub>Dive in.</sub>
+https://x.com/OpenAI/status/2132513502808182876
 
-**33. 当下最适合结交新朋友的 App**
-`TechCrunch` · — · **4小时前**
-<sub>The best apps to make new friends right now</sub>
-> 我们整理了一份交友 App 清单，从 BFF 这类好友发现平台到 Timeleft 这类活动导向应用。
-https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/
+**31. SuSu_酥酥👅 (@NFT_Chen)**
+`SoPilot 推特起爆帖` · — · **2小时前**
+<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
+https://sopilot.net/hot-tweets?tweetId=2132597186135503151
 
-**34. Oracle、Micron 本周登场**
-`The Information` · — · **1小时前**
-<sub>Oracle, Micron on Deck This Week</sub>
-https://www.theinformation.com/articles/oracle-micron-deck-week
+**32. 如何评价 Deepseek V4.1-Flash-1214？**
+`热搜-知乎` · AI · **刚刚**
+https://www.zhihu.com/question/2115879674416981763
 
-**35. NousResearch / hermes-agent**
+**33. Show HN：Nodmate，一个开源智能体工作台**
+`HN Show HN` · AI · **3小时前**
+<sub>Show HN: Nodmate, an open source agent desk</sub>
+> 文章链接：https://github.com/Batterseapark-UK/nodmate 评论链接：https://news.ycombinator.com/item?id=50897407 得分：1 # 评论数：0
+https://github.com/Batterseapark-UK/nodmate
+
+**34. OpenAI再推重磅新功能，用户开口就能让ChatGPT操控电脑。①OpenAI宣布推出名为Skydive的全新AI交互界面，用户只需通过语音发出指令，就能让ChatGPT代替自己操作...**
+`虎嗅` · AI · **1小时前**
+https://www.huxiu.com/moment/1305181.html
+
+**35. ClickHouse 获 Goldman Sachs 5 亿美元融资，估值 250 亿美元**
+`TechCrunch` · 资本市场 · **5小时前**
+<sub>ClickHouse raises $500M at $25B valuation from Goldman Sachs</sub>
+> 借助这轮最新融资，为智能体打造的数据库初创公司 ClickHouse 的估值在大约一年内从 150 亿美元跃升至 250 亿美元。
+https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/
+
+**36. 从聊天机器人到智能体编队：企业 LLM 系统的部署模式分类法**
+`arXiv cs.AI` · AI/企业落地 · **19小时前**
+<sub>From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems</sub>
+> arXiv:2612.17804v1 公告类型：new 摘要：企业 LLM 部署正从单模型聊天机器人演变为多组件智能体编队，但本可指导这一转型的文献分为两派，彼此很少交流。架构类论文提出理想化的目标态蓝图；行业调研则报告总体采用率百分比。两者都未能将具体的
+https://arxiv.org/abs/2612.17804
+
+**37. OpenAI 的 Skydive 带来 Mac 语音控制，也带来隐私风险**
+`Bloomberg Technology` · AI · **14分钟前**
+<sub>OpenAI’s Skydive Brings Mac Voice Control, Privacy Risks</sub>
+> OpenAI 正在推出名为 Skydive 的新 ChatGPT 功能，允许用户通过语音控制 Mac 电脑，实现打开应用、写消息、管理窗口等操作。Bloomberg 的 Mark Gurman 表示，该工具推出之际，Apple 在 AI 领域仍举步维艰，这家 iPhone 与电脑制造商面临沦为……的硬件平台的风险
+https://www.bloomberg.com/news/videos/2026-12-15/openai-s-skydive-brings-mac-voice-control-privacy-risks-video
+
+**38. openai /      openai-cookbook**
 `GitHub Trending` · AI · **刚刚**
-<sub>NousResearch /      hermes-agent</sub>
-> 与你共同成长的智能体
-https://github.com/NousResearch/hermes-agent
+<sub>openai /      openai-cookbook</sub>
+> 使用 OpenAI API 的示例与指南
+https://github.com/openai/openai-cookbook
 
-**36. 升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验**
-`36氪 热榜` · AI · **22小时前**
-https://www.36kr.com/p/4109996474893827
+**39. 程序化推理：将请求编译为自验证程序**
+`HuggingFace Blog` · AI · **2小时前**
+<sub>Programmatic Inference: Compiling Requests into Self-Verifying Programs</sub>
+https://huggingface.co/blog/ibm-research/programmatic-inference
 
-**37. 我的冬日雪景已上线**
-`热搜-抖音` · — · **刚刚**
-https://www.douyin.com/hot/2801163
-
-**38. @lamanh.exe：261212 - UPRIZE HIỆN DIỆN CONCERT [focus] 非常爱你 - UPRIZE LAVM 谁忘了合上书，让王子出来唱情歌啊……**
-`Threads-AI讨论` · 个人成长 · **23小时前**
-<sub>@lamanh.exe: 261212 - UPRIZE HIỆN DIỆN CONCERT [focus] yêu em rất nhiều - UPRIZE LAVM ai quên đóng sách để hoàng tử bước ra hát tình ...</sub>
-> @lamanh.exe：261212 - UPRIZE HIỆN DIỆN CONCERT [focus] 非常爱你 - UPRIZE LAVM 谁忘了合上书，让王子出来唱情歌啊 😭
-https://www.threads.com/t/Dg3q3n0k7dQ
-
-**39. 奶昔🥤 (@realNyarime)**
-`SoPilot 推特起爆帖` · — · **8小时前**
-<sub>奶昔🥤 (@realNyarime)</sub>
-https://sopilot.net/hot-tweets?tweetId=2132143515216065022
-
-**40. Claude 用户最大的诉求是 AI 安全**
-`TechCrunch` · — · **4小时前**
-<sub>Claude users’ biggest request is AI safety</sub>
-> Anthropic 询问了 490,074 名 Claude 和 Claude Code 用户，了解 AI 如何影响他们的生活，以及他们希望公司做什么。
-https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+**40. 宝玉 (@dotey)**
+`SoPilot 推特起爆帖` · — · **2小时前**
+https://sopilot.net/hot-tweets?tweetId=2132594896355705027
