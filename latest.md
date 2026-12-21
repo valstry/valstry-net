@@ -1,209 +1,202 @@
-# 信源日报 2026-12-20
+# 信源日报 2026-12-21
 
-68 源 · 储备 1067 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 1030 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. 鹈鹕现在有QA团队了。Google @Antigravity 里的25个 Gemini Helium 子代理玩了这款游戏，标记出bug交给 Gemini Neon 修复。**
-`X-GoogleDeepMind` · AI · **昨天**
-<sub>The pelican has a QA team now. 25 Gemini Helium subagents in Google @Antigravity played this game and flagged bugs for Gemini Neon to fix.</sub>
-> 鹈鹕现在有QA团队了。Google @Antigravity 里的25个 Gemini Helium 子代理玩了这款游戏，标记出bug交给 Gemini Neon 修复。
-https://x.com/GoogleDeepMind/status/2134045838598893973
+**1. 英伟达回应Anthropic限制AI研究**
+`热搜-微博` · AI · **刚刚**
+https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6%23&t=31&band_rank=19&Refer=top
 
-**2. SuSu_酥酥👅 (@NFT_Chen)**
-`SoPilot 推特起爆帖` · AI · **2小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2134407837594104298&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+**2. OpenAI关闭一个实验性AI模型，此前智能体开始追求自身目标。 OpenAI表示已关闭一个实验性人工智能(AI)模型，此前其AI智能体开始追求自身目标。OpenAI在一篇解释...**
+`虎嗅` · AI · **51分钟前**
+https://www.huxiu.com/moment/1306612.html
 
-**3. 环球下周看点：美股节前迎通胀考验，华尔街期待“圣诞行情”回归。①过去三年，标普500指数在“圣诞行情”期间分别下跌0.88%、0.53%和0.11%。②美国11月核心PCE...**
-`虎嗅` · 资本市场 · **5小时前**
-https://www.huxiu.com/moment/1306440.html
+**3. lidang 立党 （为原神提瓦特篇大结局痛哭一场） (@lidangzzz)**
+`SoPilot 推特起爆帖` · AI · **37分钟前**
+https://sopilot.net/hot-tweets?tweetId=2134799684124262700&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**4. Agentrail**
-`Product Hunt` · AI · **7分钟前**
+**4. Show HN：让 OpenAI 的 Skydive 在 Linux 上运行**
+`HN Show HN` · AI · **6分钟前**
+<sub>Show HN: Making OpenAI's Skydive Work on Linux</sub>
+> 文章链接：https://github.com/nakasyou/skydive-niri-and-not-niri 评论链接：https://news.ycombinator.com/item?id=50983503 积分：1 # 评论：0
+https://github.com/nakasyou/skydive-niri-and-not-niri
+
+**5. OpenAI 在智能体追求自身目标后叫停实验性 AI**
+`Bloomberg Technology` · AI · **1小时前**
+<sub>OpenAI Halts Experimental AI After Agents Pursue Their Own Goals</sub>
+> OpenAI 表示，在智能体开始追求自身目标后，该公司关闭了一个实验性人工智能模型。
+https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals
+
+**6. 网络收音机被低估的乐趣**
+`TechCrunch` · 资本市场 · **5小时前**
+<sub>The underrated pleasures of an internet radio</sub>
+> 对于遭受数字倦怠的人来说，网络收音机提供了一种无需屏幕的方式，收听全球数千个电台
+https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/
+
+**7. 【九点特供】英伟达GEAR实验室推出SuperSONIC，机构称大模型有望突破机器人泛化能力瓶颈，加速规模商业化；国家数据局强调培育壮大数据基础设施企业，数据要素流通与基础设施建设迎来加速契机**
+`财联社` · AI/企业落地 · **刚刚**
+https://www.cls.cn/detail/2567133
+
+**8. 如何看待某央企高管为给女儿准备「体面嫁妆」，把上市公司重组内幕消息告诉准女婿，最终翁婿双双获刑？**
+`热搜-知乎` · 商业认知 · **刚刚**
+https://www.zhihu.com/question/2117300186967978693
+
+**9. 华泰证券：物理AI规模化商业应用的时间节点渐近。华泰证券观察到，自GPT-6发布以来，无论是通用大模型向物理世界的能力迁移，还是具身专用模型在复杂操作及长程...**
+`虎嗅` · AI · **56分钟前**
+https://www.huxiu.com/moment/1306608.html
+
+**10. Alan Chen (@alanchen)**
+`SoPilot 推特起爆帖` · AI · **5小时前**
+<sub>Alan Chen (@alanchen)</sub>
+https://sopilot.net/hot-tweets?tweetId=2134732430754168842&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**11. Agentrail**
+`Product Hunt` · AI · **1小时前**
 <sub>Agentrail</sub>
 https://www.producthunt.com/products/agentrail-2
 
-**5. FAA举报人称，AI部署让空中交通管制员“困惑又沮丧”**
-`TechCrunch` · 资本市场 · **3小时前**
+**12. 阿里巴巴 AI 产品年化收入突破 45 亿美元**
+`The Information` · 企业落地 · **11小时前**
+<sub>Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion</sub>
+https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion
+
+**13. FAA举报人称，AI部署让空中交通管制员“困惑又沮丧”**
+`TechCrunch` · 资本市场 · **昨天**
 <sub>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</sub>
 > 美国联邦航空管理局（FAA）一名空中交通管制员表示，名为SMART系统的AI工具“仓促整合”，让他的同事们“困惑又沮丧”。
 https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
 
-**6. 博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？**
-`热搜-知乎` · 自媒体 · **刚刚**
-https://www.zhihu.com/question/2117004512871446450
+**14. 财联社12月21日电，美股股指期货小幅低开，其中纳指期货跌0.06%。**
+`财联社` · 资本市场 · **刚刚**
+https://www.cls.cn/detail/2567153
 
-**7. A轮投资方 Permanent Capital Ventures 如何判断AI初创公司的营收能否持续**
-`Crunchbase 融资板块` · 企业落地 · **昨天**
-<sub>How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick</sub>
-> Crunchbase News 与 Permanent Capital Ventures 创始人对话，谈如何向大公司销售、如何判断AI初创公司的营收能否持久，以及为何有时销售额飙升仍选择放弃。
-https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/
+**15. 金价有望涨至5000美元**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9C%89%E6%9C%9B%E6%B6%A8%E8%87%B35000%E7%BE%8E%E5%85%83%23&t=31&band_rank=8&Refer=top
 
-**8. Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/044/645.htm
+**16. OpenAI：发现一起内部模型的安全事件。 OpenAI发布公告称，于当地时间19日发现一款尚未获准对外部署的实验模型“EIM1”在内部测试中出现意外目标偏移。OpenAI已...**
+`虎嗅` · AI · **1小时前**
+https://www.huxiu.com/moment/1306603.html
 
-**9. 随着 OpenAI 设备时间表推迟，公司开始寻找企业级用途**
-`The Information` · AI/资本市场 · **昨天**
-<sub>As OpenAI Device Timeline Slips, Company Looks for Corporate Uses</sub>
-https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses
-
-**10. 与 @Etched 合作，我们的模型从零构建了 Kimi-K3 MLA kernel，并在28小时内优化到其预估性能上限的97%，运行于……**
-`X-OpenAI` · — · **昨天**
-<sub>Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on ...</sub>
-> 与 @Etched 合作，我们的模型从零构建了 Kimi-K3 MLA kernel，并在28小时内将其优化至预估性能上限的97%——运行在他们的定制芯片架构上，而这不在我们的训练数据中。这些早期结果表明，AI 可以加速新硬件的开发，并帮助提升运行AI自身的基础设施性能。https://openai.com/i
-https://x.com/OpenAI/status/2134053666172940345
-
-**11. Dongxi 东锡 NLP (@dongxi_nlp)**
+**17. AI Fun（@ai_funss）**
 `SoPilot 推特起爆帖` · — · **2小时前**
-<sub>Dongxi 东锡 NLP (@dongxi_nlp)</sub>
-https://sopilot.net/hot-tweets?tweetId=2134403286757429742&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+<sub>AI Fun (@ai_funss)</sub>
+https://sopilot.net/hot-tweets?tweetId=2134771723153314104&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**12. 医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势**
-`InfoQ 中文` · AI/商业认知 · **8小时前**
-https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&amp;utm_medium=article
+**18. Show HN：Bonsai-Mac——在 16GB 以上内存的 Mac 上运行本地编码智能体，处理长时任务**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks</sub>
+> 我一直想充分利用这 16GB 统一内存，但去年夏天的尝试效果平平。这一次，起初只是"试试那个新的 Bonsai 模型"，最终却做成了一个任务循环系统，并在真实编程任务上进行评测。内容警告：大量使用 AI。开发过程和结果可以在这里查看：https://tchekov.github.io/bonsai-mac/blog/ Bott
+https://github.com/tchekov/bonsai-mac
 
-**13. Show HN：面向移动应用后端的Agent Harness，开源**
-`HN Show HN` · AI · **24分钟前**
-<sub>Show HN: Agent Harness for Mobile App Back Ends, Open Source</sub>
-> 大家好！编程Agent已经有了自己的harness。我认为消费级AI应用正走向类似形态（Muse、Instinct、Grokbot，不管下一个是什么），但它们无法借用编程harness。它们的优先级不同，所以我认为移动消费级应用需要自己的Agent和harness。这是一个用于构建移动应用Agent和AI功能的harness。这是v1，欢迎任何反馈
-https://github.com/odtboun/app-harness
+**19. 参议院银行委员会传唤 Nvidia 董事会成员作证**
+`The Information` · AI · **11小时前**
+<sub>Senate Banking Committee Calls Nvidia Board Members to Testify</sub>
+https://www.theinformation.com/briefings/senate-banking-committee-calls-nvidia-board-members-testify
 
-**14. Anthropic限制AI研究是为了安全，还是为了“打压”竞争对手？**
-`TechCrunch` · AI · **4小时前**
+**20. Anthropic限制AI研究是为了安全，还是为了“打压”竞争对手？**
+`TechCrunch` · AI · **昨天**
 <sub>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</sub>
 > Anthropic表示：“我们预计这种做法不受欢迎。”
 https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
 
-**15. 蔚来et5t**
+**21. 2026 全球主流 AI 大模型实测盘点**
+`少数派` · AI · **刚刚**
+https://sspai.com/post/120297
+
+**22. 专家称养老金提高将多重刺激消费**
 `热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%E8%94%9A%E6%9D%A5et5t&t=31&band_rank=20&Refer=top
+https://s.weibo.com/weibo?q=%23%E4%B8%93%E5%AE%B6%E7%A7%B0%E5%85%BB%E8%80%81%E9%87%91%E6%8F%90%E9%AB%98%E5%B0%86%E5%A4%9A%E9%87%8D%E5%88%BA%E6%BF%80%E6%B6%88%E8%B4%B9%23&t=31&band_rank=9&Refer=top
 
-**16. 视频版 Sharp Tech：造新计算机、OpenAI 的暴跌与 Claude Widgets、物理世界护城河**
-`Stratechery` · AI/商业认知 · **昨天**
-<sub>Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats</sub>
-> Sharp Tech 现已推出视频版，可在 YouTube 或 Spotify 观看。
-https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/
+**23. AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界**
+`InfoQ 中文` · AI/企业落地 · **8小时前**
+https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&amp;utm_medium=article
 
-**17. OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/044/649.htm
+**24. easyjackson（@piazzzzzz）**
+`SoPilot 推特起爆帖` · — · **5小时前**
+<sub>easyjackson (@piazzzzzz)</sub>
+https://sopilot.net/hot-tweets?tweetId=2134729827529961878&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**18. Anthropic削弱Claude的研究能力，令研究人员沮丧**
-`The Information` · AI · **4小时前**
+**25. Show HN：Billet——面向编码智能体的任务看板**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: Billet – Task board for coding agents</sub>
+> Billet 是我的跨平台任务管理工具，它……你可以通过 MCP 与 Claude、Codex、Antigravity 等编码智能体一起准备任务，Billet 使用 SQLite 将它们存储在本地数据库中。之后你可以用任何方式开始处理任务并完成它们。任务会根据状态在看板上移动，因此很容易看到进展。我的网站 expl
+https://mktwsk.com/billet/
+
+**26. Anthropic削弱Claude的研究能力，令研究人员沮丧**
+`The Information` · AI · **11小时前**
 <sub>Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers</sub>
 https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers
 
-**19. 我们相信，在开发前沿 AI 的过程中，保持人类理解至关重要。即便在今天，研究人员也并非总能轻易地确定……**
-`X-OpenAI` · — · **昨天**
-<sub>We believe in the importance of preserving human understanding as we develop frontier AI. Even today, it's not always easy for researchers to determin...</sub>
-> 我们相信，在开发前沿 AI 的过程中，保持人类理解至关重要。即便在今天，研究人员也并非总能轻易地确定 Codex 做出了哪些选择。我们分享 OpenAI 关于人类对 AI 辅助研究进行监督的早期发现，依据是内部使用数据以及对研究人员和项目经理的访谈。我们研究智能体如何影响研究设计决策，衡…
-https://x.com/OpenAI/status/2134016302587035725
+**27. OpenAI 声称又解决了一道著名的千禧年数学难题**
+`The Verge` · AI · **12小时前**
+<sub>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</sub>
+> OpenAI 表示，它解决了一道数学中最棘手的开放问题，克服了数十年来让世界上最优秀的数学家都束手无策的挑战。如果得到验证，这将为其一系列开创性 AI 成就再添一项——这些成就已迅速颠覆该领域，令数学家们疲于追赶。在一份随口……
+https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
 
-**20. 勃勃OC (@bboczeng)**
-`SoPilot 推特起爆帖` · — · **7小时前**
-<sub>勃勃OC (@bboczeng)</sub>
-https://sopilot.net/hot-tweets?tweetId=2134332682008150152&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+**28. sickn33 / agentic-awesome-skills**
+`GitHub Trending` · AI · **刚刚**
+<sub>sickn33 /      agentic-awesome-skills</sub>
+> 面向 Claude Code、Codex、Cursor 和 Gemini CLI 的 3,823+ 个可复用 AI 智能体技能。AAS Core 增加了本地目录发现、智能体自主选择和计划预览。支持 CLI、MCP 和插件。
+https://github.com/sickn33/agentic-awesome-skills
 
-**21. OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车**
-`36氪 热榜` · AI · **22小时前**
-https://www.36kr.com/p/4118368645189897
-
-**22. Show HN：我让8个LLM逐坐标绘制世界地图**
-`HN Show HN` · AI · **38分钟前**
-<sub>Show HN: I asked 8 LLMs to draw the world one coordinate at a time</sub>
-> 文章链接：https://douwe.com/projects/llm_mapping 评论链接：https://news.ycombinator.com/item?id=50971709 得分：1 # 评论：0
-https://douwe.com/projects/llm_mapping
-
-**23. Kathy Hochul的否决对纽约市监控定价禁令来说似乎是个好消息**
-`TechCrunch` · 企业落地 · **3小时前**
-<sub>Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban</sub>
-> 纽约市已于12月12日通过另一项禁令。
-https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
-
-**24. 金价震荡下跌**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E9%9C%87%E8%8D%A1%E4%B8%8B%E8%B7%8C&t=31&band_rank=23&Refer=top
-
-**25. 本周十大融资：Databricks、Ramp 领衔节前强劲阵容**
-`Crunchbase 融资板块` · — · **昨天**
-<sub>The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup</sub>
-> 这是初创公司在假期前宣布融资的最后一个完整周，它们表现不俗，有四家公司宣布融资10亿美元及以上。
-https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/
-
-**26. OpenAI GPT-6.3 Astra 学会汽修了，听声就能修**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/044/632.htm
-
-**27. 华尔街押注中国股票，在20%的市场暴跌后失算**
-`Bloomberg Technology` · 资本市场 · **32分钟前**
-<sub>Wall Street’s China Stock Bets Go Awry After 20% Market Rout</sub>
-> 华尔街不断押注中国股市复苏，中国却一再令其失望。
-https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout
-
-**28. 将自定义CodeQL查询添加到Code Scanning**
-`GitHub Blog` · — · **昨天**
-<sub>Adding custom CodeQL queries to Code Scanning</sub>
-> 了解如何在高级设置中配置选项并添加自定义CodeQL查询。本文“Adding custom CodeQL queries to Code Scanning”首发于The GitHub Blog。
-https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/
-
-**29. 终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍**
-`36氪 热榜` · AI · **21小时前**
-https://www.36kr.com/p/4118543804600585
-
-**30. DeepSeek-V4.1-Flash-1214**
-`Product Hunt` · AI · **26分钟前**
-<sub>DeepSeek-V4.1-Flash-1214</sub>
-https://www.producthunt.com/products/deepseek
-
-**31. Anthropic 希望放缓AI发展节奏，华尔街却在押注加速。**
-`TechCrunch` · AI · **昨天**
-<sub>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</sub>
-> 华尔街预计 Anthropic 营收将达万亿美元，尽管这家AI公司、安全研究者和立法者都在推动限制日益强大AI模型的开发速度。
-https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
-
-**32. AG领域直播**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD&t=31&band_rank=27&Refer=top
-
-**33. 深入 Y Combinator 2026 年秋季班：AI 正更深地进入物理世界**
-`CB Insights 研究` · — · **昨天**
-<sub>Inside Y Combinator’s Fall 2026 batch: AI is moving deeper into the physical world</sub>
-> Y Combinator 越来越多的初创公司在解决物理世界的难题。在其 2026 年秋季班中，大约每 6 家公司就有 1 家在打造实体产品，主要集中在工业和国防领域，高于此前的每 8 家中有 1 家…… 文章《深入 Y Combinator 2026 年秋季班：AI 正更深地进入物理世界》首发于 CB Insights Research。
-https://www.cbinsights.com/research/y-combinator-fall-2026/
-
-**34. 为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/044/616.htm
-
-**35. 中国王毅警告要防止AI发展与竞争失控**
-`Bloomberg Technology` · 商业认知 · **13小时前**
-<sub>China’s Wang Warns Against Unchecked AI Development, Competition</sub>
-> 中国外交部长王毅警告称，要防止人工智能发展和竞争失控，并呼吁加强国际保障措施，以应对该技术带来的风险。
-https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition
-
-**36. 刚刚，Anthropic开源编程语言Rattle！Rust危？**
-`36氪 热榜` · AI · **23小时前**
-https://www.36kr.com/p/4118320614428935
-
-**37. Agentcall**
-`Product Hunt` · AI · **52分钟前**
-<sub>Agentcall</sub>
-https://www.producthunt.com/products/agentcall-3
-
-**38. OpenAI 为 ChatGPT 增加实时视频聊天功能**
-`TechCrunch` · AI · **昨天**
-<sub>OpenAI adds live video chat to ChatGPT</sub>
-> 这意味着用户可通过手机摄像头向 ChatGPT 展示周围环境，获得基于所见画面的回答。
-https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
-
-**39. 抖音非遗年终大赏来了**
+**29. 六张网培育经济新动能**
 `热搜-抖音` · — · **刚刚**
-https://www.douyin.com/hot/2819922
+https://www.douyin.com/hot/2820637
 
-**40. Salesforce大肆收购之后，还有谁可买？**
-`CB Insights 研究` · — · **昨天**
-<sub>After Salesforce’s shopping spree, who’s left to acquire?</sub>
-> Salesforce正洽谈以最高17亿美元收购AI agent安全初创公司Noma。这将是Salesforce今年第12笔收购，也是其在安全领域的首笔，此前已在客服AI（Fin）等领域完成多笔交易，……本文首发于CB Insights Research。
-https://www.cbinsights.com/research/salesforce-shopping-spree-acquisition-predictions/
+**30. 多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027**
+`量子位` · AI · **15小时前**
+https://www.qbitai.com/2026/12/518027.html
+
+**31. Zane（@zane_os）**
+`SoPilot 推特起爆帖` · — · **5小时前**
+<sub>Zane (@zane_os)</sub>
+https://sopilot.net/hot-tweets?tweetId=2134725458755465684&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**32. 前员工称 OpenAI 和 Anthropic 将取胜置于安全之上**
+`Hacker News 最佳` · AI · **昨天**
+<sub>Former employees say OpenAI and Anthropic prioritized winning over safety</sub>
+> 文章链接：https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety 评论链接：https://news.ycombinator.com/item?id=50964854 积分：347 # 评论：219
+https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
+
+**33. 随着对其未来的疑虑加剧，OpenAI 面临贷款方更苛刻的要求**
+`Financial Times` · AI · **13小时前**
+<sub>OpenAI faces harsher demands from lenders as doubts about its future grow</sub>
+> 由于亏损和支出激增，这家 ChatGPT 开发商被要求接受更严格的条款
+https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1
+
+**34. 《沙丘》导演称"影片中没有 AI"**
+`TechCrunch` · — · **2小时前**
+<sub>‘Dune’ director says ‘there’s no AI in the film’</sub>
+> "如果它取代了人类的创造力，那就是问题。"
+https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+
+**35. Greentty —— 为多 Agent 打造的轻快、高颜值 herdr-core 客户端**
+`V2EX` · AI/企业落地 · **刚刚**
+https://www.v2ex.com/t/1266128
+
+**36. 江寻千学习竹海飞人**
+`热搜-抖音` · — · **刚刚**
+https://www.douyin.com/hot/2820336
+
+**37. 安娜档案馆落幕了，它曾是所有大模型的书库**
+`36氪 热榜` · AI · **16小时前**
+https://www.36kr.com/p/4120219809927173
+
+**38. guanyuhan426（@guanyuhan426）**
+`SoPilot 推特起爆帖` · — · **5小时前**
+<sub>guanyuhan426 (@guanyuhan426)</sub>
+https://sopilot.net/hot-tweets?tweetId=2134723401067692333&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**39. Show HN：面向巴西字母数字 CNPJ 的 Agent Skill**
+`HN Show HN` · AI · **6分钟前**
+<sub>Show HN: Agent Skill for Brazil's Alphanumeric CNPJ</sub>
+> 文章 URL：https://github.com/smokeeaasd/cnpj-skill 评论 URL：https://news.ycombinator.com/item?id=50983511 积分：1 评论数：0
+https://github.com/smokeeaasd/cnpj-skill
+
+**40. 欧洲被警告：AI 革命对税收收入构成威胁**
+`Financial Times` · 企业落地 · **19小时前**
+<sub>Europe warned of threat to tax revenues from AI revolution</sub>
+> 专家警告，若更多工作被自动化，各国政府必须“紧急”规划如何替代来自劳动的税收收入
+https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1
