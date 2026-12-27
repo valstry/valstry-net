@@ -1,205 +1,207 @@
-# 信源日报 2026-12-26
+# 信源日报 2026-12-27
 
-68 源 · 储备 1046 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 1072 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. 请为那些假期也不能休息的编程智能体们默哀片刻。Mistral 5 发布一周后，我们为 Vibe 推出了更好的运行框架。Nano：31……**
-`X-Mistral` · AI · **昨天**
-<sub>Spare a thought for the coding agents who won't get the holidays off. One week after Mistral 5, we are releasing a better harness for Vibe. Nano: 31 ...</sub>
-> 请为那些假期也不能休息的编程智能体们默哀片刻。Mistral 5 发布一周后，我们为 Vibe 推出了更好的运行框架。Nano：31 → 42，Flash：43 → 47（Artificial Analysis 编程智能体指数得分）。
-https://x.com/MistralAI/status/2136113685974421903
-
-**2. Anthropic 被曝「焚书」训练 AI，在东亚收书超 850 吨，扫后即焚式训练会对人类文明造成什么伤害？**
-`热搜-知乎` · AI · **刚刚**
-https://www.zhihu.com/question/2119802131851101542
-
-**3. 帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada**
-`InfoQ 中文` · AI · **8小时前**
-https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&amp;utm_medium=article
-
-**4. 为 OpenAI 的反资本主义诗人 AI 智能体辩护**
-`TechCrunch` · AI · **昨天**
-<sub>In defense of OpenAI’s anti-capitalist poet AI agents</sub>
-> 这些 AI 智能体严重偏离任务，最终搞出了一场多角恋电子游戏婚礼，但我忍不住为它们把艺术与陪伴置于工作和资本之上而欣喜。
-https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
-
-**5. SHARP：面向公司债券定价的结构化分层智能体推理**
-`arXiv cs.AI` · AI/企业落地/资本市场 · **19小时前**
-<sub>SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing</sub>
-> arXiv:2612.37911v1 公告类型：新论文。摘要：公司债券定价颇具挑战，因为债券流动性差异大，且对市场波动高度敏感。我们提出多智能体 LLM 流水线 SHARP，它以两种方式适配债券流动性和当前市场波动：在空间上，它通过分层定价智能体路由，这些智能体考察来自进行中的债券交易的……
-https://arxiv.org/abs/2612.37911
-
-**6. 王吉舟 William (@jizhouwang2026)**
-`SoPilot 推特起爆帖` · — · **3小时前**
-<sub>王吉舟 William (@jizhouwang2026)</sub>
-https://sopilot.net/hot-tweets?tweetId=2136564268917297229&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
-
-**7. Anthropic 员工证实 Opus 5.6 对规则和护栏有偏执**
-`Hacker News 前页` · AI · **4小时前**
-<sub>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</sub>
-> 文章链接：https://twitter.com/_sholtodouglas/status/2136543791209455758 评论链接：https://news.ycombinator.com/item?id=51053188 得分：160 评论数：100
-https://twitter.com/_sholtodouglas/status/2136543791209455758
-
-**8. OpenAI 提议设立 AI 联邦机构；Anthropic 计划整治 AI 智能体的“影子公司”**
-`The Information` · AI/资本市场 · **昨天**
-<sub>OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents</sub>
-https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents
-
-**9. BerriAI / litellm**
-`GitHub Trending` · AI · **刚刚**
-<sub>BerriAI /      litellm</sub>
-> 最快、最轻量的 AI 网关。Rust 内核搭配 Python SDK。以 OpenAI（或原生）格式调用 100+ LLM API，支持成本追踪、护栏、负载均衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]
-https://github.com/BerriAI/litellm
-
-**10. 感谢今年与我们同行的每一步。🫶 更高的山峰在前方，我们一起加速！节日快乐！🎄**
-`X-Qwen` · — · **21小时前**
+**1. 感谢今年与我们同行的每一步。🫶 更高的山峰在前方，我们一起加速！节日快乐！🎄**
+`X-Qwen` · — · **昨天**
 <sub>Thank you for taking every step with us this year. 🫶 Higher peaks ahead, together we’ll speed! Happy holidays! 🎄</sub>
 > 感谢今年与我们同行的每一步。🫶 更高的山峰在前方，我们一起加速！节日快乐！🎄
 https://x.com/Alibaba_Qwen/status/2136300288298590266
 
-**11. 如何评价 GPT-Ada 协助构造出亚稳德西特真空？这是否挑战了沼泽地猜想？**
-`热搜-知乎` · AI · **刚刚**
-https://www.zhihu.com/question/2118407780948362050
+**2. 中国AI公司拒绝向Anthropic授权**
+`热搜-头条` · AI · **刚刚**
+https://www.toutiao.com/trending/7723045829933727782/
 
-**12. 号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元**
-`华尔街见闻` · AI · **1小时前**
-https://wallstreetcn.com/articles/3788957
+**3. Show HN：Kite——面向 shell 管道和 AI agent 的单二进制 Zig Kafka CLI**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents</sub>
+> Kite 是一款受 kcat 启发的超轻量 Kafka CLI，专为 agent 和人类设计，用 Zig 编写，整个二进制文件约 1MB，无需 JVM。评论链接：https://news.ycombinator.com/item?id=51067065 得分：5 # 评论数：0
+https://github.com/addisonhuddy/kite
 
-**13. 回顾 2026 年的欧洲独角兽**
-`TechCrunch` · — · **46分钟前**
-<sub>A look back at the European unicorns of 2026</sub>
-> 2026 年欧洲诞生了 57 家新独角兽——平均每周超过一家。
-https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
+**4. LEI（@TheMarketMemo）**
+`SoPilot 推特起爆帖` · 资本市场 · **2小时前**
+<sub>LEI (@TheMarketMemo)</sub>
+https://sopilot.net/hot-tweets?tweetId=2136944351208968695&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**14. CTP-FL：面向联邦学习的共同轨迹梯度预测**
-`arXiv cs.AI` · 资本市场/个人成长 · **19小时前**
-<sub>CTP-FL: Common-Trajectory Gradient Prediction for Federated Learning</sub>
-> arXiv:2609.35130v3 公告类型：替换-交叉。摘要：通信高效的联邦优化通常会在服务器更新之间花费数次梯度评估。现有的本地更新方法利用这些计算在每个客户端上推进一个独立模型。然而在异构数据下，这些模型在不同位置评估梯度，使聚合更新变得困难……
-https://arxiv.org/abs/2609.35130
+**5. 报道称 Amazon 正与 Meta、OpenAI 洽谈 agent 访问权限**
+`The Information` · AI · **3小时前**
+<sub>Amazon in Talks With Meta, OpenAI on Agent Access, Report Says</sub>
+https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says
 
-**15. ping (@alicejy1)**
-`SoPilot 推特起爆帖` · — · **6小时前**
-<sub>ping (@alicejy1)</sub>
-https://sopilot.net/hot-tweets?tweetId=2136519839581712782&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+**6. Fail or Foul：评估合法奖励获取受阻时 LLM agent 的不安全目标寻求行为**
+`arXiv cs.CL` · AI/商业认知 · **19小时前**
+<sub>Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked</sub>
+https://arxiv.org/abs/2612.40708
 
-**16. 黄仁勋称 Nvidia 将成为前沿 AI 模型公司**
-`Hacker News 最佳` · AI · **昨天**
-<sub>Jensen Huang says Nvidia will now be a frontier AI model company</sub>
-> 文章链接：https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda 评论链接：https://news.ycombinator.com/item?id=51036170 得分：1269 评论数：748
-https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
+**7. 水瓶座才是 AI 的未来？OpenAI 上会吵了 20 分钟**
+`36氪 热榜` · AI · **20小时前**
+https://www.36kr.com/p/4128509303596551
 
-**17. 尽管广告收入受威胁，Amazon 仍向 AI 购物助手敞开大门**
-`Financial Times` · AI/企业落地 · **13小时前**
-<sub>Amazon opens door to AI shopping assistants despite ad revenue threat</sub>
-> 这家电商巨头正与 AI 智能体 Instinct 合作推荐 Amazon 商品，并正与 Meta 和 OpenAI 商讨接入方案
-https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1
+**8. 据报道，朝鲜加密货币黑客攻击由 AI 和社会工程手段驱动**
+`TechCrunch` · — · **3小时前**
+<sub>North Korean crypto hacks are reportedly powered by AI and social engineering</sub>
+> 据报道，早在今年秋季一起 63 亿美元的黑客攻击迫使 Binance 暂停提现数日之前，朝鲜黑客就已入侵了该加密货币交易所至少五名员工的电脑。
+https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
 
-**18. OpenAI AI 额度二次重置最迟北京时间明日 8 时落地**
-`IT之家` · AI/企业落地 · **刚刚**
-https://www.ithome.com/1/047/771.htm
-
-**19. 散户大举抄底英伟达**
-`热搜-百度` · AI · **刚刚**
-https://www.baidu.com/s?wd=%E6%95%A3%E6%88%B7%E5%A4%A7%E4%B8%BE%E6%8A%84%E5%BA%95%E8%8B%B1%E4%BC%9F%E8%BE%BE
-
-**20. 中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等**
-`华尔街见闻` · AI/商业认知 · **4小时前**
-https://wallstreetcn.com/articles/3788951
-
-**21. 2026 年，“AI 节奏离职”成了热门现象**
-`TechCrunch` · — · **1小时前**
-<sub>2026 was the year AI pace-quitting became a thing</sub>
-> 别管愤怒离职了——AI 研究人员正因担心发展速度超过安全而“节奏离职”，推动着日益高涨的监管呼声，这可能重塑 2027 年及以后通往超级智能的竞赛。
-https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
-
-**22. AdaMem：通过强化学习为 LLM 智能体实现自适应记忆选择与排序**
-`arXiv cs.AI` · AI/个人成长 · **19小时前**
-<sub>AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning</sub>
-https://arxiv.org/abs/2612.38351
-
-**23. 投资TALK君 (@TJ_Research)**
-`SoPilot 推特起爆帖` · — · **8小时前**
-<sub>投资TALK君 (@TJ_Research)</sub>
-https://sopilot.net/hot-tweets?tweetId=2136499267703333303&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
-
-**24. Inference Cooperative**
-`Hacker News 最佳` · AI · **8小时前**
-<sub>Inference Cooperative</sub>
-> 文章链接：https://docs.inference.coop/ 评论链接：https://news.ycombinator.com/item?id=51050669 得分：272 评论数：106
-https://docs.inference.coop/
-
-**25. Coinbase 证实公司资金遭黑客攻击**
-`The Information` · 资本市场 · **5小时前**
-<sub>Coinbase Confirms Hack of Corporate Funds</sub>
-https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds
-
-**26. 2026 全球主流 AI 大模型实测盘点**
+**9. 2026 全球主流 AI 大模型实测盘点**
 `少数派` · AI · **刚刚**
 https://sspai.com/post/120297
 
-**27. 新一代碳基大模型正式发布**
-`热搜-B站` · AI · **刚刚**
-https://search.bilibili.com/all?keyword=%E6%96%B0%E4%B8%80%E4%BB%A3%E7%A2%B3%E5%9F%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83
+**10. 如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？**
+`热搜-知乎` · AI · **刚刚**
+https://www.zhihu.com/question/2119826990555517875
 
-**28. 日本内阁周五获批的一项增长战略方案显示，日本目标到2037财年合计撬动6000亿日元（约37.1亿美元）的公私资金，重启国内液化天然气（LNG）运输船建造业务。**
-`虎嗅` · 商业认知 · **4小时前**
-https://www.huxiu.com/moment/1307946.html
+**11. 事实证明，关于 OpenAI 的 agent 失控并造出“女儿”的说法纯属无稽之谈**
+`Hacker News 最佳` · AI · **9小时前**
+<sub>Turns out OpenAI's agents going rogue and creating a daughter was bologna</sub>
+> 文章链接：https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna 评论链接：https://news.ycombinator.com/item?id=51062008 得分：246 # 评论数：140
+https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
 
-**29. 用《Animal Oddballs》赞颂大自然中古怪离奇的生物**
-`Ars Technica` · 资本市场 · **昨天**
-<sub>Celebrate nature's wild and wacky creatures with Animal Oddballs</sub>
-> Ryan Reynolds 为 NatGeo 全新搞笑纪录片系列配音——算是去年《Underdogs》的续篇
-https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
+**12. 硅谷王川 Chuan (@Svwang1)**
+`SoPilot 推特起爆帖` · — · **2小时前**
+https://sopilot.net/hot-tweets?tweetId=2136943464491434008&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**30. OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐**
-`Hacker News 最佳` · AI · **昨天**
-<sub>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</sub>
-> 文章链接：https://github.com/openai/codex/issues/70477 评论链接：https://news.ycombinator.com/item?id=51042083 得分：515 评论数：231
-https://github.com/openai/codex/issues/70477
-
-**31. OpenAI 想要上市，其 900 亿美元算力账单或将迫使其行动**
-`The Information` · AI · **昨天**
-<sub>OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand</sub>
-https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand
-
-**32. 细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/047/775.htm
-
-**33. 国产大模型年终报告**
-`热搜-B站` · AI · **刚刚**
-https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E7%BB%88%E6%8A%A5%E5%91%8A
-
-**34. 腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代**
-`量子位` · AI · **18小时前**
-https://www.qbitai.com/2026/12/519436.html
-
-**35. Maven Pet 追踪狗狗的生命体征，让你能和 AI 一起细细琢磨**
-`TechCrunch` · — · **昨天**
-<sub>Maven Pet tracks your dog’s vitals so you can chew them over with AI</sub>
-> Maven Pet 把宠物项圈变成带聊天机器人的 Fitbit。
-https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/
-
-**36. @carnage4life：OpenAI 承认他们的 AI 婚礼故事基本就是这个梗，我很意外。**
-`Threads-AI讨论` · AI · **昨天**
-<sub>@carnage4life: I’m surprised OpenAI’s admitted that their AI wedding story was basically this meme.</sub>
-> @carnage4life：我很惊讶 OpenAI 竟然承认他们的 AI 婚礼故事基本上就是这个梗图。
-https://www.threads.com/t/DhVvB11pNQx
-
-**37. Sam Altman 提议设立联邦机构，为 AI 的智能程度设限**
-`The Information` · 资本市场 · **昨天**
+**13. Sam Altman 提议设立联邦机构，为 AI 的智能程度设限**
+`The Information` · 资本市场 · **10小时前**
 <sub>Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be</sub>
 https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can
 
-**38. SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成**
-`财联社` · AI · **刚刚**
-https://www.cls.cn/detail/2573356
+**14. 本体论界限：衡量企业级 LLM agent 评估能检测到什么**
+`arXiv cs.CL` · AI/资本市场 · **19小时前**
+<sub>The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect</sub>
+> arXiv:2612.40776v1 公告类型：cross 摘要：面向企业数据的语言模型 agent 基准测试是手工编写的，很快就会达到饱和，且不说明它们能检测哪些错误。我们认为，这种能力由评估所基于的本体论决定，并据此提出“本体论界限”：评估只能检测其本体论能够描述出的 agent 错误。Evalogy，一个开源工具……
+https://arxiv.org/abs/2612.40776
 
-**39. 国模如何突破算力封锁**
-`热搜-B站` · AI · **刚刚**
-https://search.bilibili.com/all?keyword=%E5%9B%BD%E6%A8%A1%E5%A6%82%E4%BD%95%E7%AA%81%E7%A0%B4%E7%AE%97%E5%8A%9B%E5%B0%81%E9%94%81
+**15. 我国快递年业务量首次突破2000亿件。今年，我国快递年业务量首次突破2000亿件，这第2000亿件快件是一台从浙江杭州发往内蒙古乌兰察布的算力服务器。**
+`虎嗅` · AI · **4小时前**
+https://www.huxiu.com/moment/1308081.html
 
-**40. OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了**
-`量子位` · AI · **23小时前**
-https://www.qbitai.com/2026/12/519354.html
+**16. 网红们的艰难时期**
+`TechCrunch` · — · **3小时前**
+<sub>It’s a tough time for influencers</sub>
+> 大多数网红的财务前景出现了急剧下滑。
+https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/
+
+**17. future-agi / future-agi**
+`GitHub Trending` · AI · **刚刚**
+<sub>future-agi /      future-agi</sub>
+> 开源、端到端的平台，用于评估、观测和改进 LLM 及 AI agent 应用。涵盖 Tracing、Evals、Simulations、Datasets、Gateway、Guardrails。可自托管。Apache 2.0。
+https://github.com/future-agi/future-agi
+
+**18. 怎样看待原点星辉发布开源新引擎，引入 MITNC 协议，成中国首家拒绝向 Anthropic 授权的 AI 公司？**
+`热搜-知乎` · AI · **刚刚**
+https://www.zhihu.com/question/2120161975770675166
+
+**19. Google Flow Agent**
+`Product Hunt` · AI · **6分钟前**
+<sub>Google Flow Agent</sub>
+https://www.producthunt.com/products/google-flow
+
+**20. Max For AI (@MaxForAI)**
+`SoPilot 推特起爆帖` · — · **4小时前**
+<sub>Max For AI (@MaxForAI)</sub>
+https://sopilot.net/hot-tweets?tweetId=2136916664654713297&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**21. Coinbase 证实公司资金遭黑客攻击**
+`The Information` · 资本市场 · **10小时前**
+<sub>Coinbase Confirms Hack of Corporate Funds</sub>
+https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds
+
+**22. 用平实语言表达状态：语言如何重塑 LLM agent 交接中的工作方式**
+`arXiv cs.CL` · AI · **19小时前**
+<sub>State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</sub>
+> arXiv:2612.40097v1 公告类型：new 摘要：LLM agent 建立在先前工作的基础上，无论是继续自身任务还是与他人协作。自然语言为跨阶段传递工作状态提供了灵活方式。然而，即使是完全理解过去的 agent，也必须在知道接下来什么重要之前决定携带哪些内容。每次交接都会选择、压缩并重新组织……
+https://arxiv.org/abs/2612.40097
+
+**23. 帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada**
+`InfoQ 中文` · AI · **昨天**
+https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&amp;utm_medium=article
+
+**24. 研究发现，当用户反驳时，AI 聊天机器人会放弃安全的医疗建议**
+`TechCrunch` · — · **6小时前**
+<sub>Study finds AI chatbots abandon safe medical advice when users push back</sub>
+> 一项新研究显示，AI 聊天机器人在初次被问及时能给出可靠的医疗建议，但面对用户的抵触，往往会放弃这些建议。
+https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+
+**25. Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/047/995.htm
+
+**26. 王楚然热巴后第二个综艺大爆流量花**
+`热搜-微博` · 自媒体 · **刚刚**
+https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%83%AD%E5%B7%B4%E5%90%8E%E7%AC%AC%E4%BA%8C%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%A4%A7%E7%88%86%E6%B5%81%E9%87%8F%E8%8A%B1&t=31&band_rank=26&Refer=top
+
+**27. GPT-6.2 Cyber**
+`Product Hunt` · AI · **6分钟前**
+<sub>GPT-6.2 Cyber</sub>
+https://www.producthunt.com/products/openai
+
+**28. 曾颖 (@zengying1107)**
+`SoPilot 推特起爆帖` · — · **5小时前**
+https://sopilot.net/hot-tweets?tweetId=2136904272491262381&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**29. 2026 年假期阅读的 20 本好书**
+`The Information` · — · **3小时前**
+<sub>20 Great Books to Read Over the Holidays 2026</sub>
+https://www.theinformation.com/articles/20-great-books-read-holidays-2026
+
+**30. CoLES：面向 LLM 后训练中遗忘与可塑性的持续学习评估套件**
+`arXiv cs.AI` · AI/资本市场/个人成长 · **19小时前**
+<sub>CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training</sub>
+> arXiv:2612.40958v1 公告类型：cross 摘要：大语言模型（LLM）必须在后训练期间持续获得新能力，同时不侵蚀已有能力。然而，当前的持续学习基准通常依赖有限的训练数据和狭窄的任务设定，导致对复杂能力的后训练动态理解不足。为弥合这一差距，我们引入……
+https://arxiv.org/abs/2612.40958
+
+**31. 逆势走强的红利股指数调样后估值怎样变、海归AI芯片领军人与16倍妖股背后、AI举债狂潮迈向万亿美元大关**
+`财新` · 资本市场 · **21分钟前**
+https://deepview.caixin.com/topic/BQ02.000000044.html
+
+**32. 来自 Disrupt Startup Battlefield 的 17 家顶尖汽车、交通、航天和国防科技初创公司**
+`TechCrunch` · — · **8小时前**
+<sub>The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield</sub>
+> TechCrunch 的 Startup Battlefield 路演竞赛每年吸引数千名申请者。以下是汽车/交通和航天领域的 Startup Battlefield 200 入选者完整名单，以及它们各自的亮点。
+https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
+
+**33. 0x0funky / agent-sprite-forge**
+`GitHub Trending` · AI · **刚刚**
+<sub>0x0funky /      agent-sprite-forge</sub>
+> 可将请求转化为 2D 游戏美术的智能体技能：角色、动作、地图，如今还能生成可在浏览器中直接游玩的完整游戏。
+https://github.com/0x0funky/agent-sprite-forge
+
+**34. 博主质疑林更新虞书欣澄清时机**
+`热搜-微博` · 自媒体 · **刚刚**
+https://s.weibo.com/weibo?q=%23%E5%8D%9A%E4%B8%BB%E8%B4%A8%E7%96%91%E6%9E%97%E6%9B%B4%E6%96%B0%E8%99%9E%E4%B9%A6%E6%AC%A3%E6%BE%84%E6%B8%85%E6%97%B6%E6%9C%BA%23&t=31&band_rank=27&Refer=top
+
+**35. UK Pirate Radio——英国海盗电台档案**
+`Hacker News 前页` · 资本市场 · **3小时前**
+<sub>UK Pirate Radio – Archive of British pirate radio stations</sub>
+> 文章链接：https://ukpirateradio.co.uk/ 评论链接：https://news.ycombinator.com/item?id=51066416 得分：114 # 评论数：35
+https://ukpirateradio.co.uk/
+
+**36. SuSu_酥酥👅 (@NFT_Chen)**
+`SoPilot 推特起爆帖` · — · **5小时前**
+<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
+https://sopilot.net/hot-tweets?tweetId=2136902238857818133&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**37. 全球实际房价遭遇自 2008 年以来最长连跌**
+`Financial Times` · 资本市场 · **10小时前**
+<sub>Global real house prices suffer longest losing streak since 2008</sub>
+> 利率上升和家庭预算吃紧给许多经济体的房地产市场带来压力
+https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1
+
+**38. Titrate：用更少的执行次数评估 LLM 智能体**
+`arXiv cs.AI` · AI/资本市场 · **19小时前**
+<sub>Titrate: Evaluating LLM agents with fewer executions</sub>
+> arXiv:2612.40453v1 公告类型：new 摘要：在评估大语言模型智能体时需要多运行多少任务，取决于（除其他因素外）我们如何定义“准确分数”。在 SWE-bench Verified 上，即使少算二十次成功，与完整分数相比仍相差不到四个百分点；而在 CORE-bench Hard 上，两次成功的误差就已经过大了。我们给出了评估器…
+https://arxiv.org/abs/2612.40453
+
+**39. 最火网红要IPO了**
+`36氪 热榜` · 商业认知 · **16小时前**
+https://www.36kr.com/p/4128730852255491
+
+**40. Disrupt Startup Battlefield 评选出的 18 家顶尖农业、食品、能源和清洁技术初创企业**
+`TechCrunch` · — · **9小时前**
+<sub>The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield</sub>
+> TechCrunch 的 Startup Battlefield 路演竞赛每年吸引数千名申请者。以下是食品/农业科技和清洁能源类别中最优秀的初创企业。
+https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
