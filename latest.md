@@ -1,202 +1,199 @@
-# 信源日报 2026-12-28
+# 信源日报 2026-12-29
 
-68 源 · 储备 1004 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 1020 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. 华泰证券：港股配置上建议均衡，红利仍是底仓。华泰证券研报称，港股配置上建议均衡，红利仍是底仓，继续建议调整结构，降低估值已处近五年高位、外资重仓且相对...**
-`虎嗅` · 资本市场 · **22分钟前**
-https://www.huxiu.com/moment/1308269.html
+**1. 美股三大指数集体收跌 英伟达微涨**
+`热搜-头条` · AI/资本市场 · **刚刚**
+https://www.toutiao.com/trending/7724494257393765929/
 
-**2. lidang 立党 （劝人卖房/学EECS/投资SP500/纳100/OpenAI/ANT第一人） (@lidangzzz)**
+**2. OpenAI、Anthropic遭前员工指控：为赶发新模型降低安全标准。当地时间12月28日，7名前任及现任AI研究人员在美国多州检察长提交的法庭文件中指控，OpenAI和Anthro...**
+`虎嗅` · AI · **7分钟前**
+https://www.huxiu.com/moment/1308546.html
+
+**3. 从最大IPO到最大融资轮，初创公司在2026年创下多项新纪录**
+`Crunchbase 融资板块` · 商业认知/资本市场 · **12小时前**
+<sub>From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026</sub>
+> 从最大规模IPO到最大融资轮，投资者、创始人和初创公司刷新了此前的高点。多个初创公司的估值首次可与少数上市公司相媲美。我们盘点了今年被打破的12项初创公司纪录。
+https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/
+
+**4. KC（@ScarletKc）**
 `SoPilot 推特起爆帖` · AI · **1小时前**
-https://sopilot.net/hot-tweets?tweetId=2137325205420970399&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+<sub>KC (@ScarletKc)</sub>
+https://sopilot.net/hot-tweets?tweetId=2137686769655218256&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**3. Show HN：我给了两个 AI 智能体一台电脑、一笔预算，一周不给任何任务**
-`HN Show HN` · AI · **4小时前**
-<sub>Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week</sub>
-> 大家好，我是 Dennis，一名软件工程师兼播客主播。我播客的一位嘉宾认为 AI 不可能有自己的欲望，所以我想看看如果没给智能体指定任务，它会做什么。每个智能体（Claude Fable 5.2）都运行在一个 Docker 容器中。它每天有 10 美元的 API 额度，并自行决定何时睡觉、何时醒来。它可以搜索网页、读取自己此前会话的日志，以及……
-https://github.com/denniscorsi/free-time
+**5. 当 OpenAI 发布你的路线图：给2027年 AI 创始人的5条经验**
+`TechCrunch` · AI · **3小时前**
+<sub>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</sub>
+> 随着 OpenAI 和 Anthropic 拓展新市场，一位风投和两位科技高管分享了5条经验，供希望保持竞争力并在2027年取得成功的 AI 初创公司创始人参考。
+https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
 
-**4. 博主评《紫色大丽花》**
-`热搜-头条` · 自媒体 · **刚刚**
-https://www.toutiao.com/trending/7723806171950318130/
+**6. 面向智能体商务的世界模型**
+`Product Hunt` · AI · **7分钟前**
+<sub>World Model for Agentic Commerce</sub>
+https://www.producthunt.com/products/gordon-world-model
 
-**5. 报道称 Amazon 正与 Meta、OpenAI 洽谈 agent 访问权限**
-`The Information` · AI · **3小时前**
+**7. 用搜索坚持2027年决心的6种方法**
+`Google AI 博客` · — · **8小时前**
+<sub>6 ways to stick to your 2027 resolutions with Search</sub>
+> 了解 AI Mode、Search Live、Personal Intelligence 和 Google Flights 如何助你在2027年实现新年决心。
+https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
+
+**8. 报道称 Amazon 正与 Meta、OpenAI 洽谈 agent 访问权限**
+`The Information` · AI · **25分钟前**
 <sub>Amazon in Talks With Meta, OpenAI on Agent Access, Report Says</sub>
 https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says
 
-**6. Trump 警告共和党人：芯片出口法案将令攻击台湾“不可避免”**
-`TechCrunch` · — · **2小时前**
-<sub>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</sub>
-> 据报道，一封代表总统 Donald Trump 发出的消息警告国会共和党人，新的芯片出口管制“最终可能真的会引发第三次世界大战”。
-https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+**9. 投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值**
+`IT之家` · AI/资本市场 · **刚刚**
+https://www.ithome.com/1/048/825.htm
 
-**7. 2026 全球主流 AI 大模型实测盘点**
+**10. DeepSeek研究员：明年AI将强到无法想象**
+`热搜-头条` · AI · **刚刚**
+https://www.toutiao.com/trending/7724325123490057770/
+
+**11. Anthropic据报绕过算力中间商，直签52亿美元十年租约，Fluidstack转向自建数据中心。**
+`虎嗅` · AI · **1小时前**
+https://www.huxiu.com/moment/1308531.html
+
+**12. Alan Chen (@alanchen)**
+`SoPilot 推特起爆帖` · AI · **6小时前**
+<sub>Alan Chen (@alanchen)</sub>
+https://sopilot.net/hot-tweets?tweetId=2137614306300834302&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**13. Disrupt Startup Battlefield 的16家顶级电商、零售、营销、广告、娱乐和媒体初创公司**
+`TechCrunch` · 资本市场 · **8小时前**
+<sub>The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield</sub>
+> 每年，TechCrunch 的 Startup Battlefield 路演大赛都会吸引数千名申请者。以下是电商、零售、广告和娱乐领域 Startup Battlefield 200 入选者的完整名单，以及它们特别之处的说明。
+https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/
+
+**14. Show HN：英雄联盟（Patch 16.19）——完整5v5对局训练智能体 [视频]**
+`HN Show HN` · AI · **2小时前**
+<sub>Show HN: League of Legends (Patch 16.19) – Full 5v5 Games Trained Agent [video]</sub>
+> 基于这一自创方法：https://miscellaneousstuff.github.io/2026/11/13/superhuman-l... 。该项目旨在以适度的算力实现超人类的英雄联盟 AI（与 Elon 等人赛跑 :P）。评论链接：https://news.ycombinator.com/item?id=51095107 得分：3 # 评论：1
+https://www.youtube.com/watch?v=FRCkJYe_NcQ
+
+**15. 重新架构 GitHub 的 DNS：构建更简单、更具韧性的技术栈**
+`GitHub Blog` · — · **8小时前**
+<sub>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</sub>
+> 当 GitHub 发生内部 DNS 查询失败时，找出根本原因并不总是那么简单。问题可能出在解析器、权威 DNS 服务器或记录同步系统中……文章《重新架构 GitHub 的 DNS：构建更简单、更具韧性的技术栈》最先发布于 The GitHub Blog。
+https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/
+
+**16. Michael Saylor 的 Strategy 暂停购买比特币**
+`The Information` · 商业认知/资本市场 · **25分钟前**
+<sub>Michael Saylor’s Strategy Pauses Bitcoin Buying</sub>
+https://www.theinformation.com/briefings/michael-saylors-strategy-pauses-bitcoin-buying
+
+**17. 2026 全球主流 AI 大模型实测盘点**
 `少数派` · AI · **刚刚**
 https://sspai.com/post/120297
 
-**8. 藏文具的镜头、闪绿光的眼镜：当大模型进考场，AI作弊要怎么防？**
-`36氪 热榜` · AI · **19小时前**
-https://www.36kr.com/p/4130001807860489
+**18. 吴恩达称做出 90 分 AI 样品仅需一天，盈利关键卡在最后 9%，落地难点在哪？**
+`热搜-知乎` · 企业落地/商业认知 · **刚刚**
+https://www.zhihu.com/question/2120441669954835286
 
-**9. TSLA99T（@Tsla99T）**
-`SoPilot 推特起爆帖` · AI · **8小时前**
-<sub>TSLA99T (@Tsla99T)</sub>
-https://sopilot.net/hot-tweets?tweetId=2137219341229986047&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+**19. 美股三大指数集体收跌。道指跌0.11%，纳指跌0.38%，标普500指数跌0.16%。**
+`虎嗅` · 资本市场 · **3小时前**
+https://www.huxiu.com/moment/1308530.html
 
-**10. Show HN：Hello.txt——一份面向人类、智能体与未来的纯文本文件**
-`HN Show HN` · AI · **1小时前**
-<sub>Show HN: Hello.txt a plain text file for people, agents, and the Future</sub>
-> 文章链接：https://hellotxt.org/ 评论链接：https://news.ycombinator.com/item?id=51079472 点数：2 # 评论数：1
-https://hellotxt.org/
+**20. 宝玉 (@dotey)**
+`SoPilot 推特起爆帖` · — · **1小时前**
+https://sopilot.net/hot-tweets?tweetId=2137684072419696924&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**11. 网传英伟达 2027 年 2 月开售 RTX6090 配 32GB 显存，你会为大显存升级显卡吗？**
-`热搜-知乎` · AI · **刚刚**
-https://www.zhihu.com/question/2119562842533795017
-
-**12. 华尔街价值股跑赢成长股，差距为数十年来最大**
-`Financial Times` · 商业认知/资本市场 · **19小时前**
-<sub>Wall Street’s value stocks beat growth by widest margin in decades</sub>
-> 随着 AI 行情回落，被视为抗跌的股票大幅上涨
-https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1
-
-**13. 厌倦了刷负面新闻？试试这些应用**
+**21. AI 在2027年送给员工的礼物，可能是更多需要修补的安全漏洞**
 `TechCrunch` · — · **2小时前**
-<sub>Tired of doomscrolling? Try these apps instead</sub>
-> 打破“末日刷屏”循环很难，但有许多应用能帮你把更多时间花在引人入胜且有产出的内容上。
-https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/
+<sub>AI’s gift to workers in 2027 could be more security holes to patch</sub>
+> AI 尚未带来就业末日，但它正在挤压初级程序员，同时创造施工类工作，并可能增加防范网络威胁的人员需求。
+https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
 
-**14. 【点金互动易】AI安全+机器人，拥有公共安全大模型及智能体平台，布局AI安全、数据安全、取证溯源等领域，这家公司千台二代保安机器人下线，打造商业安防机器人大脑**
+**22. OWASP LLM v2.0 与 NIST AI 600-1 供应商采购工具包及 CLI**
+`Hacker News 前页` · AI · **4小时前**
+<sub>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</sub>
+> 文章链接：https://github.com/Aligned-Institute/owasp-llm-procurement-checklist 评论链接：https://news.ycombinator.com/item?id=51093486 得分：20 # 评论：1
+https://github.com/Aligned-Institute/owasp-llm-procurement-checklist
+
+**23. Strategy（MSTR）暂停购买 BTC，回购2.43亿美元优先股**
+`Bloomberg Technology` · 商业认知/资本市场 · **9小时前**
+<sub>Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares</sub>
+> Michael Saylor 的 Strategy Inc. 在连续八周买入后暂停购买比特币，并额外回购2.43亿美元优先股，其作为最大企业比特币持有者的未实现亏损已扩大至约230亿美元。
+https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares
+
+**24. 【点金互动易】AI安全+金融科技，布局垂直场景密码技术与资金全链路智能监控，将大模型能力引入财政数字化产品，这家公司服务财政部及三十余个省市级财政体系**
 `财联社` · AI · **刚刚**
-https://www.cls.cn/detail/2573758
+https://www.cls.cn/detail/2574936
 
-**15. 谷歌开始为Gemini新模型部署安全防护措施。谷歌母公司Alphabet旗下人工智能研究机构Google DeepMind宣布，已开始为最新的Gemini模型Carbon和Neon部署安全防护措...**
-`虎嗅` · AI · **11分钟前**
-https://www.huxiu.com/moment/1308272.html
+**25. DeepSeek大神：明年AI将强到无法想象**
+`热搜-百度` · AI · **刚刚**
+https://www.baidu.com/s?wd=DeepSeek%E5%A4%A7%E7%A5%9E%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%BC%BA%E5%88%B0%E6%97%A0%E6%B3%95%E6%83%B3%E8%B1%A1
 
-**16. Max For AI (@MaxForAI)**
-`SoPilot 推特起爆帖` · — · **3小时前**
-<sub>Max For AI (@MaxForAI)</sub>
-https://sopilot.net/hot-tweets?tweetId=2137296185434239158&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+**26. OpenAI总裁Greg Brockman称自己编程快20年了，但从来没真正做过iOS应用。OpenAI总裁Greg Brockman称自己编程快20年了，但从来没真正做过iOS应用。今天刚用手机做...**
+`虎嗅` · AI · **4小时前**
+https://www.huxiu.com/moment/1308529.html
 
-**17. Show HN：AgentRules 和 MCP Guard——捕捉隐藏 Unicode 和未锁定版本的 npx**
-`HN Show HN` · AI · **2小时前**
-<sub>Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx</sub>
-> 文章链接：https://github.com/yannabadie/agentrules-mcp-guard 评论链接：https://news.ycombinator.com/item?id=51078585 点数：4 # 评论数：2
-https://github.com/yannabadie/agentrules-mcp-guard
+**27. Orange AI（@oran_ge）**
+`SoPilot 推特起爆帖` · — · **2小时前**
+<sub>Orange AI (@oran_ge)</sub>
+https://sopilot.net/hot-tweets?tweetId=2137674904611008851&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**18. Anthropic被批借AI掠夺全球知识**
-`热搜-B站` · AI · **刚刚**
-https://search.bilibili.com/all?keyword=Anthropic%E8%A2%AB%E6%89%B9%E5%80%9FAI%E6%8E%A0%E5%A4%BA%E5%85%A8%E7%90%83%E7%9F%A5%E8%AF%86
-
-**19. Sam Altman 提议设立联邦机构，为 AI 的智能程度设限**
-`The Information` · 资本市场 · **3小时前**
-<sub>Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be</sub>
-https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can
-
-**20. Elizabeth Holmes 有了新的法律团队**
+**28. 猜词游戏能管住 AI 吗？**
 `TechCrunch` · — · **3小时前**
-<sub>Elizabeth Holmes has a new legal team</sub>
-> Elizabeth Holmes 长期合作的律所表示，将退出作为这位 Theranos 创始人的法律顾问。
-https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/
+<sub>Can a word-guessing game keep AI under control?</sub>
+> Perplexity 提供了一种精确衡量前沿 AI 模型能力的方法——但事情并不像听起来那么简单。
+https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
 
-**21. 再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/048/260.htm
+**29. Claude 跨项目消息传递**
+`Product Hunt` · AI · **16分钟前**
+<sub>Claude Cross-Project Messaging</sub>
+https://www.producthunt.com/products/claude
 
-**22. AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险**
-`InfoQ 中文` · AI/企业落地 · **14小时前**
-https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article
+**30. 新加坡就非法转移搭载 Nvidia 芯片的服务器起诉 Megaspeed**
+`The Information` · AI · **25分钟前**
+<sub>Singapore Charges Megaspeed for Illegal Transfer of Servers with Nvidia Chips</sub>
+https://www.theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips
 
-**23. 天策 (@Leobai825)**
-`SoPilot 推特起爆帖` · — · **3小时前**
-https://sopilot.net/hot-tweets?tweetId=2137294160197771451&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+**31. 港股IPO创五年新高 “A+H ”与硬科技双轮驱动**
+`财联社` · 商业认知/资本市场 · **刚刚**
+https://www.cls.cn/detail/2575023
 
-**24. Show HN：在 AI 智能体会话之间传递决策（Claude Code 和 Copilot）**
-`HN Show HN` · AI · **4小时前**
-<sub>Show HN: Pass decisions between AI agent sessions (Claude Code and Copilot)</sub>
-> 文章链接：https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp 评论链接：https://news.ycombinator.com/item?id=51077499 点数：1 # 评论数：0
-https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp
-
-**25. 特朗普拒签芯片管制法案**
+**32. 山姆499元羊毛大衣被抢断货**
 `热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%23&t=31&band_rank=1&Refer=top
+https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86499%E5%85%83%E7%BE%8A%E6%AF%9B%E5%A4%A7%E8%A1%A3%E8%A2%AB%E6%8A%A2%E6%96%AD%E8%B4%A7%23&t=31&band_rank=1&Refer=top
 
-**26. Coinbase 证实公司资金遭黑客攻击**
-`The Information` · 资本市场 · **3小时前**
+**33. 黄仁勋向慈善机构捐赠93.3万股英伟达股票。当地时间12月28日，美国证券交易委员会（SEC）文件显示，英伟达首席执行官黄仁勋于12月22日通过信托无偿捐赠93.3万股...**
+`虎嗅` · AI · **6分钟前**
+https://www.huxiu.com/moment/1308547.html
+
+**34. 勃勃OC (@bboczeng)**
+`SoPilot 推特起爆帖` · — · **3小时前**
+<sub>勃勃OC (@bboczeng)</sub>
+https://sopilot.net/hot-tweets?tweetId=2137662927624876437&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**35. Megaspeed 现在新加坡面临刑事指控**
+`TechCrunch` · — · **3小时前**
+<sub>Megaspeed now faces criminal charges in Singapore</sub>
+> 新加坡已就涉嫌非法转移约1.62亿美元搭载英伟达芯片的服务器一事，对与英伟达丑闻相关的公司 Megaspeed 提起指控。该案与美国出口调查无关，该公司将于2月下旬再次出庭。
+https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
+
+**36. Show HN：CAPTCHA 搭建竞赛网站**
+`HN Show HN` · 商业认知 · **48分钟前**
+<sub>Show HN: CAPTCHA building competition website</sub>
+> 大家好！几个月前，我迷上了一个想法：找到一种人类能在几秒内凭直觉理解、但 AI 和传统编程却难以应对的东西。于是我建立了一个叫 SetOfEyes 的网站，让开发者们竞相制作这类 CAPTCHA，另一些开发者则竞相将其自动化。最初我自己做了五个，还写了一个机器人……
+https://setofeyes.io/
+
+**37. Coinbase 证实公司资金遭黑客攻击**
+`The Information` · 资本市场 · **25分钟前**
 <sub>Coinbase Confirms Hack of Corporate Funds</sub>
 https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds
 
-**27. Google 表示正加入防护措施，防止 Gemini 削弱密码学**
-`TechCrunch` · — · **4小时前**
-<sub>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</sub>
-> 科技公司以安全之名限制 AI 模型能力，可能是个艰难的决定。
-https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+**38. IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/048/822.htm
 
-**28. 0x0funky / agent-sprite-forge**
-`GitHub Trending` · AI · **刚刚**
-<sub>0x0funky /      agent-sprite-forge</sub>
-> 可将请求转化为 2D 游戏美术的智能体技能：角色、动作、地图，如今还能生成可在浏览器中直接游玩的完整游戏。
-https://github.com/0x0funky/agent-sprite-forge
+**39. 美顺与长生抖音直播**
+`热搜-抖音` · — · **刚刚**
+https://www.douyin.com/hot/2840909
 
-**29. 年末分红回购增持齐发力，A股上市公司真金白银回馈投资者。 临近年末，A股上市公司分红方案进入集中实施窗口期。Wind数据显示，以股权登记日为统计口径，12月1日...**
-`虎嗅` · 商业认知 · **1小时前**
-https://www.huxiu.com/moment/1308258.html
-
-**30. SuSu_酥酥👅 (@NFT_Chen)**
-`SoPilot 推特起爆帖` · — · **3小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2137286194576941231&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
-
-**31. 事实证明，关于 OpenAI 的 agent 失控并造出“女儿”的说法纯属无稽之谈**
-`Hacker News 最佳` · AI · **昨天**
-<sub>Turns out OpenAI's agents going rogue and creating a daughter was bologna</sub>
-> 文章链接：https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna 评论链接：https://news.ycombinator.com/item?id=51062008 点数：272 # 评论数：147
-https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
-
-**32. 明星代言时间最长的品牌**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E4%BB%A3%E8%A8%80%E6%97%B6%E9%97%B4%E6%9C%80%E9%95%BF%E7%9A%84%E5%93%81%E7%89%8C%23&t=31&band_rank=16&Refer=top
-
-**33. 政策支持与收益率压力缓解将推动日本股市 2027 年再度上涨**
-`Bloomberg Technology` · 资本市场 · **47分钟前**
-<sub>Policy Support, Easing Yields to Lift Japan Stocks Again in 2027</sub>
-> 预计日本股市将在 2027 年延续涨势，政府政策支持和债券收益率上行压力缓解将助力涨势扩展到少数 AI 相关股票之外。
-https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027
-
-**34. Vodafone 称网络攻击影响了“部分客户的有限信息”**
-`TechCrunch` · — · **7小时前**
-<sub>Vodafone says cyberattack affected ‘limited information about some customers’</sub>
-> 移动运营商 Vodafone 宣布，12 月 22 日的一次网络攻击泄露了“部分客户的有限信息”。
-https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/
-
-**35. Panniantong / Agent-Reach**
-`GitHub Trending` · AI · **刚刚**
-<sub>Panniantong /      Agent-Reach</sub>
-> 给你的 AI 智能体一双看见整个互联网的眼睛。阅读并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu——一个 CLI，零 API 费用。
-https://github.com/Panniantong/Agent-Reach
-
-**36. 全球航空业迎整合大考，告别规模扩张转向效率竞争。航线停摆、股权易主、资产整合，一场席卷全球航空业的重塑正在上演。多数受访者认为，全球航空业正从高杠杆、...**
-`虎嗅` · 个人成长 · **1小时前**
-https://www.huxiu.com/moment/1308255.html
-
-**37. 大漂亮| C Labs (@giantcutie666)**
-`SoPilot 推特起爆帖` · — · **7小时前**
-<sub>大漂亮| C Labs (@giantcutie666)</sub>
-https://sopilot.net/hot-tweets?tweetId=2137232831462113325&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
-
-**38. Learning Loop Lab**
-`Product Hunt` · 个人成长 · **8分钟前**
-<sub>Learning Loop Lab</sub>
-https://www.producthunt.com/products/learning-loop-lab
-
-**39. 字节挖来的谷歌三王牌全走了**
-`热搜-微博` · — · **刚刚**
-https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E6%8C%96%E6%9D%A5%E7%9A%84%E8%B0%B7%E6%AD%8C%E4%B8%89%E7%8E%8B%E7%89%8C%E5%85%A8%E8%B5%B0%E4%BA%86&t=31&band_rank=20&Refer=top
-
-**40. Amazon 的黑箱**
-`The Information` · — · **1小时前**
-<sub>Amazon’s Black Box</sub>
-https://www.theinformation.com/articles/amazons-black-box
+**40. 中信证券：看好2027H1硅片板块主升行情。中信证券研报指出，尽管AI CAPEX预期的下修让市场开始担忧本轮硅片上行周期的持续性，但支撑本轮周期的需求端核心逻辑和...**
+`虎嗅` · 企业落地 · **17分钟前**
+https://www.huxiu.com/moment/1308543.html
