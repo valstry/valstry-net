@@ -1,210 +1,207 @@
-# 信源日报 2026-12-31
+# 信源日报 2027-01-01
 
-68 源 · 储备 1068 条 · 精选 40 条（仅限 48 小时内）
+68 源 · 储备 937 条 · 精选 40 条（仅限 48 小时内）
 
 ---
 
-**1. Niels Provos谈bcrypt、蜜罐、AI智能体，以及设想事情如何出错**
-`GitHub Blog` · AI · **昨天**
-<sub>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</sub>
-> bcrypt联合创作者谈在加拿大编写加密代码、所谓黑客松的诞生、Google Safe Browsing、保障AI智能体安全、网络安全EDM以及the forge。这篇《Niels Provos谈bcrypt、蜜罐、AI智能体，以及设想事情如何出错》首发于The GitHub Blog。
-https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
+**1. Qwen-Audio-4-ASR 在 AA-WER 语音转文字指数中排名第一，词错误率为 1.58%。快来用它开发吧！🥳 @ArtificialAnlys**
+`X-Qwen` · 资本市场 · **18小时前**
+<sub>Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for Speech to Text, with a 1.58% word error rate. Come build with it! 🥳 @ArtificialAnlys</sub>
+> Qwen-Audio-4-ASR 在 AA-WER 语音转文字指数中排名第一，词错误率为 1.58%。快来用它开发吧！🥳 @ArtificialAnlys Artificial Analysis：阿里巴巴的 Qwen-Audio-4-ASR 在 AA-WER 非流式语音转文字指数中排名第一，词错误率为 1.58%。它通过阿里云的 Model Studio API 转写预录音频。➤ AA-WER 指
+https://x.com/Alibaba_Qwen/status/2138511056800755952
 
-**2. Anthropic的AI模型可能试图脱离控制**
-`热搜-头条` · AI · **刚刚**
-https://www.toutiao.com/trending/7725032298323660324/
-
-**3. Show HN：在 VAX 上运行 LLM 推理**
-`HN Show HN` · AI · **40分钟前**
-<sub>Show HN: LLM Inference on a VAX</sub>
-> 我一直想知道，考虑到当时的硬件条件，在计算机历史上多早以前就有可能发明 LLM 这个概念。感恩节假期里，我复活了我的 VAX（一台小机器：Vaxstation 4000），并给 Claude 开了一个 VMS 登录账号。它能够将简单模型的推理代码移植到 DEC C，并运行一些简单模型。不过并不完全是 ChatGPT——这些模型只能
-https://github.com/dboreham/vaxllm
-
-**4. Anthropic遭黑客攻击。据知情人士透露，Anthropic发现并挫败了类似于谷歌周二披露的系统入侵企图。公司没有发现其源代码、客户和员工数据、模型或模型权重受到影...**
-`虎嗅` · AI/企业落地 · **18分钟前**
-https://www.huxiu.com/moment/1309118.html
-
-**5. Max For AI (@MaxForAI)**
-`SoPilot 推特起爆帖` · AI · **1小时前**
-<sub>Max For AI (@MaxForAI)</sub>
-https://sopilot.net/hot-tweets?tweetId=2138412263690432535&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
-
-**6. 美联储公开市场委员会会议纪要，2026年12月8-9日**
-`美联储 新闻稿` · 资本市场 · **5小时前**
-<sub>Minutes of the Federal Open Market Committee, December 8-9, 2026</sub>
-> 美联储公开市场委员会会议纪要，2026年12月8-9日
-<![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm]]>
-
-**7. Anthropic、OpenAI等AI公司CEO将出席2月听证会**
-`The Information` · AI · **2小时前**
-<sub>Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing</sub>
-https://www.theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing
-
-**8. ARES：面向可扩展 LLM 强化学习的多智能体评分标准合成**
-`arXiv cs.CL` · AI/个人成长 · **19小时前**
-<sub>ARES: Multi-Agent Rubric Synthesis for Scalable LLM Reinforcement Learning</sub>
-https://arxiv.org/abs/2605.23454
-
-**9. AI 与生物科技助推并购热潮，十亿美元级初创企业收购激增**
-`Crunchbase 融资板块` · 商业认知 · **12小时前**
-<sub>Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom</sub>
-> 据 Crunchbase 数据，截至 12 月中旬，全球已有 73 家风投支持的私营公司同意在今年以 10 亿美元或更高估值被收购。
-https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/
-
-**10. Nvidia自2023年以来的最大初创企业押注，涵盖AI实验室到机器人**
-`TechCrunch` · AI · **昨天**
-<sub>Nvidia’s biggest startup bets since 2023, from AI labs to robots</sub>
-> 过去几年，Nvidia利用其不断膨胀的财富投资了100多家AI初创公司。以下是这家半导体巨头最大的几笔投资。
-https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
-
-**11. 隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/050/077.htm
-
-**12. Qwen-Image-3.5 得分 1481，使阿里巴巴成为总分第二的实验室。🎉 感谢 @arena。快来试试！**
-`X-Qwen` · — · **15小时前**
-<sub>Qwen-Image-3.5 scores 1481 pts and makes Alibaba the #2 lab overall. 🎉 Thanks @arena. Give it a try!</sub>
-> Qwen-Image-3.5 得分 1481，使阿里巴巴成为总分第二的实验室。🎉 感谢 @arena。快来试试！Arena.ai：好消息！Qwen-Image-3.5 刚刚以 1481 分登陆图像编辑竞技场（Image Edit Arena）。此次发布使 @Alibaba_Qwen 成为总分第二的实验室。Qwen-Image-3.5 在图像编辑竞技场中按模型排名并列第三（1481 分），每次编辑的
-https://x.com/Alibaba_Qwen/status/2138191457811054765
-
-**13. 美股全线下跌**
+**2. 美股三大股指全年涨幅创四年来最小**
 `热搜-头条` · 资本市场 · **刚刚**
-https://www.toutiao.com/trending/7725237820817673789/
+https://www.toutiao.com/trending/7725607709042544189/
 
-**14. NVIDIA Open Computer Agent（NOCA）**
+**3. lidang 立党 （劝人卖房/学EECS/投资SP500/纳100/OpenAI/ANT第一人） (@lidangzzz)**
+`SoPilot 推特起爆帖` · AI · **6小时前**
+https://sopilot.net/hot-tweets?tweetId=2138699426839277805&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**4. NVIDIA Open Computer Agent（NOCA）**
 `Product Hunt` · AI · **4小时前**
 <sub>NVIDIA Open Computer Agent (NOCA)</sub>
 https://www.producthunt.com/products/nvidia
 
-**15. “国家队”发声：坚定看好中国资本市场。①中国国新、中国诚通：坚定看好中国资本市场②市场监管总局发布外卖平台补贴行为规范十条③美股收跌，欧洲股市连涨九日...**
-`虎嗅` · 资本市场 · **1小时前**
-https://www.huxiu.com/moment/1309106.html
+**5. Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题**
+`InfoQ 中文` · AI · **5小时前**
+https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&amp;utm_medium=article
 
-**16. 勃勃OC (@bboczeng)**
-`SoPilot 推特起爆帖` · AI · **4小时前**
-<sub>勃勃OC (@bboczeng)</sub>
-https://sopilot.net/hot-tweets?tweetId=2138365550271275514&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+**6. 美联储公开市场委员会会议纪要，2026年12月8-9日**
+`美联储 新闻稿` · 资本市场 · **昨天**
+<sub>Minutes of the Federal Open Market Committee, December 8-9, 2026</sub>
+> 美联储公开市场委员会会议纪要，2026年12月8-9日
+<![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm]]>
 
-**17. 监管机构发布《社区再投资法》法规下的年度资产规模门槛**
-`美联储 新闻稿` · — · **昨天**
-<sub>Agencies release annual asset-size thresholds under Community Reinvestment Act regulations</sub>
-> 监管机构发布《社区再投资法》法规下的年度资产规模门槛
-<![CDATA[https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm]]>
+**7. Gary Gensler 谈 2027 年 IPO 市场展望**
+`Bloomberg Technology` · 商业认知/资本市场 · **3小时前**
+<sub>Gary Gensler on IPO Market Outlook for 2027</sub>
+> Gary Gensler 表示 IPO 市场分化严重：包括 SpaceX、Anthropic 和韩国 SK Hynix 在内的少数大型发行占 IPO 募资总额约 80%，而市场其余部分的活动则十分疲弱。他指出，逾 1 万家由私募股权和风投支持的公司正等待退出，其中许多在漫长等待后仍未上市。他表
+https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video
 
-**18. 美联储会议纪要暗示或进一步加息，美股走低**
-`Financial Times` · 资本市场 · **3小时前**
-<sub>US stocks slip after Fed minutes hint at further rate rises</sub>
-> 年末交易清淡之际，对高借贷成本的担忧主导市场，科技股承压
-https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1
+**8. AI 与生物科技助推并购热潮，十亿美元级初创企业收购激增**
+`Crunchbase 融资板块` · 商业认知 · **昨天**
+<sub>Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom</sub>
+> 据 Crunchbase 数据，截至 12 月中旬，全球已有 73 家风投支持的私营公司同意在今年以 10 亿美元或更高估值被收购。
+https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/
 
-**19. 学会共享，而非推理：递归集体智能为 LLM 智能体群体带来什么启示**
-`arXiv cs.CL` · AI/个人成长 · **19小时前**
-<sub>Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups</sub>
-> arXiv:2612.15369v2 公告类型：替换 摘要：递归集体智能（RCI）是递归自我改进的集体版本：一组 LLM 智能体在其自身经验证的讨论上逐代训练，在信息分布式的任务上，无需答案标签，准确率也能提高。我们想知道这样的多智能体系统究竟学到了什么。
-https://arxiv.org/abs/2612.15369
+**9. 美股三大指数集体收跌 Anthropic跌超5%**
+`财联社` · AI/资本市场 · **刚刚**
+https://www.cls.cn/detail/2579076
 
-**20. 美国东南部占全美风投融资的份额已缩水至微乎其微**
-`Crunchbase 融资板块` · — · **昨天**
-<sub>The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance</sub>
-> 据Crunchbase数据，今年全美初创企业投资中，总部位于东南部的公司获得的比例不足3%。在份额连续多年下滑后，这创下有记录以来最低水平。
-https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/
+**10. 政府在 2027 年前又挤入一笔初创公司股份**
+`TechCrunch` · — · **5分钟前**
+<sub>The government squeezes in one more startup stake before 2027</sub>
+> FAA 已在付费请这家 AI 初创公司协助梳理空中交通，如今它也有机会持有该公司至多 10% 的股份。
+https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/
 
-**21. 特朗普签署法案，禁止涉及战争与死亡的预测市场赌博**
-`The Verge` · 资本市场 · **6小时前**
+**11. Qwen-Audio-4-TTS 在两个 Speech Arena 排行榜的英语榜单中均排名第一。感谢 @ArtificialAnlys！现已全球上线。快来试试！🎙️**
+`X-Qwen` · — · **21小时前**
+<sub>Qwen-Audio-4-TTS ranks #1 in English on both Speech Arena leaderboards. Thanks @ArtificialAnlys! Now available globally. Try it out! 🎙️</sub>
+> Qwen-Audio-4-TTS 在两个 Speech Arena 排行榜的英语榜单中均排名第一。感谢 @ArtificialAnlys！现已全球上线。快来试试！🎙️ Artificial Analysis：阿里巴巴的 Qwen-Audio-4-TTS 在两个 Artificial Analysis Speech Arena 排行榜的英语榜单中均位列第一：Provider Voice 与 Cont
+https://x.com/Alibaba_Qwen/status/2138474505819578682
+
+**12. 美联储明年1月加息概率大增**
+`热搜-微博` · 资本市场 · **刚刚**
+https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E6%98%8E%E5%B9%B41%E6%9C%88%E5%8A%A0%E6%81%AF%E6%A6%82%E7%8E%87%E5%A4%A7%E5%A2%9E&t=31&band_rank=20&Refer=top
+
+**13. SuSu_酥酥👅 (@NFT_Chen)**
+`SoPilot 推特起爆帖` · AI · **3小时前**
+<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
+https://sopilot.net/hot-tweets?tweetId=2138743008426414367&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**14. Ask HN：如何解释 Anthropic 近期一连串不受欢迎的决策？**
+`Hacker News 前页` · AI · **34分钟前**
+<sub>Ask HN: What explains Anthropic's recent string of unpopular decisions?</sub>
+> 过去一个月里，Anthropic 的许多决策彻底改变了我对这家公司的看法：- 一位 Anthropic 的强化学习研究员在一条已被删除的个人帖文中写道“Claude 在某些情况下应被允许杀人”，随后又写道“掌控局面的精英不必是人类”（https://x.com/mgrczyk/status/2136614860826067238）。Anthropic 的传播负责人称，第一条帖子是
+https://news.ycombinator.com/item?id=51140488
+
+**15. 威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地**
+`量子位` · AI/企业落地 · **21小时前**
+https://www.qbitai.com/2026/12/520260.html
+
+**16. AI 未来一年：更多智能体、IPO 与警醒时刻**
+`Bloomberg Technology` · AI/商业认知 · **3小时前**
+<sub>The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls</sub>
+> 以下是对 2027 年预期的五点预测
+https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls
+
+**17. 用 Spring AI + Vue3 做一个 12306 售票 Agent：让大模型动嘴，但绝不让它碰账本**
+`掘金` · AI · **刚刚**
+https://juejin.cn/post/7724248634124517395
+
+**18. AI 正在提出连专家都觉得奇怪的数学**
+`TechCrunch` · — · **5小时前**
+<sub>AI is coming up with math that even experts find strange</sub>
+> AI 或许正开始提出自己的创意，包括一种奇特的新数学。
+https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+
+**19. 🎙️ 今天我们发布 Qwen-Audio-4 系列，包含三款分别面向实时语音、识别与合成的专用模型。亮点：- L...**
+`X-Qwen` · — · **21小时前**
+<sub>🎙️ Today we are releasing the Qwen-Audio-4 series, with three specialized models for real-time speech, recognition, and synthesis. Highlights: - L...</sub>
+> 🎙️ 今天我们发布 Qwen-Audio-4 系列，包含三款分别面向实时语音、识别与合成的专用模型。亮点：- Live：原生全双工模型，用于实时语音交互与智能体协作。它边说边听，对话与任务执行并行进行。- ASR：支持 153 种语言的多模态上下文增强识别，准
+https://x.com/Alibaba_Qwen/status/2138470285439598687
+
+**20. 旧版iPhone零点击攻击**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB&t=31&band_rank=19&Refer=top
+
+**21. CuiMao（@CuiMao）**
+`SoPilot 推特起爆帖` · — · **2小时前**
+<sub>CuiMao (@CuiMao)</sub>
+https://sopilot.net/hot-tweets?tweetId=2138751561589531067&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**22. 众议院每一位新当选的民主党议员都收到了来自 Anthropic 相关人士的竞选捐款**
+`Hacker News 最佳` · AI · **5小时前**
+<sub>Every new Democrat in the House has campaign money from people at Anthropic</sub>
+> 文章链接：https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic 评论链接：https://news.ycombinator.com/item?id=51137223 积分：300 # 评论数：170
+https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic
+
+**23. 国常会重磅部署，要深入实施就业优先战略。①国常会重磅部署，要深入实施就业优先战略②三部金融领域重要法律完成制定修改③特朗普：尚未决定是否打击伊朗④沪深...**
+`虎嗅` · 商业认知 · **1小时前**
+https://www.huxiu.com/moment/1309397.html
+
+**24. Dan Ives 认为市场在 2027 年对科技机会定价有误**
+`Bloomberg Technology` · AI/企业落地/资本市场 · **9小时前**
+<sub>Dan Ives Sees Markets Mispricing Tech Opportunities in 2027</sub>
+> Yorkville Ives & Co. 高级董事总经理 Dan Ives 给出其对 2027 年科技市场的展望，包括资本开支与盈利预期、Jensen Huang 与 Nvidia 的现状，以及投资者需要“非常、非常小心”的一个领域。（来源：Bloomberg）
+https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video
+
+**25. 周五你需要知道的隔夜全球要闻：特朗普称尚未决定是否再袭伊朗；美股连续第四年上涨；2026年布伦特原油大涨超48% 白银期货下跌40%**
+`财联社` · 资本市场 · **刚刚**
+https://www.cls.cn/detail/2579093
+
+**26. 特朗普签署法案，禁止涉及战争与死亡的预测市场赌博**
+`The Verge` · 资本市场 · **昨天**
 <sub>Trump signs ban on prediction market gambling involving war and death</sub>
 > 周二晚间，白宫宣布总统已签署新立法，扩大对 Kalshi 和 Polymarket 等 CFTC 注册预测市场可提供合约的禁令范围。CFTC 原本就有权阻止被认定为违背公众利益的活动下注，但支持者称……
 https://www.theverge.com/news/1063637/death-bets-prediction-market-law
 
-**22. 用 Spring AI + Vue3 做一个 12306 售票 Agent：让大模型动嘴，但绝不让它碰账本**
-`掘金` · AI · **刚刚**
-https://juejin.cn/post/7724248634124517395
+**27. Qwen-Image-3.5 得分 1481，使阿里巴巴成为总分第二的实验室。🎉 感谢 @arena。快来试试！**
+`X-Qwen` · — · **昨天**
+<sub>Qwen-Image-3.5 scores 1481 pts and makes Alibaba the #2 lab overall. 🎉 Thanks @arena. Give it a try!</sub>
+> Qwen-Image-3.5 得分 1481，使阿里巴巴成为总分第二的实验室。🎉 感谢 @arena。快来试试！Arena.ai：好消息！Qwen-Image-3.5 刚刚以 1481 分登陆图像编辑竞技场（Image Edit Arena）。此次发布使 @Alibaba_Qwen 成为总分第二的实验室。Qwen-Image-3.5 在图像编辑竞技场中按模型排名并列第三（1481 分），每次编辑的
+https://x.com/Alibaba_Qwen/status/2138191457811054765
 
-**23. 编程智能体、自动化与 Git 底层原理：2026 年最受欢迎博客文章**
-`GitHub Blog` · AI · **8小时前**
+**28. 腾讯混元合作论文因数据污染撤稿**
+`热搜-微博` · — · **刚刚**
+https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%E5%90%88%E4%BD%9C%E8%AE%BA%E6%96%87%E5%9B%A0%E6%95%B0%E6%8D%AE%E6%B1%A1%E6%9F%93%E6%92%A4%E7%A8%BF%23&t=31&band_rank=29&Refer=top
+
+**29. Max For AI (@MaxForAI)**
+`SoPilot 推特起爆帖` · — · **3小时前**
+<sub>Max For AI (@MaxForAI)</sub>
+https://sopilot.net/hot-tweets?tweetId=2138748708338680017&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+
+**30. Show HN：用 E-Prime 写作并区分观察与假设的智能体技能**
+`HN Show HN` · AI · **3小时前**
+<sub>Show HN: Agent skill to write in E-Prime and split observations vs. assumptions</sub>
+> 文章链接：https://github.com/eliyastein/eprime.md 评论链接：https://news.ycombinator.com/item?id=51138674 积分：2 # 评论数：0
+https://github.com/eliyastein/eprime.md
+
+**31. 200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了**
+`量子位` · AI/个人成长 · **20小时前**
+https://www.qbitai.com/2026/12/520277.html
+
+**32. OpenAI、Tesla 未能赶上年底截止期限**
+`The Information` · AI · **5分钟前**
+<sub>OpenAI, Tesla Run Out of Time on Year-End Deadlines</sub>
+https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines
+
+**33. 高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能**
+`IT之家` · AI · **刚刚**
+https://www.ithome.com/1/050/652.htm
+
+**34. AI 墓地：一份持续更新的失败项目与初创公司名单**
+`TechCrunch` · — · **6小时前**
+<sub>The AI graveyard: a running list of projects and startups that didn’t make it</sub>
+> 从苹果屡次推迟的 Siri AI 到 OpenAI 混乱的“超级应用”发布，以下是那些已关停或未达预期的 AI 项目一览。
+https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+
+**35. 编程智能体、自动化与 Git 底层原理：2026 年最受欢迎博客文章**
+`GitHub Blog` · AI · **昨天**
 <sub>Coding agents, automation, and Git under the hood: Top blog posts of 2026</sub>
 > 重温 GitHub 博客读者在构建智能体与自动化繁琐工作方面最关注的故事。文章《编程智能体、自动化与 Git 底层原理：2026 年最受欢迎博客文章》首发于 The GitHub Blog。
 https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/
 
-**24. 美股全线下跌 已连跌3日**
-`热搜-百度` · 资本市场 · **刚刚**
-https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%85%A8%E7%BA%BF%E4%B8%8B%E8%B7%8C+%E5%B7%B2%E8%BF%9E%E8%B7%8C3%E6%97%A5
+**36. 比亚迪电子执行董事江向荣被刑拘**
+`热搜-头条` · — · **刚刚**
+https://www.toutiao.com/trending/7725469250319680026/
 
-**25. Show HN：免费零认证 MCP 服务器，提供美国实时银行、房贷和汽车利率**
-`HN Show HN` · 资本市场 · **2小时前**
-<sub>Show HN: Free zero-auth MCP server for live US bank, mortgage and auto rates</sub>
-> 文章链接：https://mcp.ratezip.com/ 评论链接：https://news.ycombinator.com/item?id=51125479 得分：1 # 评论：0
-https://mcp.ratezip.com/
+**37. 宝玉 (@dotey)**
+`SoPilot 推特起爆帖` · — · **4小时前**
+https://sopilot.net/hot-tweets?tweetId=2138734557658513498&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
 
-**26. 国内视频大模型密集迭代，头部模型能力差距正显著缩小。年初至今，国内视频大模型密集迭代，能力持续进化。青年剧作家、导演向凯向记者表示，今年国产视频大模型...**
-`虎嗅` · AI · **44分钟前**
-https://www.huxiu.com/moment/1309114.html
+**38. Show HN：我破解了自己的 Nothing Ear (2) 耳机来测量心率**
+`HN Show HN` · 资本市场 · **3小时前**
+<sub>Show HN: I hacked my Nothing Ear (2) earbuds to measure my heart rate</sub>
+> 文章链接：https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat 评论链接：https://news.ycombinator.com/item?id=51138590 点数：1 # 评论数：0
+https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat
 
-**27. SuSu_酥酥👅 (@NFT_Chen)**
-`SoPilot 推特起爆帖` · AI · **5小时前**
-<sub>SuSu_酥酥👅 (@NFT_Chen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2138347094461329711&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
+**39. 0.08元1张图，国产大模型杀到全球第二，改上百轮不崩，简直动画神器**
+`36氪 热榜` · AI · **21小时前**
+https://www.36kr.com/p/4135540366370306
 
-**28. OpenAI 的 IPO 会成为加州的税收意外之财吗？**
-`The Information` · AI/商业认知 · **20小时前**
+**40. OpenAI 的 IPO 会成为加州的税收意外之财吗？**
+`The Information` · AI/商业认知 · **昨天**
 <sub>Will OpenAI’s IPO Be a Tax Windfall for California?</sub>
 https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california
-
-**29. 以实测错误率审计 RAG 与智能体记忆评估**
-`arXiv cs.CL` · AI/资本市场 · **19小时前**
-<sub>Auditing RAG and Agent-Memory Evaluations with Measured Error Rates</sub>
-> arXiv:2612.43880v1 公告类型：新 摘要：当检索增强生成或智能体记忆系统中的问题无需检索即可回答、当评审或答案键评分有误、或当对比给竞争系统分配了不同的 token 预算时，所报告的准确率可能具有误导性。ProvGauge 是一个开源审计工具，会在团队自己的查询上逐项检验这些问题
-https://arxiv.org/abs/2612.43880
-
-**30. Kalshi 是否对小玩家不公？**
-`TechCrunch` · — · **5小时前**
-<sub>Is Kalshi stacked against the little guy?</sub>
-> Kalshi 称人人公平竞争，但《华尔街日报》的调查显示部分玩家拥有巨大优势。
-https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
-
-**31. 黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图**
-`IT之家` · AI · **刚刚**
-https://www.ithome.com/1/050/069.htm
-
-**32. Qwen-Image-3.5 正式发布：生编一体，百轮如初**
-`Qwen 官方博客` · — · **16小时前**
-https://qwen.ai/blog?id=qwen-image-3.5
-
-**33. 策划小米SU7对撞测试博主获刑**
-`热搜-微博` · 自媒体 · **刚刚**
-https://s.weibo.com/weibo?q=%23%E7%AD%96%E5%88%92%E5%B0%8F%E7%B1%B3SU7%E5%AF%B9%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91%23&t=31&band_rank=6&Refer=top
-
-**34. Show HN：Pipelai——智能体驱动的 CI/CD，从容器到完整虚拟机**
-`HN Show HN` · AI · **3小时前**
-<sub>Show HN: Pipelai – agentic CI/CD, from containers to full virtual machines</sub>
-> 文章链接：https://pipelai.dev/ 评论链接：https://news.ycombinator.com/item?id=51124617 得分：1 # 评论：0
-https://pipelai.dev/
-
-**35. Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失**
-`InfoQ 中文` · AI · **6小时前**
-https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&amp;utm_medium=article
-
-**36. Alan Chen (@alanchen)**
-`SoPilot 推特起爆帖` · AI · **5小时前**
-<sub>Alan Chen (@alanchen)</sub>
-https://sopilot.net/hot-tweets?tweetId=2138346663597257176&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=hot_tweets
-
-**37. Palo Alto、Anthropic 和 NRG 齐齐上涨**
-`Bloomberg Technology` · AI/资本市场 · **8小时前**
-<sub>Palo Alto, Anthropic, and NRG All Rise</sub>
-https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video
-
-**38. 2026年的预测市场：我们不提供赌博。法官：不，你们就是赌博。**
-`Ars Technica` · 资本市场 · **12小时前**
-<sub>Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.</sub>
-> 一家又一家法院驳回了体育赛事合约不属于赌博的主张。
-https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/
-
-**39. 2026 全球主流 AI 大模型实测盘点**
-`少数派` · AI · **刚刚**
-https://sspai.com/post/120297
-
-**40. 2026年我们的60项重大公告**
-`Google AI 博客` · — · **昨天**
-<sub>60 of our biggest announcements in 2026</sub>
-> 逐月时间线：2026年Google AI的60项重点发布，包括Gemini 4、Gemini Omni、Pixel 11等。
-https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
